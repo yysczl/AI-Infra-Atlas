@@ -1,0 +1,38 @@
+{
+  "applicationCloses": null,
+  "applicationOpens": null,
+  "checkedAt": "2026-12-09",
+  "collectedAt": "2026-12-09",
+  "company": "Thinking Machines Lab",
+  "companyType": "HPC与算力基础设施",
+  "department": "Core Engineering",
+  "grade": "D",
+  "id": "J-20261209-002",
+  "location": "San Francisco",
+  "postedAt": null,
+  "recruitmentGroup": "社招",
+  "recruitmentType": "社会招聘",
+  "reviewedOn": "2026-12-09",
+  "role": "Network Engineer, Supercomputing",
+  "roleCategory": "distributed",
+  "roleLabel": "分布式系统与算力基础设施",
+  "source": {
+    "id": "S-20261209-014",
+    "nature": "公开来源",
+    "platform": "Thinking Machines Lab 招聘官网",
+    "url": "https://thinkingmachines.ai/careers/network-engineer-supercomputing/"
+  },
+  "status": "官网标为长期征集，具体空缺随招聘需求变化",
+  "summary": "维护训练和推理集群的 GPU 互联，定位集合通信故障并建设网络观测工具。",
+  "technologies": [
+    "NCCL",
+    "RDMA",
+    "RoCEv2",
+    "NVLink",
+    "NVSwitch",
+    "IMEX",
+    "PFC/ECN",
+    "Kubernetes",
+    "Slurm"
+  ]
+}

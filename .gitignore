@@ -4,3 +4,6 @@ artifacts/
 .DS_Store
 *.log
 infra-atlas-backup-*.json
+
+/interview-tracker/
+/.interviews-build/

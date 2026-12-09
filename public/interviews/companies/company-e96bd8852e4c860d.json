@@ -1,0 +1,81 @@
+{
+  "companyType": "互联网与大模型",
+  "count": 1,
+  "id": "company-e96bd8852e4c860d",
+  "jobCount": 0,
+  "jobs": [],
+  "questionCount": 4,
+  "records": [
+    {
+      "collectedAt": "2026-12-08",
+      "company": "腾讯",
+      "companyId": "company-e96bd8852e4c860d",
+      "companyType": "互联网与大模型",
+      "department": "混元",
+      "grade": "C",
+      "id": "I-20261208-004",
+      "interviewDate": null,
+      "platforms": [
+        "牛客网"
+      ],
+      "publishedAt": "2026-10-15",
+      "recruitmentGroup": "未明确",
+      "recruitmentType": "未明确",
+      "role": "AI Infra",
+      "roleCategory": "inference",
+      "roleLabel": "大模型推理与系统",
+      "rounds": [
+        "技术二面"
+      ],
+      "sortDate": "2026-10-15",
+      "tags": [
+        "CUDA与异构编程",
+        "GPU算子开发",
+        "KV Cache与动态批处理",
+        "PD分离与推理调度",
+        "推理框架",
+        "现场编程与算法题",
+        "系统设计",
+        "项目经历与工程能力"
+      ],
+      "title": "腾讯 · AI Infra",
+      "wordingsCount": 4
+    }
+  ],
+  "sortDate": "2026-10-15",
+  "tags": [
+    {
+      "count": 1,
+      "label": "CUDA与异构编程"
+    },
+    {
+      "count": 1,
+      "label": "GPU算子开发"
+    },
+    {
+      "count": 1,
+      "label": "KV Cache与动态批处理"
+    },
+    {
+      "count": 1,
+      "label": "PD分离与推理调度"
+    },
+    {
+      "count": 1,
+      "label": "推理框架"
+    },
+    {
+      "count": 1,
+      "label": "现场编程与算法题"
+    },
+    {
+      "count": 1,
+      "label": "系统设计"
+    },
+    {
+      "count": 1,
+      "label": "项目经历与工程能力"
+    }
+  ],
+  "title": "腾讯"
+}

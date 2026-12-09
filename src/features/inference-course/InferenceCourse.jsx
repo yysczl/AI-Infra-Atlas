@@ -1,4 +1,4 @@
-import React, { useEffect, useMemo, useRef, useState } from 'react';
+import React, { lazy, Suspense, useEffect, useMemo, useRef, useState } from 'react';
 import ReactMarkdown from 'react-markdown';
 import remarkGfm from 'remark-gfm';
 import { ArrowLeft, ArrowRight, Check, CheckCircle2, FlaskConical, RotateCcw } from 'lucide-react';
@@ -8,6 +8,7 @@ import LessonDemo from './LessonDemo.jsx';
 import { CodeBlock } from './CodeBlock.jsx';
 import './styles.css';
 
+const RelatedQuestions = lazy(() => import('../interviews/RelatedQuestions.jsx'));
 const documents = import.meta.glob('./content/*.md', { query: '?raw', import: 'default' });
 const textOf = node => node?.value || node?.children?.map(textOf).join('') || '';
 const markdownComponents = {
@@ -100,6 +101,7 @@ function LessonReader({ lesson, route, courseState, setCourseState, openTopic })
       <article className="lesson-article" ref={articleRef}><header className="lesson-header"><div className="eyebrow">第 {index+1} 节 · 阅读与练习约 {lesson.minutes} 分钟</div><h1>{lesson.title}</h1><p>{lesson.description}</p><div className="lesson-prerequisites">先修：{lesson.prerequisites.map(id => COURSE_LESSON_BY_ID[id] ? <a key={id} href={courseHref(id)}>{COURSE_LESSON_BY_ID[id].title}</a> : <button key={id} onClick={() => openTopic('foundations',id)}>Python 环境与张量基础</button>)}</div></header>
       {error ? <div role="alert" className="reader-load-state">课程加载失败，请重试。<button className="btn btn-ghost" onClick={() => setRetry(value => value+1)}>重新加载</button></div> : !body ? <p role="status">正在加载课程…</p> : <>
         <LessonMarkdown body={body} />
+        <Suspense fallback={null}><RelatedQuestions type="lessonIds" id={lesson.id} /></Suspense>
         <section className="lesson-self-check"><h2 id="self-check">检查理解</h2><p>{lesson.quiz.question}</p><details><summary>查看参考答案</summary><p>{lesson.quiz.answer}</p></details></section>
         {lesson.labIds.length > 0 && <section className="lesson-labs"><h2 id="related-labs">动手实验</h2>{lesson.labIds.map(id => {const lab = labs.find(item => item.id === id);return <a key={id} href={`#/labs?lab=${id}&courseLesson=${lesson.id}`}><FlaskConical size={20}/><span><strong>{lab.title}</strong><small>{lab.environment} · {lab.duration}</small></span><ArrowRight size={16}/></a>;})}</section>}
         <footer className="reader-completion"><button className={`btn ${courseState.progress[lesson.id] ? 'btn-ghost' : 'btn-primary'}`} onClick={() => setCourseState(state => ({...state,progress:{...state.progress,[lesson.id]:!state.progress[lesson.id]}}))}>{courseState.progress[lesson.id] ? <RotateCcw size={16}/> : <CheckCircle2 size={16}/>} {courseState.progress[lesson.id] ? '取消完成标记' : '标记为已完成'}</button><p>阅读位置自动保存，完成标记由你决定。</p><nav aria-label="相邻课程">{index > 0 ? <a href={courseHref(courseLessons[index-1].id)}><ArrowLeft size={16}/><span>上一节<small>{courseLessons[index-1].title}</small></span></a> : <span/>}{index < courseLessons.length-1 ? <a href={courseHref(courseLessons[index+1].id)}><span>下一节<small>{courseLessons[index+1].title}</small></span><ArrowRight size={16}/></a> : <a href={courseHref()}>返回推理入门<ArrowRight size={16}/></a>}</nav></footer>

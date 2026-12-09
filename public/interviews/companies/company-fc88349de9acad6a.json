@@ -1,0 +1,71 @@
+{
+  "companyType": "GPU与芯片",
+  "count": 1,
+  "id": "company-fc88349de9acad6a",
+  "jobCount": 0,
+  "jobs": [],
+  "questionCount": 7,
+  "records": [
+    {
+      "collectedAt": "2026-12-08",
+      "company": "思朗科技",
+      "companyId": "company-fc88349de9acad6a",
+      "companyType": "GPU与芯片",
+      "department": "未明确",
+      "grade": "A",
+      "id": "I-20261208-001",
+      "interviewDate": "2026-10-14",
+      "platforms": [
+        "牛客网"
+      ],
+      "publishedAt": "2026-10-16",
+      "recruitmentGroup": "校招",
+      "recruitmentType": "秋季招聘",
+      "role": "算子开发工程师",
+      "roleCategory": "gpu",
+      "roleLabel": "GPU 与高性能计算",
+      "rounds": [
+        "技术一面"
+      ],
+      "sortDate": "2026-10-14",
+      "tags": [
+        "CUDA与异构编程",
+        "GPU硬件架构",
+        "GPU算子开发",
+        "GPU访存优化",
+        "性能分析",
+        "项目经历与工程能力"
+      ],
+      "title": "思朗科技 · 算子开发工程师",
+      "wordingsCount": 7
+    }
+  ],
+  "sortDate": "2026-10-14",
+  "tags": [
+    {
+      "count": 1,
+      "label": "CUDA与异构编程"
+    },
+    {
+      "count": 1,
+      "label": "GPU硬件架构"
+    },
+    {
+      "count": 1,
+      "label": "GPU算子开发"
+    },
+    {
+      "count": 1,
+      "label": "GPU访存优化"
+    },
+    {
+      "count": 1,
+      "label": "性能分析"
+    },
+    {
+      "count": 1,
+      "label": "项目经历与工程能力"
+    }
+  ],
+  "title": "思朗科技"
+}

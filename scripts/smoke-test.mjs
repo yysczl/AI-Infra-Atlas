@@ -9,6 +9,7 @@ import { modules } from '../src/content/curriculum.js';
 import { courseLessons } from '../src/features/inference-course/data.js';
 import { videos } from '../src/content/videos.js';
 import { topicModules } from '../src/features/topics/catalog.js';
+import { testInterviewPages } from './interviews/browser-test.mjs';
 
 const root = join(dirname(fileURLToPath(import.meta.url)), '..');
 const artifacts = join(root, 'artifacts');
@@ -500,8 +501,15 @@ try {
   const [materialDownload] = await Promise.all([page.waitForEvent('download'), page.getByRole('link', { name: '下载 Markdown' }).click()]);
   assert(materialDownload.suggestedFilename().endsWith('.md'), '配套资料下载失败');
   await page.getByRole('link', { name: '在线阅读', exact: true }).click();
-  await page.locator('.video-markdown h1').waitFor();
+  await page.locator('.video-markdown').getByRole('heading', { name: '一条聊天消息背后，究竟有多少台机器在忙？', exact: true }).waitFor();
   assert((await page.locator('.video-markdown').innerText()).includes('聊天消息'), '补充文章未加载');
+  // The published overview currently has no math. Exercise the same reader
+  // with the repository's companion Markdown, which contains four formulas.
+  const videoArticle = '**/courses/**/resource/AI_Infra_overview.md';
+  const videoMath = join(root, 'public/courses/ai-infra-overview-video/resource/AI_Infra_术语.md');
+  await page.route(videoArticle, route => route.fulfill({ path: videoMath, contentType: 'text/markdown' }));
+  await page.reload({ waitUntil: 'domcontentloaded' });
+  await page.locator('.video-markdown .katex-display').first().waitFor();
   assert(await page.locator('.video-markdown .katex-display').count() === 4, '四个独立公式未渲染');
   assert(await page.locator('.video-markdown .katex:not(.katex-display .katex)').count() >= 7, '行内公式未渲染');
   assert(await page.locator('.video-markdown .katex-error').count() === 0, '公式解析失败');
@@ -511,7 +519,7 @@ try {
   await page.locator('.video-toc a').nth(1).click();
   assert(page.url().includes('section='), '文档目录未生成深链接');
   await page.reload({ waitUntil: 'domcontentloaded' });
-  await page.locator('.video-markdown h1').waitFor();
+  await page.locator('.video-markdown').getByRole('heading', { name: '一条聊天消息背后，究竟有多少台机器在忙？', exact: true }).waitFor();
   await page.waitForFunction(() => {
     const section = new URLSearchParams(location.hash.split('?')[1]).get('section');
     const rect = document.getElementById(`video-section-${section}`)?.getBoundingClientRect();
@@ -526,6 +534,7 @@ try {
   await attentionFormula.scrollIntoViewIfNeeded();
   assert(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth + 1), '手机公式造成页面横向溢出');
   await page.screenshot({ path: join(artifacts, 'video-reader-mobile.png'), fullPage: false, animations: 'disabled' });
+  await page.unroute(videoArticle);
   await page.getByRole('link', { name: '返回本期资料', exact: true }).click();
   await page.locator('.video-intro').waitFor();
   assert(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth + 1), '手机视频详情横向溢出');
@@ -545,8 +554,10 @@ try {
   await page.getByRole('heading', { name: '资料加载失败' }).waitFor();
   await page.unroute(documentPattern);
   await page.getByRole('button', { name: '重新加载' }).click();
-  await page.locator('.video-markdown h1').waitFor();
+  await page.locator('.video-markdown').getByRole('heading', { name: '一条聊天消息背后，究竟有多少台机器在忙？', exact: true }).waitFor();
   console.log('✓ 科普视频导航、独立课件、资料下载、文章目录深链接、手机布局、无效地址与加载重试');
+
+  await testInterviewPages({ browser, base, artifacts });
 
   assert(runtimeErrors.length === 0, `浏览器运行错误：${runtimeErrors.join(' | ')}`);
   console.log('✓ 没有捕获到浏览器运行错误');

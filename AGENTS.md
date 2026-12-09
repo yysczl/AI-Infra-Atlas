@@ -7,3 +7,11 @@
 必要的风险提示、技术前提、学术限定、事实不确定性、引用及法律要求必须保留，不得捏造数据、实验、引用或案例。论文保持学术严谨，教程保持可执行，网站文案简洁明确，创意写作保留风格。不要改动与文案无关的代码逻辑和接口行为。除非我要求，不解释你如何“去 AI 化”，直接交付成稿。
 
 如果当前工具支持 Skill，请按任务加载 natural-writing/SKILL.md；若不支持，也按以上规则写作。
+
+## 面试与求职维护
+
+- 面经、问法、岗位和来源的事实记录归 `interview-tracker/data/*.jsonl`。采集前阅读该目录的 `AGENTS.md`、`WORKFLOW.md` 和 `PUBLISHING.md`，沿用原始 ID 与去重关系。
+- `interview-tracker/` 和 `.interviews-build/` 仅供本机使用。对外内容从逐条审核的白名单生成，禁止强制将私有文件加入 Atlas Git。基于真实资料的测试样本也要经过相同审核。
+- `public/interviews/` 是生成产物。修改事实表、审核记录或生成器后运行 `npm run interviews:update`。公开仓库独立构建时运行 `npm run check` 和 `npm run build`，面经数据回归运行 `npm run test:interviews`。
+- 原岗位名、招聘类型、证据分级和实际未知日期应保留。独立面经按场次口径去重，评论中的独立候选人另建记录，招聘 JD 单独统计。题库关联通过 `src/features/interviews/learning.js` 核对，不以标签自动匹配。
+- 采集与构建均可在本地完成。只有获得当次授权后才执行 Atlas 远程推送、生产部署或更改定时任务。

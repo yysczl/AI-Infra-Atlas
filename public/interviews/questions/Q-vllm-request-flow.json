@@ -1,0 +1,104 @@
+{
+  "companies": [
+    "寒武纪"
+  ],
+  "count": 1,
+  "firstCollected": "2026-12-08",
+  "firstSeen": null,
+  "id": "Q-vllm-request-flow",
+  "kinds": [
+    "技术问题"
+  ],
+  "lastSeen": null,
+  "occurrences": [
+    {
+      "collectedAt": "2026-12-08",
+      "followUpTo": null,
+      "followUps": [
+        {
+          "id": "O-20261208-015-08",
+          "questionId": "Q-kv-memory-estimate",
+          "wording": "给定模型和请求规模，怎样估算 KV Cache 的显存开销？"
+        },
+        {
+          "id": "O-20261208-015-09",
+          "questionId": "Q-prefix-cache",
+          "wording": "Prefix Cache 保存什么？什么情况下可以复用？"
+        }
+      ],
+      "id": "O-20261208-015-07",
+      "kind": "technical",
+      "parent": null,
+      "questionId": "Q-vllm-request-flow",
+      "record": {
+        "collectedAt": "2026-12-08",
+        "company": "寒武纪",
+        "companyId": "company-1c78f2fcafcf9a96",
+        "companyType": "GPU与芯片",
+        "department": "未明确",
+        "grade": "A",
+        "id": "I-20261208-015",
+        "interviewDate": null,
+        "platforms": [
+          "牛客网"
+        ],
+        "publishedAt": "2026-04-16",
+        "recruitmentGroup": "校招",
+        "recruitmentType": "春季招聘",
+        "role": "AIGC推理框架研发工程师",
+        "roleCategory": "inference",
+        "roleLabel": "大模型推理与系统",
+        "rounds": [
+          "技术一面",
+          "技术二面"
+        ],
+        "sortDate": "2026-04-16",
+        "tags": [
+          "AI编译器",
+          "CUDA与异构编程",
+          "Chunked Prefill与CUDA Graph",
+          "C、C++、Python 与计算机基础",
+          "GPU算子开发",
+          "KV Cache与动态批处理",
+          "PD分离与推理调度",
+          "大模型架构",
+          "推理框架",
+          "模型量化"
+        ],
+        "title": "寒武纪 · AIGC推理框架研发工程师",
+        "wordingsCount": 8
+      },
+      "round": "技术一面",
+      "source": {
+        "id": "S-20261208-070",
+        "nature": "公开来源",
+        "platform": "牛客网",
+        "url": "https://www.nowcoder.com/discuss/874315356406304768"
+      },
+      "sourceId": "S-20261208-070",
+      "tags": {
+        "frameworks": "推理框架"
+      },
+      "title": "解释 vLLM 架构、请求链路与版本差异",
+      "wording": "沿请求路径解释 vLLM 各组件的职责，并比较 V0 和 V1。"
+    }
+  ],
+  "recruiting": [
+    "校招"
+  ],
+  "related": {
+    "lessonIds": [
+      "inf-decode",
+      "inf-batch"
+    ],
+    "resourceIds": [
+      "inf-vllm"
+    ]
+  },
+  "sortDate": "2026-12-08",
+  "tags": [
+    "推理框架"
+  ],
+  "title": "解释 vLLM 架构、请求链路与版本差异",
+  "wordingsCount": 1
+}

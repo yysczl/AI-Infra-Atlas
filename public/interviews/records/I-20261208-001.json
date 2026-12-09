@@ -1,0 +1,136 @@
+{
+  "collectedAt": "2026-12-08",
+  "commentNotes": [],
+  "company": "思朗科技",
+  "companyType": "GPU与芯片",
+  "department": "未明确",
+  "grade": "A",
+  "id": "I-20261208-001",
+  "interviewDate": "2026-10-14",
+  "projectFollowups": [
+    "先讲算子实现和优化选择，再用分析工具确认瓶颈，用对照测试检验收益。"
+  ],
+  "publishedAt": "2026-10-16",
+  "recruitmentGroup": "校招",
+  "recruitmentType": "秋季招聘",
+  "reviewedOn": "2026-12-09",
+  "role": "算子开发工程师",
+  "roleCategory": "gpu",
+  "roleLabel": "GPU 与高性能计算",
+  "rounds": [
+    "技术一面"
+  ],
+  "sources": [
+    {
+      "id": "S-20261208-001",
+      "nature": "公开来源",
+      "platform": "牛客网",
+      "url": "https://www.nowcoder.com/feed/main/detail/b394034bb17c4ded8e13ea0caaac1d64"
+    }
+  ],
+  "wordings": [
+    {
+      "collectedAt": "2026-12-08",
+      "followUpTo": null,
+      "id": "O-20261208-001-01",
+      "kind": "project",
+      "questionId": "Q-project-ownership",
+      "round": "技术一面",
+      "sourceId": "S-20261208-001",
+      "tags": {
+        "project": "项目经历与工程能力"
+      },
+      "title": "说明项目背景、本人负责部分与实现贡献",
+      "wording": "概括项目目标，说明自己实现了哪些模块。"
+    },
+    {
+      "collectedAt": "2026-12-08",
+      "followUpTo": "O-20261208-001-01",
+      "id": "O-20261208-001-02",
+      "kind": "project",
+      "questionId": "Q-operator-optimization",
+      "round": "技术一面",
+      "sourceId": "S-20261208-001",
+      "tags": {
+        "operators": "GPU算子开发",
+        "project": "项目经历与工程能力"
+      },
+      "title": "如何选择并验证高性能算子的优化方案？",
+      "wording": "结合项目说明算子实现，并解释优化方案的选择。"
+    },
+    {
+      "collectedAt": "2026-12-08",
+      "followUpTo": "O-20261208-001-02",
+      "id": "O-20261208-001-03",
+      "kind": "project",
+      "questionId": "Q-performance-bottleneck",
+      "round": "技术一面",
+      "sourceId": "S-20261208-001",
+      "tags": {
+        "gpu-memory": "GPU访存优化",
+        "profiling": "性能分析"
+      },
+      "title": "如何判断性能瓶颈来自计算、访存、通信或同步？",
+      "wording": "如何用测量结果区分计算、访存和同步瓶颈？"
+    },
+    {
+      "collectedAt": "2026-12-08",
+      "followUpTo": "O-20261208-001-03",
+      "id": "O-20261208-001-04",
+      "kind": "project",
+      "questionId": "Q-benchmark-design",
+      "round": "技术一面",
+      "sourceId": "S-20261208-001",
+      "tags": {
+        "profiling": "性能分析",
+        "project": "项目经历与工程能力"
+      },
+      "title": "如何设计和报告算子性能基准测试？",
+      "wording": "验证优化收益时，如何控制输入形状、精度、设备和计时口径？"
+    },
+    {
+      "collectedAt": "2026-12-08",
+      "followUpTo": "O-20261208-001-04",
+      "id": "O-20261208-001-05",
+      "kind": "project",
+      "questionId": "Q-nsight-metrics",
+      "round": "技术一面",
+      "sourceId": "S-20261208-001",
+      "tags": {
+        "profiling": "性能分析"
+      },
+      "title": "怎样用 Nsight 选择指标并决定优化方向？",
+      "wording": "怎样从 Nsight 的指标选出下一步优化方向？"
+    },
+    {
+      "collectedAt": "2026-12-08",
+      "followUpTo": null,
+      "id": "O-20261208-001-06",
+      "kind": "technical",
+      "questionId": "Q-gpu-memory-hierarchy",
+      "round": "技术一面",
+      "sourceId": "S-20261208-001",
+      "tags": {
+        "gpu-arch": "GPU硬件架构",
+        "gpu-memory": "GPU访存优化"
+      },
+      "title": "GPU 的存储层级与各层用途是什么？",
+      "wording": "比较寄存器、共享内存、缓存和显存的用途。"
+    },
+    {
+      "collectedAt": "2026-12-08",
+      "followUpTo": null,
+      "id": "O-20261208-001-07",
+      "kind": "technical",
+      "questionId": "Q-cuda-thread-hierarchy",
+      "round": "技术一面",
+      "sourceId": "S-20261208-001",
+      "tags": {
+        "cuda": "CUDA与异构编程",
+        "gpu-arch": "GPU硬件架构"
+      },
+      "title": "解释 CUDA 线程、warp、block 及相关访存和同步",
+      "wording": "在 CUDA 中，访存与同步如何受线程、Warp 和 Block 的组织方式影响？"
+    }
+  ]
+}

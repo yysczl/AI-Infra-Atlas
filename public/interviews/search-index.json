@@ -1,0 +1,212 @@
+[
+  {
+    "id": "company-e96bd8852e4c860d",
+    "subtitle": "互联网与大模型",
+    "terms": "腾讯",
+    "title": "腾讯",
+    "type": "companies"
+  },
+  {
+    "id": "company-fc88349de9acad6a",
+    "subtitle": "GPU与芯片",
+    "terms": "思朗科技",
+    "title": "思朗科技",
+    "type": "companies"
+  },
+  {
+    "id": "company-1c78f2fcafcf9a96",
+    "subtitle": "GPU与芯片",
+    "terms": "寒武纪",
+    "title": "寒武纪",
+    "type": "companies"
+  },
+  {
+    "id": "company-15061e4182f74cbb",
+    "subtitle": "HPC与算力基础设施",
+    "terms": "OpenAI",
+    "title": "OpenAI",
+    "type": "companies"
+  },
+  {
+    "id": "company-45c7981a697ca3f3",
+    "subtitle": "HPC与算力基础设施",
+    "terms": "Thinking Machines Lab",
+    "title": "Thinking Machines Lab",
+    "type": "companies"
+  },
+  {
+    "id": "company-210a0ae96a2b4a29",
+    "subtitle": "其他",
+    "terms": "Anthropic",
+    "title": "Anthropic",
+    "type": "companies"
+  },
+  {
+    "id": "I-20261208-001",
+    "subtitle": "GPU 与高性能计算 · 秋季招聘",
+    "terms": "CUDA与异构编程 GPU 与高性能计算 GPU 的存储层级与各层用途是什么？ GPU硬件架构 GPU算子开发 GPU访存优化 如何判断性能瓶颈来自计算、访存、通信或同步？ 如何设计和报告算子性能基准测试？ 如何选择并验证高性能算子的优化方案？ 怎样用 Nsight 选择指标并决定优化方向？ 性能分析 未明确 秋季招聘 解释 CUDA 线程、warp、block 及相关访存和同步 说明项目背景、本人负责部分与实现贡献 项目经历与工程能力",
+    "title": "思朗科技 · 算子开发工程师",
+    "type": "records"
+  },
+  {
+    "id": "I-20261208-004",
+    "subtitle": "大模型推理与系统 · 未明确",
+    "terms": "CUDA与异构编程 GPU算子开发 KV Cache与动态批处理 PD分离与推理调度 大模型推理与系统 如何实现跨实例 KV Cache 共享并与引擎调度比较？ 如何设计兼顾 KV 缓存命中和实例负载的推理路由？ 实现并优化 CUDA Softmax 算子 推理框架 未明确 混元 现场编程与算法题 系统设计 说明项目背景、本人负责部分与实现贡献 项目经历与工程能力",
+    "title": "腾讯 · AI Infra",
+    "type": "records"
+  },
+  {
+    "id": "I-20261208-015",
+    "subtitle": "大模型推理与系统 · 春季招聘",
+    "terms": "AI编译器 CUDA Graph 的原理、适用场景和使用限制是什么？ CUDA与异构编程 Chunked Prefill与CUDA Graph C、C++、Python 与计算机基础 GPU算子开发 KV Cache与动态批处理 PD分离与推理调度 为什么融合算子可以加速推理？ 可以用哪些手段降低大模型推理成本？ 大模型推理与系统 大模型架构 如何估算 Transformer 推理的 KV Cache 显存？ 推理框架 春季招聘 未明确 模型量化 解释 vLLM 架构、请求链路与版本差异 解释推理引擎如何做前缀缓存 说明 C++ 函数模板及如何规避内存泄露 说明模型量化的类型、原理和作用",
+    "title": "寒武纪 · AIGC推理框架研发工程师",
+    "type": "records"
+  },
+  {
+    "id": "Q-project-ownership",
+    "subtitle": "2 条独立面经",
+    "terms": "思朗科技 腾讯 项目经历与工程能力",
+    "title": "说明项目背景、本人负责部分与实现贡献",
+    "type": "questions"
+  },
+  {
+    "id": "Q-benchmark-design",
+    "subtitle": "1 条独立面经",
+    "terms": "思朗科技 性能分析 项目经历与工程能力",
+    "title": "如何设计和报告算子性能基准测试？",
+    "type": "questions"
+  },
+  {
+    "id": "Q-cache-aware-routing",
+    "subtitle": "1 条独立面经",
+    "terms": "KV Cache与动态批处理 PD分离与推理调度 系统设计 腾讯",
+    "title": "如何设计兼顾 KV 缓存命中和实例负载的推理路由？",
+    "type": "questions"
+  },
+  {
+    "id": "Q-cpp-template-leaks",
+    "subtitle": "1 条独立面经",
+    "terms": "C、C++、Python 与计算机基础 寒武纪",
+    "title": "说明 C++ 函数模板及如何规避内存泄露",
+    "type": "questions"
+  },
+  {
+    "id": "Q-cross-instance-kv",
+    "subtitle": "1 条独立面经",
+    "terms": "KV Cache与动态批处理 PD分离与推理调度 推理框架 腾讯",
+    "title": "如何实现跨实例 KV Cache 共享并与引擎调度比较？",
+    "type": "questions"
+  },
+  {
+    "id": "Q-cuda-graph",
+    "subtitle": "1 条独立面经",
+    "terms": "CUDA与异构编程 Chunked Prefill与CUDA Graph 寒武纪",
+    "title": "CUDA Graph 的原理、适用场景和使用限制是什么？",
+    "type": "questions"
+  },
+  {
+    "id": "Q-cuda-softmax",
+    "subtitle": "1 条独立面经",
+    "terms": "CUDA与异构编程 GPU算子开发 现场编程与算法题 腾讯",
+    "title": "实现并优化 CUDA Softmax 算子",
+    "type": "questions"
+  },
+  {
+    "id": "Q-cuda-thread-hierarchy",
+    "subtitle": "1 条独立面经",
+    "terms": "CUDA与异构编程 GPU硬件架构 思朗科技",
+    "title": "解释 CUDA 线程、warp、block 及相关访存和同步",
+    "type": "questions"
+  },
+  {
+    "id": "Q-fusion-benefit",
+    "subtitle": "1 条独立面经",
+    "terms": "AI编译器 GPU算子开发 寒武纪",
+    "title": "为什么融合算子可以加速推理？",
+    "type": "questions"
+  },
+  {
+    "id": "Q-gpu-memory-hierarchy",
+    "subtitle": "1 条独立面经",
+    "terms": "GPU硬件架构 GPU访存优化 思朗科技",
+    "title": "GPU 的存储层级与各层用途是什么？",
+    "type": "questions"
+  },
+  {
+    "id": "Q-inference-cost-reduction",
+    "subtitle": "1 条独立面经",
+    "terms": "PD分离与推理调度 寒武纪 推理框架",
+    "title": "可以用哪些手段降低大模型推理成本？",
+    "type": "questions"
+  },
+  {
+    "id": "Q-kv-memory-estimate",
+    "subtitle": "1 条独立面经",
+    "terms": "KV Cache与动态批处理 大模型架构 寒武纪",
+    "title": "如何估算 Transformer 推理的 KV Cache 显存？",
+    "type": "questions"
+  },
+  {
+    "id": "Q-nsight-metrics",
+    "subtitle": "1 条独立面经",
+    "terms": "思朗科技 性能分析",
+    "title": "怎样用 Nsight 选择指标并决定优化方向？",
+    "type": "questions"
+  },
+  {
+    "id": "Q-operator-optimization",
+    "subtitle": "1 条独立面经",
+    "terms": "GPU算子开发 思朗科技 项目经历与工程能力",
+    "title": "如何选择并验证高性能算子的优化方案？",
+    "type": "questions"
+  },
+  {
+    "id": "Q-performance-bottleneck",
+    "subtitle": "1 条独立面经",
+    "terms": "GPU访存优化 思朗科技 性能分析",
+    "title": "如何判断性能瓶颈来自计算、访存、通信或同步？",
+    "type": "questions"
+  },
+  {
+    "id": "Q-prefix-cache",
+    "subtitle": "1 条独立面经",
+    "terms": "Chunked Prefill与CUDA Graph KV Cache与动态批处理 寒武纪",
+    "title": "解释推理引擎如何做前缀缓存",
+    "type": "questions"
+  },
+  {
+    "id": "Q-quantization-methods",
+    "subtitle": "1 条独立面经",
+    "terms": "寒武纪 模型量化",
+    "title": "说明模型量化的类型、原理和作用",
+    "type": "questions"
+  },
+  {
+    "id": "Q-vllm-request-flow",
+    "subtitle": "1 条独立面经",
+    "terms": "寒武纪 推理框架",
+    "title": "解释 vLLM 架构、请求链路与版本差异",
+    "type": "questions"
+  },
+  {
+    "id": "J-20261208-002",
+    "subtitle": "大模型推理与系统",
+    "terms": "Inference System Dynamics Roofline 大模型推理与系统 尾延迟 数值回归 跨层 Profiling 量化",
+    "title": "Anthropic · Performance Engineer, Inference Systems",
+    "type": "jobs"
+  },
+  {
+    "id": "J-20261209-002",
+    "subtitle": "分布式系统与算力基础设施",
+    "terms": "Core Engineering IMEX Kubernetes NCCL NVLink NVSwitch PFC/ECN RDMA RoCEv2 Slurm 分布式系统与算力基础设施",
+    "title": "Thinking Machines Lab · Network Engineer, Supercomputing",
+    "type": "jobs"
+  },
+  {
+    "id": "J-20261209-003",
+    "subtitle": "分布式系统与算力基础设施",
+    "terms": "Compute Infrastructure NCCL RDMA 分布式系统与算力基础设施 异构集群 性能基准 硬件健康 集群编排",
+    "title": "OpenAI · Software Engineer, Compute Infrastructure",
+    "type": "jobs"
+  }
+]

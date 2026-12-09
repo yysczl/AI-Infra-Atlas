@@ -1,0 +1,95 @@
+{
+  "collectedAt": "2026-12-08",
+  "commentNotes": [
+    "复核时原帖未显示可见评论。"
+  ],
+  "company": "腾讯",
+  "companyType": "互联网与大模型",
+  "department": "混元",
+  "grade": "C",
+  "id": "I-20261208-004",
+  "interviewDate": null,
+  "projectFollowups": [],
+  "publishedAt": "2026-10-15",
+  "recruitmentGroup": "未明确",
+  "recruitmentType": "未明确",
+  "reviewedOn": "2026-12-09",
+  "role": "AI Infra",
+  "roleCategory": "inference",
+  "roleLabel": "大模型推理与系统",
+  "rounds": [
+    "技术二面"
+  ],
+  "sources": [
+    {
+      "id": "S-20261208-004",
+      "nature": "公开来源",
+      "platform": "牛客网",
+      "url": "https://www.nowcoder.com/feed/main/detail/c90e13bc30a4485d930808c2e7196e5c"
+    }
+  ],
+  "wordings": [
+    {
+      "collectedAt": "2026-12-08",
+      "followUpTo": null,
+      "id": "O-20261208-004-01",
+      "kind": "project",
+      "questionId": "Q-project-ownership",
+      "round": "技术二面",
+      "sourceId": "S-20261208-004",
+      "tags": {
+        "project": "项目经历与工程能力"
+      },
+      "title": "说明项目背景、本人负责部分与实现贡献",
+      "wording": "从一个 AI Infra 项目说明自己的职责和实现贡献。"
+    },
+    {
+      "collectedAt": "2026-12-08",
+      "followUpTo": null,
+      "id": "O-20261208-004-04",
+      "kind": "system-design",
+      "questionId": "Q-cache-aware-routing",
+      "round": "技术二面",
+      "sourceId": "S-20261208-004",
+      "tags": {
+        "kv-cache": "KV Cache与动态批处理",
+        "serving": "PD分离与推理调度",
+        "system-design": "系统设计"
+      },
+      "title": "如何设计兼顾 KV 缓存命中和实例负载的推理路由？",
+      "wording": "热点实例过载时，怎样在路由评分里权衡缓存命中和实例负载？"
+    },
+    {
+      "collectedAt": "2026-12-08",
+      "followUpTo": "O-20261208-004-04",
+      "id": "O-20261208-004-05",
+      "kind": "project",
+      "questionId": "Q-cross-instance-kv",
+      "round": "技术二面",
+      "sourceId": "S-20261208-004",
+      "tags": {
+        "frameworks": "推理框架",
+        "kv-cache": "KV Cache与动态批处理",
+        "serving": "PD分离与推理调度"
+      },
+      "title": "如何实现跨实例 KV Cache 共享并与引擎调度比较？",
+      "wording": "在哪些场景值得跨实例共享 KV Cache？如何与现有调度策略比较？"
+    },
+    {
+      "collectedAt": "2026-12-08",
+      "followUpTo": null,
+      "id": "O-20261208-004-08",
+      "kind": "coding",
+      "questionId": "Q-cuda-softmax",
+      "round": "技术二面",
+      "sourceId": "S-20261208-004",
+      "tags": {
+        "coding": "现场编程与算法题",
+        "cuda": "CUDA与异构编程",
+        "operators": "GPU算子开发"
+      },
+      "title": "实现并优化 CUDA Softmax 算子",
+      "wording": "编写 Softmax 前向算子，并解释如何通过 Warp 内归约和寄存器复用优化。"
+    }
+  ]
+}

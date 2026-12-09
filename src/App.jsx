@@ -1,7 +1,7 @@
 import React, { lazy, Suspense, useCallback, useEffect, useMemo, useRef, useState } from 'react';
 import {
   Activity, AlertTriangle, ArrowLeft, ArrowRight, ArrowUpRight, BarChart3, Bookmark, BookmarkCheck,
-  BookOpen, Boxes, Braces, Cable, Check, CheckCircle2, ChevronDown, ChevronLeft,
+  BookOpen, Boxes, Braces, BriefcaseBusiness, Cable, Check, CheckCircle2, ChevronDown, ChevronLeft,
   ChevronRight, Circle, CircleHelp, Clock3, Command, Copy, Cpu, Database,
   Download, Edit3, FileText, FlaskConical, GitBranch, HardDrive,
   Layers3, LayoutDashboard, LibraryBig, ListChecks, Map, Menu, Moon, Network, NotebookPen,
@@ -20,16 +20,20 @@ import { stageAssessments, QUIZ_PASS_SCORE } from './content/stage-assessments.j
 import { COURSE_LESSON_BY_ID, COURSE_STORAGE_KEY, EMPTY_COURSE_STATE, courseHref, validateCourseState } from './features/inference-course/data.js';
 import { parseVideoRoute } from './features/videos/routes.js';
 import { parseTopicRoute } from './features/topics/routes.js';
+import { parseInterviewRoute } from './features/interviews/routes.js';
 
 const VideoArea = lazy(() => import('./features/videos/VideoArea.jsx'));
 const TopicArea = lazy(() => import('./features/topics/TopicArea.jsx'));
+const InterviewArea = lazy(() => import('./features/interviews/InterviewArea.jsx'));
+const RelatedQuestions = lazy(() => import('./features/interviews/RelatedQuestions.jsx'));
 
-const PAGE_IDS = ['dashboard', 'start', 'videos', 'topics', 'curriculum', 'map', 'resources', 'labs', 'notes', 'maintenance'];
+const PAGE_IDS = ['dashboard', 'start', 'videos', 'topics', 'interviews', 'curriculum', 'map', 'resources', 'labs', 'notes', 'maintenance'];
 const PAGE_META = {
   dashboard: { label: '首页', eyebrow: '学习首页' },
   start: { label: '新手起步', eyebrow: '第 0 步' },
   videos: { label: '科普视频', eyebrow: '视频配套资料' },
   topics: { label: '专题学习', eyebrow: '专题目录' },
+  interviews: { label: '面试与求职', eyebrow: 'Interview Atlas' },
   curriculum: { label: '学习路径', eyebrow: '课程' },
   map: { label: '知识地图', eyebrow: '知识地图' },
   resources: { label: '资源库', eyebrow: '资源库' },
@@ -42,6 +46,7 @@ const NAV_ITEMS = [
   { id: 'start', icon: Zap },
   { id: 'videos', icon: Clapperboard },
   { id: 'topics', icon: Layers3 },
+  { id: 'interviews', icon: BriefcaseBusiness },
   { id: 'curriculum', icon: BookOpen },
   { id: 'map', icon: Map },
   { id: 'resources', icon: LibraryBig },
@@ -146,21 +151,44 @@ function EmptyState({ icon: Icon = Search, title, description, action }) {
   );
 }
 
+function pageFromHash(hash) {
+  if (parseVideoRoute(hash)) return 'videos';
+  if (parseTopicRoute(hash)) return 'topics';
+  if (parseInterviewRoute(hash)) return 'interviews';
+  return hash.replace('#/', '').replace('#', '').split('?')[0];
+}
+
+function linkedTopic(hash) {
+  if (pageFromHash(hash) !== 'curriculum') return null;
+  const id = new URLSearchParams(hash.split('?')[1]).get('topic');
+  const topic = ALL_TOPICS.find(row => row.id === id);
+  return topic ? { module: topic.module, topic } : null;
+}
+
+function linkedResource(hash) {
+  if (pageFromHash(hash) !== 'resources') return null;
+  const id = new URLSearchParams(hash.split('?')[1]).get('resource');
+  return resources.find(row => row.id === id);
+}
+
 function App() {
   const initialHash = window.location.hash;
-  const initialPage = parseVideoRoute(initialHash) ? 'videos' : parseTopicRoute(initialHash) ? 'topics' : initialHash.replace('#/', '').replace('#', '').split('?')[0];
+  const initialPage = pageFromHash(initialHash);
   const [activePage, setActivePage] = useState(PAGE_IDS.includes(initialPage) ? initialPage : 'dashboard');
   const [routeHash, setRouteHash] = useState(initialHash);
   const [mobileNav, setMobileNav] = useState(false);
   const [searchOpen, setSearchOpen] = useState(false);
-  const [topicDetail, setTopicDetail] = useState(null);
-  const [selectedModuleId, setSelectedModuleId] = useState('foundations');
+  const [topicDetail, setTopicDetail] = useState(() => linkedTopic(initialHash));
+  const [selectedModuleId, setSelectedModuleId] = useState(() => linkedTopic(initialHash)?.module.id || 'foundations');
   const [selectedLabId, setSelectedLabId] = useState(() => {
     const id = initialPage === 'labs' && new URLSearchParams(initialHash.split('?')[1]).get('lab');
     return labs.some(lab => lab.id === id) ? id : labs[0].id;
   });
   const [selectedNoteId, setSelectedNoteId] = useState(builtInNotes[0]?.id);
-  const [resourceFocus, setResourceFocus] = useState({ query: '', category: 'all' });
+  const [resourceFocus, setResourceFocus] = useState(() => {
+    const resource = linkedResource(initialHash);
+    return { query: resource?.title || '', category: 'all', nonce: resource ? Date.now() : 0 };
+  });
   const [progress, setProgress] = usePersistentState(STORAGE.progress, {});
   const [bookmarks, setBookmarks] = usePersistentState(STORAGE.bookmarks, []);
   const [personalNotes, setPersonalNotes] = usePersistentState(STORAGE.notes, []);
@@ -175,6 +203,7 @@ function App() {
   }), [setSavedCourseState]);
   const [toast, setToast] = useState('');
   const topicRoute = parseTopicRoute(routeHash);
+  const interviewRoute = parseInterviewRoute(routeHash);
   const courseReturnId = new URLSearchParams(routeHash.split('?')[1]).get('courseLesson');
   const returnLesson = COURSE_LESSON_BY_ID[courseReturnId];
 
@@ -185,13 +214,23 @@ function App() {
 
   useEffect(() => { document.documentElement.dataset.theme = theme; }, [theme]);
   useEffect(() => {
-    const onHash = () => {
+    const onHash = (event) => {
       const hash = window.location.hash;
       setRouteHash(hash);
-      const topic = parseTopicRoute(hash);
-      const page = parseVideoRoute(hash) ? 'videos' : topic ? 'topics' : hash.replace('#/', '').replace('#', '').split('?')[0];
+      const page = pageFromHash(hash);
       if (PAGE_IDS.includes(page)) setActivePage(page);
-      if (topic || parseVideoRoute(hash)) { setMobileNav(false); setTopicDetail(null); }
+      if (['topics', 'videos', 'interviews'].includes(page)) { setMobileNav(false); setTopicDetail(null); }
+      const topic = linkedTopic(hash);
+      if (topic) {
+        setSelectedModuleId(topic.module.id); setTopicDetail(topic); setMobileNav(false);
+      } else if (event.oldURL && linkedTopic(new URL(event.oldURL).hash)) {
+        setTopicDetail(null);
+      }
+      const resource = linkedResource(hash);
+      if (resource) {
+        setResourceFocus({ category: 'all', query: resource.title, nonce: Date.now() });
+        setMobileNav(false);
+      }
       if (page === 'labs') {
         const id = new URLSearchParams(hash.split('?')[1]).get('lab');
         if (labs.some(lab => lab.id === id)) setSelectedLabId(id);
@@ -205,7 +244,7 @@ function App() {
       if ((event.metaKey || event.ctrlKey) && event.key.toLowerCase() === 'k') {
         event.preventDefault(); setSearchOpen((open) => !open);
       }
-      if (event.key === 'Escape') { setSearchOpen(false); setTopicDetail(null); setMobileNav(false); }
+      if (event.key === 'Escape') { setSearchOpen(false); closeTopic(); setMobileNav(false); }
     };
     window.addEventListener('keydown', onKey);
     return () => window.removeEventListener('keydown', onKey);
@@ -223,6 +262,13 @@ function App() {
     window.location.hash = `/${page}`;
     setMobileNav(false);
     window.scrollTo({ top: 0, behavior: 'smooth' });
+  }
+  function closeTopic() {
+    setTopicDetail(null);
+    if (linkedTopic(window.location.hash)) {
+      window.history.replaceState(null, '', '#/curriculum');
+      setRouteHash(window.location.hash);
+    }
   }
   function openModule(id) { setSelectedModuleId(id); navigate('curriculum'); }
   function openTopic(moduleId, topicId) {
@@ -250,6 +296,9 @@ function App() {
     openTopic={openTopic} openLab={openLab} openResources={openResources} />;
   else if (activePage === 'videos') content = <Suspense fallback={<p role="status">正在加载视频资料…</p>}><VideoArea route={parseVideoRoute(routeHash)} /></Suspense>;
   else if (activePage === 'topics') content = <Suspense fallback={<p role="status">正在加载专题…</p>}><TopicArea route={topicRoute} inferenceCourseState={inferenceCourseState} setInferenceCourseState={setInferenceCourseState} openTopic={openTopic} /></Suspense>;
+  else if (activePage === 'interviews') content = <Suspense fallback={<p role="status">正在加载面试与求职…</p>}>
+    {interviewRoute ? <InterviewArea route={interviewRoute} /> : <p role="status">正在加载面试与求职…</p>}
+  </Suspense>;
   else if (activePage === 'curriculum') content = <CurriculumPage {...shared} selectedModuleId={selectedModuleId}
     setSelectedModuleId={setSelectedModuleId} setTopicDetail={setTopicDetail} openResources={openResources}
     assessmentRecords={assessmentRecords} setAssessmentRecords={setAssessmentRecords} />;
@@ -302,7 +351,7 @@ function App() {
             <span className="breadcrumb">Infra Atlas <ChevronRight size={13} /> {PAGE_META[activePage].label}</span>
           </div>
           <div className="topbar-actions">
-            <button className="search-trigger" onClick={() => setSearchOpen(true)}><Search size={17} /><span>搜索课程、资料和实验</span><kbd><Command size={11} /> K</kbd></button>
+            <button className="search-trigger" onClick={() => setSearchOpen(true)}><Search size={17} /><span>搜索全站</span><kbd><Command size={11} /> K</kbd></button>
             <button className="icon-btn" onClick={() => setTheme(theme === 'light' ? 'dark' : 'light')} aria-label="切换明暗主题">
               {theme === 'light' ? <Moon size={18} /> : <Sun size={18} />}
             </button>
@@ -326,7 +375,7 @@ function App() {
         openLab={(id) => { setSearchOpen(false); openLab(id); }}
         openNote={(id) => { setSearchOpen(false); openNote(id); }} />}
       {topicDetail && <TopicDrawer {...topicDetail} progress={progress} setProgress={setProgress}
-        onClose={() => setTopicDetail(null)} openResources={openResources} />}
+        onClose={closeTopic} openResources={openResources} />}
       {toast && <div className="toast" role="status"><CheckCircle2 size={17} />{toast}</div>}
     </div>
   );
@@ -1068,6 +1117,7 @@ function TopicDrawer({ module, topic, progress, setProgress, onClose, openResour
       {tab === 'learn' && <div className="drawer-tab-panel" id="lesson-panel-learn" role="tabpanel" aria-labelledby="lesson-tab-learn">
         <div className="lesson-meta"><span><Clock3 size={14} />约 {lesson.minutes} 分钟</span><span>站内微课 · 无需跳转</span></div>
         <article className="markdown-body lesson-markdown"><ReactMarkdown remarkPlugins={[remarkGfm]}>{lesson.content}</ReactMarkdown></article>
+        <Suspense fallback={null}><RelatedQuestions type="topicIds" id={topic.id} /></Suspense>
         <div className="key-question"><span>思考题</span><h3>{topic.question}</h3><p>先用自己的话回答，再去练习页核对自测答案。</p></div>
         <button className="lesson-next-step" onClick={() => setTab('practice')}><span><ListChecks size={18} /><strong>读完去做一个小练习</strong></span><ArrowRight size={17} /></button>
       </div>}
@@ -1095,6 +1145,7 @@ function TopicDrawer({ module, topic, progress, setProgress, onClose, openResour
 function SearchPalette({ onClose, notes, openTopic, openResources, openLab, openNote, openInferenceLesson }) {
   const [query, setQuery] = useState('');
   const [courseMatches, setCourseMatches] = useState({ query: '', lessons: [] });
+  const [interviewMatches, setInterviewMatches] = useState({ query: '', rows: [] });
   const inputRef = useRef(null);
   useEffect(() => { inputRef.current?.focus(); }, []);
   useEffect(() => {
@@ -1103,6 +1154,9 @@ function SearchPalette({ onClose, notes, openTopic, openResources, openLab, open
     import('./features/inference-course/search.js').then(({ searchCourse }) => {
       if (!cancelled) setCourseMatches({ query, lessons: searchCourse(query) });
     }).catch(() => { if (!cancelled) setCourseMatches({ query, lessons: [] }); });
+    import('./features/interviews/search.js').then(({ searchInterviews }) => searchInterviews(query)).then(rows => {
+      if (!cancelled) setInterviewMatches({ query, rows });
+    }).catch(() => { if (!cancelled) setInterviewMatches({ query, rows: [] }); });
     return () => { cancelled = true; };
   }, [query]);
   const results = useMemo(() => {
@@ -1111,6 +1165,9 @@ function SearchPalette({ onClose, notes, openTopic, openResources, openLab, open
     const score = (text) => text.toLowerCase().includes(term);
     return [
       ...(courseMatches.query === query ? courseMatches.lessons : []).map(lesson => ({ id: lesson.id, kind: '推理入门', title: lesson.title, subtitle: lesson.summary, action: () => openInferenceLesson(lesson.id) })),
+      ...(interviewMatches.query === query ? interviewMatches.rows : []).map(row => ({
+        ...row, action: () => { onClose(); window.location.hash = row.href; },
+      })),
       ...ALL_TOPICS.filter((topic) => {
         const lesson = lessons[topic.id];
         return score(`${topic.title} ${topic.summary} ${topic.question} ${topic.module.title} ${lesson.content} ${lesson.practice} ${lesson.quiz.question}`);
@@ -1119,10 +1176,10 @@ function SearchPalette({ onClose, notes, openTopic, openResources, openLab, open
       ...labs.filter((lab) => score(`${lab.title} ${lab.subtitle} ${lab.goal}`)).map((lab) => ({ id: lab.id, kind: '实验', title: lab.title, subtitle: `${lab.level} · ${lab.subtitle}`, action: () => openLab(lab.id) })),
       ...notes.filter((note) => score(`${note.title} ${note.summary} ${note.body}`)).map((note) => ({ id: note.id, kind: '笔记', title: note.title, subtitle: note.summary, action: () => openNote(note.id) })),
     ].slice(0, 12);
-  }, [query, notes, courseMatches]);
+  }, [query, notes, courseMatches, interviewMatches, onClose, openInferenceLesson, openTopic, openResources, openLab, openNote]);
   const suggestions = ['学习率', '分布式训练', 'KV Cache', 'GPU 调度'];
   return <div className="modal-backdrop search-backdrop" onMouseDown={(event) => { if (event.target === event.currentTarget) onClose(); }}><section className="search-palette">
-    <label><Search size={22} /><input ref={inputRef} value={query} onChange={(event) => setQuery(event.target.value)} placeholder="搜索全站微课、资源、实验与笔记…" /><kbd>ESC</kbd></label>
+    <label><Search size={22} /><input ref={inputRef} value={query} onChange={(event) => setQuery(event.target.value)} placeholder="搜索课程、资源、面经和岗位…" /><kbd>ESC</kbd></label>
     {!query && <div className="search-start"><span>试试这些关键词</span><div>{suggestions.map((item) => <button key={item} onClick={() => setQuery(item)}>{item}</button>)}</div><p><Command size={13} /> K 随时唤起搜索 · 支持中文与英文项目名</p></div>}
     {query && <div className="search-results">{results.map((result) => <button key={`${result.kind}-${result.id}`} onClick={result.action}><span>{result.kind}</span><div><strong>{result.title}</strong><p>{result.subtitle}</p></div><ArrowRight size={17} /></button>)}{!results.length && <EmptyState title="没有找到相关内容" description="换一个关键词，或到资源库中按领域浏览。" />}</div>}
     {query && results.length > 0 && <div className="search-count">显示前 {results.length} 条结果</div>}

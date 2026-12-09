@@ -14,6 +14,39 @@
 - 推理课程完成情况和阅读位置继续使用 `infra-atlas-inference-course-v1`，纳入原“设置与备份”的 JSON；已有记录无需迁移。
 - 课程先修入口使用原主题抽屉，实验入口使用原实验页并提供返回课程的链接，全站搜索可检索推理课程正文。
 
+## 面试与求职
+
+`#/interviews` 进入 Interview Atlas。栏目包含情报总览、公司及面经详情、技术题库、岗位地图和趋势报告。面经带原始来源与证据等级。技术题与已核对的微课、推理专题、实验和资源互链，也可用全站搜索查找。
+
+| 目录 | 用途 |
+| --- | --- |
+| `interview-tracker/` | 本地私有采集库，保留 JSONL、Markdown、配置、日志、历史和运行状态 |
+| `scripts/interviews.mjs` 与 `scripts/interviews/` | 审核投影、快照生成、校验与回归测试 |
+| `public/interviews/` | 已审核的静态快照，包括索引、阅读文档和报告 |
+| `src/features/interviews/` | React 栏目、路由与数据读取。协议见[模块 README](src/features/interviews/README.md) |
+
+在 Atlas 根目录运行 `npm run dev`，打开 `/#/interviews`。公共仓库的检出副本可独立预览或构建。只有生成新快照才需要私有 tracker。
+
+采集事实以 tracker 的四份 JSONL 为准。内部 Markdown 由原 Python 工具生成。公开数据由私有 `data/publication.json` 逐条批准，通过字段白名单、审核摘要、引用校验和去重后写入 `public/interviews/`。公开快照中的趋势报告按上海时区采集日期统计，样本量取自获批准的面经与 JD。新增记录获批后，无需调整页面或路由。
+
+在带有本地 tracker 的工作区内使用 Node.js 和 Python 3 执行：
+
+```bash
+npm run interviews:generate
+npm run interviews:check
+npm run interviews:update
+npm run test:interviews
+npm run test:ui
+```
+
+其中 `interviews:generate` 只更新公开快照，`interviews:update` 依序更新和校验内部文档、生成公开快照、校验数据并构建网站。相同输入产生相同快照；生成或校验失败时保留上一份有效数据，修复后可重跑。每日工作流、审核规则和定时任务 Prompt 分别在本地 tracker 的 `WORKFLOW.md`、`PUBLISHING.md`、`DAILY_TASK.md`。
+
+### Git 和部署
+
+Atlas 的 Git 忽略 `interview-tracker/`。迁移后的 tracker 保有本地独立 Git 历史，旧目录继续保留。后续采集状态需随 tracker 定期做私有备份。
+
+在 Atlas 中审核并提交的内容包括代码和通过审核的 `public/interviews/` 快照。Git 提交保存本地历史，推送只把提交同步到 GitHub。仓库内未登记生产主机与部署脚本，当前主分支提交也未查到推送触发的 GitHub Actions 运行。已确认的项目部署产物是 `npm run build` 输出的 `dist/`。经确认后，沿用现有生产渠道发布该目录；公网服务只需提供静态文件。采集、审核与构建命令均在本地运行。
+
 ## 本地启动
 
 需要 Node.js 20.19+ 或 22.12+。

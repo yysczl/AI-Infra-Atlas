@@ -1,0 +1,24 @@
+{
+  "collectedThrough": "2026-12-09",
+  "counts": {
+    "companies": 6,
+    "jobs": 3,
+    "questions": 18,
+    "records": 3,
+    "reports": 4
+  },
+  "files": {
+    "companies": "companies/index.json",
+    "jobs": "jobs/index.json",
+    "overview": "overview.json",
+    "questions": "questions/index.json",
+    "records": "records/index.json",
+    "related": "related.json",
+    "reports": "reports/index.json",
+    "search": "search-index.json",
+    "taxonomy": "taxonomy.json"
+  },
+  "schemaVersion": 1,
+  "updatedAt": "2026-12-09",
+  "version": "db2f3e493e272efcc231"
+}

@@ -1,0 +1,35 @@
+{
+  "applicationCloses": null,
+  "applicationOpens": null,
+  "checkedAt": "2026-12-09",
+  "collectedAt": "2026-12-09",
+  "company": "OpenAI",
+  "companyType": "HPC与算力基础设施",
+  "department": "Compute Infrastructure",
+  "grade": "D",
+  "id": "J-20261209-003",
+  "location": "San Francisco",
+  "postedAt": null,
+  "recruitmentGroup": "社招",
+  "recruitmentType": "社会招聘",
+  "reviewedOn": "2026-12-09",
+  "role": "Software Engineer, Compute Infrastructure",
+  "roleCategory": "distributed",
+  "roleLabel": "分布式系统与算力基础设施",
+  "source": {
+    "id": "S-20261209-015",
+    "nature": "公开来源",
+    "platform": "OpenAI 招聘官网",
+    "url": "https://openai.com/careers/software-engineer-compute-infrastructure-san-francisco/"
+  },
+  "status": "官网页面可读并显示申请入口",
+  "summary": "开发和运维大规模算力平台，工作涵盖资源调度、集群生命周期、硬件健康和性能基准。",
+  "technologies": [
+    "NCCL",
+    "RDMA",
+    "异构集群",
+    "性能基准",
+    "硬件健康",
+    "集群编排"
+  ]
+}

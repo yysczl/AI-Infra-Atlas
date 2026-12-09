@@ -1,0 +1,416 @@
+[
+  {
+    "companies": [
+      "思朗科技",
+      "腾讯"
+    ],
+    "count": 2,
+    "firstCollected": "2026-12-08",
+    "firstSeen": "2026-10-14",
+    "id": "Q-project-ownership",
+    "kinds": [
+      "项目追问"
+    ],
+    "lastSeen": "2026-10-14",
+    "recruiting": [
+      "未明确",
+      "校招"
+    ],
+    "sortDate": "2026-12-08",
+    "tags": [
+      "项目经历与工程能力"
+    ],
+    "title": "说明项目背景、本人负责部分与实现贡献",
+    "wordingsCount": 2
+  },
+  {
+    "companies": [
+      "思朗科技"
+    ],
+    "count": 1,
+    "firstCollected": "2026-12-08",
+    "firstSeen": "2026-10-14",
+    "id": "Q-benchmark-design",
+    "kinds": [
+      "项目追问"
+    ],
+    "lastSeen": "2026-10-14",
+    "recruiting": [
+      "校招"
+    ],
+    "sortDate": "2026-12-08",
+    "tags": [
+      "性能分析",
+      "项目经历与工程能力"
+    ],
+    "title": "如何设计和报告算子性能基准测试？",
+    "wordingsCount": 1
+  },
+  {
+    "companies": [
+      "腾讯"
+    ],
+    "count": 1,
+    "firstCollected": "2026-12-08",
+    "firstSeen": null,
+    "id": "Q-cache-aware-routing",
+    "kinds": [
+      "系统设计题"
+    ],
+    "lastSeen": null,
+    "recruiting": [
+      "未明确"
+    ],
+    "sortDate": "2026-12-08",
+    "tags": [
+      "KV Cache与动态批处理",
+      "PD分离与推理调度",
+      "系统设计"
+    ],
+    "title": "如何设计兼顾 KV 缓存命中和实例负载的推理路由？",
+    "wordingsCount": 1
+  },
+  {
+    "companies": [
+      "寒武纪"
+    ],
+    "count": 1,
+    "firstCollected": "2026-12-08",
+    "firstSeen": null,
+    "id": "Q-cpp-template-leaks",
+    "kinds": [
+      "技术问题"
+    ],
+    "lastSeen": null,
+    "recruiting": [
+      "校招"
+    ],
+    "sortDate": "2026-12-08",
+    "tags": [
+      "C、C++、Python 与计算机基础"
+    ],
+    "title": "说明 C++ 函数模板及如何规避内存泄露",
+    "wordingsCount": 1
+  },
+  {
+    "companies": [
+      "腾讯"
+    ],
+    "count": 1,
+    "firstCollected": "2026-12-08",
+    "firstSeen": null,
+    "id": "Q-cross-instance-kv",
+    "kinds": [
+      "项目追问"
+    ],
+    "lastSeen": null,
+    "recruiting": [
+      "未明确"
+    ],
+    "sortDate": "2026-12-08",
+    "tags": [
+      "KV Cache与动态批处理",
+      "PD分离与推理调度",
+      "推理框架"
+    ],
+    "title": "如何实现跨实例 KV Cache 共享并与引擎调度比较？",
+    "wordingsCount": 1
+  },
+  {
+    "companies": [
+      "寒武纪"
+    ],
+    "count": 1,
+    "firstCollected": "2026-12-08",
+    "firstSeen": null,
+    "id": "Q-cuda-graph",
+    "kinds": [
+      "技术问题"
+    ],
+    "lastSeen": null,
+    "recruiting": [
+      "校招"
+    ],
+    "sortDate": "2026-12-08",
+    "tags": [
+      "CUDA与异构编程",
+      "Chunked Prefill与CUDA Graph"
+    ],
+    "title": "CUDA Graph 的原理、适用场景和使用限制是什么？",
+    "wordingsCount": 1
+  },
+  {
+    "companies": [
+      "腾讯"
+    ],
+    "count": 1,
+    "firstCollected": "2026-12-08",
+    "firstSeen": null,
+    "id": "Q-cuda-softmax",
+    "kinds": [
+      "编程题"
+    ],
+    "lastSeen": null,
+    "recruiting": [
+      "未明确"
+    ],
+    "sortDate": "2026-12-08",
+    "tags": [
+      "CUDA与异构编程",
+      "GPU算子开发",
+      "现场编程与算法题"
+    ],
+    "title": "实现并优化 CUDA Softmax 算子",
+    "wordingsCount": 1
+  },
+  {
+    "companies": [
+      "思朗科技"
+    ],
+    "count": 1,
+    "firstCollected": "2026-12-08",
+    "firstSeen": "2026-10-14",
+    "id": "Q-cuda-thread-hierarchy",
+    "kinds": [
+      "技术问题"
+    ],
+    "lastSeen": "2026-10-14",
+    "recruiting": [
+      "校招"
+    ],
+    "sortDate": "2026-12-08",
+    "tags": [
+      "CUDA与异构编程",
+      "GPU硬件架构"
+    ],
+    "title": "解释 CUDA 线程、warp、block 及相关访存和同步",
+    "wordingsCount": 1
+  },
+  {
+    "companies": [
+      "寒武纪"
+    ],
+    "count": 1,
+    "firstCollected": "2026-12-08",
+    "firstSeen": null,
+    "id": "Q-fusion-benefit",
+    "kinds": [
+      "技术问题"
+    ],
+    "lastSeen": null,
+    "recruiting": [
+      "校招"
+    ],
+    "sortDate": "2026-12-08",
+    "tags": [
+      "AI编译器",
+      "GPU算子开发"
+    ],
+    "title": "为什么融合算子可以加速推理？",
+    "wordingsCount": 1
+  },
+  {
+    "companies": [
+      "思朗科技"
+    ],
+    "count": 1,
+    "firstCollected": "2026-12-08",
+    "firstSeen": "2026-10-14",
+    "id": "Q-gpu-memory-hierarchy",
+    "kinds": [
+      "技术问题"
+    ],
+    "lastSeen": "2026-10-14",
+    "recruiting": [
+      "校招"
+    ],
+    "sortDate": "2026-12-08",
+    "tags": [
+      "GPU硬件架构",
+      "GPU访存优化"
+    ],
+    "title": "GPU 的存储层级与各层用途是什么？",
+    "wordingsCount": 1
+  },
+  {
+    "companies": [
+      "寒武纪"
+    ],
+    "count": 1,
+    "firstCollected": "2026-12-08",
+    "firstSeen": null,
+    "id": "Q-inference-cost-reduction",
+    "kinds": [
+      "技术问题"
+    ],
+    "lastSeen": null,
+    "recruiting": [
+      "校招"
+    ],
+    "sortDate": "2026-12-08",
+    "tags": [
+      "PD分离与推理调度",
+      "推理框架"
+    ],
+    "title": "可以用哪些手段降低大模型推理成本？",
+    "wordingsCount": 1
+  },
+  {
+    "companies": [
+      "寒武纪"
+    ],
+    "count": 1,
+    "firstCollected": "2026-12-08",
+    "firstSeen": null,
+    "id": "Q-kv-memory-estimate",
+    "kinds": [
+      "技术问题"
+    ],
+    "lastSeen": null,
+    "recruiting": [
+      "校招"
+    ],
+    "sortDate": "2026-12-08",
+    "tags": [
+      "KV Cache与动态批处理",
+      "大模型架构"
+    ],
+    "title": "如何估算 Transformer 推理的 KV Cache 显存？",
+    "wordingsCount": 1
+  },
+  {
+    "companies": [
+      "思朗科技"
+    ],
+    "count": 1,
+    "firstCollected": "2026-12-08",
+    "firstSeen": "2026-10-14",
+    "id": "Q-nsight-metrics",
+    "kinds": [
+      "项目追问"
+    ],
+    "lastSeen": "2026-10-14",
+    "recruiting": [
+      "校招"
+    ],
+    "sortDate": "2026-12-08",
+    "tags": [
+      "性能分析"
+    ],
+    "title": "怎样用 Nsight 选择指标并决定优化方向？",
+    "wordingsCount": 1
+  },
+  {
+    "companies": [
+      "思朗科技"
+    ],
+    "count": 1,
+    "firstCollected": "2026-12-08",
+    "firstSeen": "2026-10-14",
+    "id": "Q-operator-optimization",
+    "kinds": [
+      "项目追问"
+    ],
+    "lastSeen": "2026-10-14",
+    "recruiting": [
+      "校招"
+    ],
+    "sortDate": "2026-12-08",
+    "tags": [
+      "GPU算子开发",
+      "项目经历与工程能力"
+    ],
+    "title": "如何选择并验证高性能算子的优化方案？",
+    "wordingsCount": 1
+  },
+  {
+    "companies": [
+      "思朗科技"
+    ],
+    "count": 1,
+    "firstCollected": "2026-12-08",
+    "firstSeen": "2026-10-14",
+    "id": "Q-performance-bottleneck",
+    "kinds": [
+      "项目追问"
+    ],
+    "lastSeen": "2026-10-14",
+    "recruiting": [
+      "校招"
+    ],
+    "sortDate": "2026-12-08",
+    "tags": [
+      "GPU访存优化",
+      "性能分析"
+    ],
+    "title": "如何判断性能瓶颈来自计算、访存、通信或同步？",
+    "wordingsCount": 1
+  },
+  {
+    "companies": [
+      "寒武纪"
+    ],
+    "count": 1,
+    "firstCollected": "2026-12-08",
+    "firstSeen": null,
+    "id": "Q-prefix-cache",
+    "kinds": [
+      "技术问题"
+    ],
+    "lastSeen": null,
+    "recruiting": [
+      "校招"
+    ],
+    "sortDate": "2026-12-08",
+    "tags": [
+      "Chunked Prefill与CUDA Graph",
+      "KV Cache与动态批处理"
+    ],
+    "title": "解释推理引擎如何做前缀缓存",
+    "wordingsCount": 1
+  },
+  {
+    "companies": [
+      "寒武纪"
+    ],
+    "count": 1,
+    "firstCollected": "2026-12-08",
+    "firstSeen": null,
+    "id": "Q-quantization-methods",
+    "kinds": [
+      "技术问题"
+    ],
+    "lastSeen": null,
+    "recruiting": [
+      "校招"
+    ],
+    "sortDate": "2026-12-08",
+    "tags": [
+      "模型量化"
+    ],
+    "title": "说明模型量化的类型、原理和作用",
+    "wordingsCount": 1
+  },
+  {
+    "companies": [
+      "寒武纪"
+    ],
+    "count": 1,
+    "firstCollected": "2026-12-08",
+    "firstSeen": null,
+    "id": "Q-vllm-request-flow",
+    "kinds": [
+      "技术问题"
+    ],
+    "lastSeen": null,
+    "recruiting": [
+      "校招"
+    ],
+    "sortDate": "2026-12-08",
+    "tags": [
+      "推理框架"
+    ],
+    "title": "解释 vLLM 架构、请求链路与版本差异",
+    "wordingsCount": 1
+  }
+]

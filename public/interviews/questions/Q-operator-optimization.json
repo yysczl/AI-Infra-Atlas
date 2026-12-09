@@ -1,0 +1,92 @@
+{
+  "companies": [
+    "思朗科技"
+  ],
+  "count": 1,
+  "firstCollected": "2026-12-08",
+  "firstSeen": "2026-10-14",
+  "id": "Q-operator-optimization",
+  "kinds": [
+    "项目追问"
+  ],
+  "lastSeen": "2026-10-14",
+  "occurrences": [
+    {
+      "collectedAt": "2026-12-08",
+      "followUpTo": "O-20261208-001-01",
+      "followUps": [
+        {
+          "id": "O-20261208-001-03",
+          "questionId": "Q-performance-bottleneck",
+          "wording": "如何用测量结果区分计算、访存和同步瓶颈？"
+        }
+      ],
+      "id": "O-20261208-001-02",
+      "kind": "project",
+      "parent": {
+        "id": "O-20261208-001-01",
+        "questionId": "Q-project-ownership",
+        "wording": "概括项目目标，说明自己实现了哪些模块。"
+      },
+      "questionId": "Q-operator-optimization",
+      "record": {
+        "collectedAt": "2026-12-08",
+        "company": "思朗科技",
+        "companyId": "company-fc88349de9acad6a",
+        "companyType": "GPU与芯片",
+        "department": "未明确",
+        "grade": "A",
+        "id": "I-20261208-001",
+        "interviewDate": "2026-10-14",
+        "platforms": [
+          "牛客网"
+        ],
+        "publishedAt": "2026-10-16",
+        "recruitmentGroup": "校招",
+        "recruitmentType": "秋季招聘",
+        "role": "算子开发工程师",
+        "roleCategory": "gpu",
+        "roleLabel": "GPU 与高性能计算",
+        "rounds": [
+          "技术一面"
+        ],
+        "sortDate": "2026-10-14",
+        "tags": [
+          "CUDA与异构编程",
+          "GPU硬件架构",
+          "GPU算子开发",
+          "GPU访存优化",
+          "性能分析",
+          "项目经历与工程能力"
+        ],
+        "title": "思朗科技 · 算子开发工程师",
+        "wordingsCount": 7
+      },
+      "round": "技术一面",
+      "source": {
+        "id": "S-20261208-001",
+        "nature": "公开来源",
+        "platform": "牛客网",
+        "url": "https://www.nowcoder.com/feed/main/detail/b394034bb17c4ded8e13ea0caaac1d64"
+      },
+      "sourceId": "S-20261208-001",
+      "tags": {
+        "operators": "GPU算子开发",
+        "project": "项目经历与工程能力"
+      },
+      "title": "如何选择并验证高性能算子的优化方案？",
+      "wording": "结合项目说明算子实现，并解释优化方案的选择。"
+    }
+  ],
+  "recruiting": [
+    "校招"
+  ],
+  "related": {},
+  "sortDate": "2026-12-08",
+  "tags": [
+    "GPU算子开发",
+    "项目经历与工程能力"
+  ],
+  "title": "如何选择并验证高性能算子的优化方案？",
+  "wordingsCount": 1
+}
