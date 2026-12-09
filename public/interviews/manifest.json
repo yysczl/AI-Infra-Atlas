@@ -6,6 +6,6 @@
     "records": "records/index.json",
     "search": "search-index.json"
   },
-  "schemaVersion": 2,
-  "version": "74bf53ec30b786d43517"
+  "schemaVersion": 3,
+  "version": "852e6505a3f2ae45197d"
 }

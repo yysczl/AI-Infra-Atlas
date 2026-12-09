@@ -1,8 +1,8 @@
 # 面经阅读库
 
-- `#/interviews` 打开面经列表。公司和原始岗位来自已审核记录，时间范围与排序都使用面试日期，缺失时采用发帖日期。两种日期都缺失的记录排在最后。
-- `#/interviews/records/I-YYYYMMDD-NNN` 打开对应面经。旧版公司、题库、岗位和报告入口回到列表，既有的面经 ID 和详情链接继续使用。
+- `#/interviews` 打开列表。时间筛选与排序优先使用面试日期，其次用发帖日期。两种日期都缺失的记录排在最后。
+- `#/interviews/records/I-YYYYMMDD-NNN` 打开详情。旧版公司、题库、岗位和报告入口回到列表。
 
-`public/interviews/` 由 `scripts/interviews.mjs` 生成。版本 2 的静态快照包含面经索引、详情 JSON、Markdown 阅读稿、搜索索引，以及详情实际引用的已审核 JD。关键词搜索覆盖岗位、正文、评论与 JD。站内与全站搜索使用同一索引。
+版本 3 快照包含列表、搜索索引、逐条详情、阅读中引用的 JD 和明确获批的原图。正文、评论与岗位段落由共用的 Markdown 阅读组件渲染，评论及上级关系从结构化数据读取。搜索覆盖原帖标题、可见正文及图片识别文字，也可按公司或岗位名称查找。
 
-新增内容先存入私有 `interview-tracker/data/`，在 `publication.json` 审核公开稿和岗位关联，再从 Atlas 根运行 `npm run interviews:update`。公开检出副本可独立执行 `npm run check` 和 `npm run build`。
+公开数据由 `scripts/interviews.mjs` 生成到 `public/interviews/`。回环地址上的 `npm run interviews:local` 从私有原文表加载相同结构；资料变更后重启服务。日常录入和公开审核均通过数据文件完成。

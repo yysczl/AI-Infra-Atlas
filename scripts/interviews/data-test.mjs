@@ -4,52 +4,62 @@ import { tmpdir } from 'node:os';
 import { join } from 'node:path';
 import { test } from 'node:test';
 import { generate, verifySnapshot } from '../interviews.mjs';
-import { loadTracker, readJson } from './source.mjs';
-import { fixtureJob, makeTracker, nextRecordId, privateMarker, recordId, rehashReviews, writeJson } from './fixtures.mjs';
+import { loadTracker, localReading, readJson } from './source.mjs';
+import { fixtureJob, imageFile, makeTracker, nextRecordId, privateMarker, recordId, rehashReviews, writeJson } from './fixtures.mjs';
+import { buildSnapshot } from './snapshot.mjs';
 
-test('公开阅读稿、增量发布、撤回、校验失败与并行锁', () => {
+test('原文投影、私有与公开隔离、增量发布和撤回', () => {
   const root = mkdtempSync(join(tmpdir(), 'atlas-interviews-test-'));
   try {
     const tracker = join(root, 'interview-tracker');
     const output = join(root, 'public/interviews');
-    const reviewFile = join(tracker, 'data/publication.json');
-    const index = () => readJson(join(output, 'records/index.json'));
-    const article = id => readFileSync(join(output, `records/${id}.md`), 'utf8');
-    const data = makeTracker(tracker, { secondApproved: false });
+    const data = join(tracker, 'data');
+    const reviewFile = join(data, 'publication-reading.json');
+    const json = path => readJson(join(output, path));
+    const index = () => json('records/index.json');
+    const article = id => json(`records/${id}.json`);
+    const reviews = makeTracker(tracker);
 
     const initial = generate(root);
     assert.equal(initial.manifest.counts.records, 1);
     assert.equal(initial.changed, true);
     assert.deepEqual(index().map(row => row.id), [recordId]);
-    assert.match(article(recordId), /## 面经正文[\s\S]*先估算显存[\s\S]*## 评论区补充[\s\S]*原帖作者补充/);
-    assert.match(article(recordId), /## 岗位描述（JD）[\s\S]*参考岗位描述[\s\S]*任职要求[\s\S]*## 信息来源/);
-    assert(article(recordId).endsWith('- [招聘 JD · 招聘测试平台](<https://example.com/job-c>)\n'));
-    assert(!article(recordId).includes('tracking='));
-    for (const file of [`records/${recordId}.md`, `records/${recordId}.json`, `jobs/${fixtureJob}.json`, 'search-index.json']) {
-      assert(!readFileSync(join(output, file), 'utf8').includes(privateMarker), file);
+    const original = loadTracker(tracker).posts.get(recordId);
+    const first = article(recordId);
+    assert.equal(first.content, original.content);
+    assert.equal(first.images[0].inline, true);
+    assert.deepEqual(first.comments.map(({ id, parentId }) => [id, parentId]), [['abc', null], ['def', 'abc']]);
+    assert.equal(first.comments[1].publishedAt, '2026-01-03T14:30+08:00');
+    assert.equal(first.source.url, 'https://example.com/record-a');
+    assert.equal(first.jobMatch.type, 'reference');
+    assert.deepEqual(readFileSync(join(output, imageFile)), readFileSync(join(data, imageFile)));
+    assert.equal(json(`jobs/${fixtureJob}.json`).requirements, null);
+    for (const path of [`records/${recordId}.json`, `jobs/${fixtureJob}.json`, 'search-index.json']) {
+      assert(!readFileSync(join(output, path), 'utf8').includes(privateMarker), path);
     }
-    assert(!existsSync(join(output, 'questions')));
-    assert(!existsSync(join(output, 'reports')));
 
-    data.interviews[nextRecordId].status = 'approved';
-    writeJson(reviewFile, data);
+    const local = buildSnapshot(localReading(loadTracker(tracker)), data, { isPublic: false });
+    assert(local.get(`records/${recordId}.json`).includes(privateMarker));
+    assert.equal(JSON.parse(local.get(`records/${nextRecordId}.json`)).contentStatus, 'missing');
+    assert.equal(JSON.parse(local.get(`records/${nextRecordId}.json`)).content, null);
+
+    reviews.interviews[nextRecordId].status = 'approved';
+    writeJson(reviewFile, reviews);
     const next = generate(root);
     assert.equal(next.manifest.counts.records, 2);
     assert.deepEqual(index().map(row => row.id), [nextRecordId, recordId]);
-    assert.match(article(nextRecordId), /用测试序列长度估算 KV 缓存/);
-    assert.doesNotMatch(article(nextRecordId), /岗位描述|评论区补充/);
+    assert.equal(article(nextRecordId).contentStatus, 'link');
     assert.notEqual(next.manifest.version, initial.manifest.version);
+    assert.equal(generate(root).changed, false);
 
-    const input = join(tracker, 'data/interviews.jsonl');
+    const input = join(data, 'interviews.jsonl');
     const duplicate = loadTracker(tracker).interviews.get(recordId);
     appendFileSync(input, JSON.stringify(duplicate) + '\n');
     assert.equal(generate(root).changed, false);
     const lock = join(root, '.interviews-build/lock');
     mkdirSync(lock);
     assert.throws(() => generate(root), /已有公开生成任务运行/);
-    assert.deepEqual(verifySnapshot(output), next.manifest);
     rmSync(lock, { recursive: true });
-
     const fullInput = readFileSync(input, 'utf8');
     for (const bad of ['{broken\n', JSON.stringify({ ...duplicate, role: '冲突的测试岗位' }) + '\n']) {
       appendFileSync(input, bad);
@@ -58,35 +68,45 @@ test('公开阅读稿、增量发布、撤回、校验失败与并行锁', () =>
       writeFileSync(input, fullInput);
     }
 
-    const reading = data.interviews[recordId].reading;
-    const original = reading.content;
-    reading.content = '修改后需要重新审核。';
-    writeJson(reviewFile, data);
+    const config = reviews.interviews[recordId];
+    const originalPost = config.post;
+    config.post = { mode: 'excerpt', content: 'AI 整理结果', basis: '合成测试' };
+    writeJson(reviewFile, reviews);
+    assert.throws(() => generate(root), /逐字选取/);
+    config.post = { mode: 'excerpt', content: '模型显存配额', basis: '合成测试' };
+    writeJson(reviewFile, reviews);
     assert.throws(() => generate(root), /重新复核/);
-    for (const content of ['![未审核媒体](/interview-tracker/data/interviews.jsonl)', '~~~cpp\n未闭合']) {
-      reading.content = content;
-      rehashReviews(tracker, data);
-      assert.throws(() => generate(root), /公开阅读稿或评论无效/);
-    }
-    reading.content = original;
-    reading.mode = 'authorized';
-    writeJson(reviewFile, data);
-    assert.throws(() => generate(root), /缺少转载授权记录/);
-    assert.deepEqual(verifySnapshot(output), next.manifest);
-
-    reading.mode = 'summary';
-    data.jobs[fixtureJob].status = 'withheld';
-    rehashReviews(tracker, data);
+    rehashReviews(tracker, reviews);
     generate(root);
-    assert.doesNotMatch(article(recordId), /岗位描述|job-c/);
-    assert(!existsSync(join(output, `jobs/${fixtureJob}.json`)));
-    assert.equal(verifySnapshot(output).counts.records, 2);
+    assert.equal(article(recordId).content, '模型显存配额');
+    assert.equal(existsSync(join(output, imageFile)), false);
 
-    data.interviews[recordId].status = 'withheld';
-    writeJson(reviewFile, data);
+    config.post = { ...originalPost };
+    delete config.post.basis;
+    writeJson(reviewFile, reviews);
+    assert.throws(() => generate(root), /缺少公开依据/);
+    config.post = originalPost;
+    const originalComments = config.comments;
+    config.comments = [originalComments[1]];
+    writeJson(reviewFile, reviews);
+    assert.throws(() => generate(root), /上级评论/);
+    config.comments = originalComments;
+
+    reviews.jobs[fixtureJob].status = 'withheld';
+    rehashReviews(tracker, reviews);
+    assert.equal(generate(root).changed, true);
+    assert.equal(article(recordId).jobMatch, null);
+    assert(!existsSync(join(output, `jobs/${fixtureJob}.json`)));
+    const valid = verifySnapshot(output);
+    appendFileSync(join(data, imageFile), 'tampered');
+    assert.throws(() => generate(root), /图片格式或摘要无效/);
+    assert.deepEqual(verifySnapshot(output), valid);
+
+    reviews.interviews[recordId].status = 'withheld';
+    writeJson(reviewFile, reviews);
     assert.equal(generate(root).manifest.counts.records, 1);
-    assert.equal(verifySnapshot(output).counts.records, 1);
     assert(!existsSync(join(output, `records/${recordId}.json`)));
+    assert(!existsSync(join(output, imageFile)));
   } finally {
     rmSync(root, { recursive: true, force: true });
   }

@@ -1,15 +1,13 @@
 import { existsSync, readFileSync } from 'node:fs';
 import { join } from 'node:path';
-import {
-  byId, canonical, hash, ID, keysAre, kinds, publicUrl, requireThat, safeText, unknown, validDate,
-} from './format.mjs';
+import { byId, hash, ID, keysAre, publicUrl, requireThat, unknown, validDate } from './format.mjs';
+import { inspectMarkdown, isBody, mediaPath, validateThread } from './validate.mjs';
 
-export function readJson(path) {
-  return JSON.parse(readFileSync(path, 'utf8'));
-}
+export const readJson = path => JSON.parse(readFileSync(path, 'utf8'));
 
-function readJsonl(path, kind) {
+function readJsonl(path, kind, optional = false) {
   const rows = new Map();
+  if (optional && !existsSync(path)) return rows;
   for (const [index, line] of readFileSync(path, 'utf8').split(/\r?\n/).entries()) {
     if (!line.trim()) continue;
     let row;
@@ -19,159 +17,214 @@ function readJsonl(path, kind) {
       throw new Error(`${kind} 第 ${index + 1} 行无法解析为 JSON`);
     }
     requireThat(ID[kind].test(row?.id), `${kind} 第 ${index + 1} 行 ID 无效`);
-    if (rows.has(row.id)) {
-      requireThat(hash(rows.get(row.id)) === hash(row), `${row.id} 存在冲突的重复记录`);
-    } else {
-      rows.set(row.id, row);
-    }
+    if (rows.has(row.id)) requireThat(hash(rows.get(row.id)) === hash(row), `${row.id} 存在冲突的重复记录`);
+    else rows.set(row.id, row);
   }
   return rows;
 }
 
 export function loadTracker(root) {
-  const read = (file, kind) => readJsonl(join(root, 'data', `${file}.jsonl`), kind);
-  const publicationPath = join(root, 'data/publication.json');
+  const read = (file, kind, optional) => readJsonl(join(root, 'data', `${file}.jsonl`), kind, optional);
+  const publicationPath = join(root, 'data/publication-reading.json');
   const publication = existsSync(publicationPath) ? readJson(publicationPath)
-    : { schemaVersion: 1, interviews: {}, jobs: {} };
-  requireThat(keysAre(publication, ['schemaVersion', 'interviews', 'jobs'])
-    && publication.schemaVersion === 1, 'publication.json 的格式或版本无效');
+    : { schemaVersion: 2, interviews: {}, jobs: {} };
+  requireThat(keysAre(publication, ['schemaVersion', 'interviews', 'jobs']) && publication.schemaVersion === 2,
+    'publication-reading.json 的格式或版本无效');
   const tracker = {
-    interviews: read('interviews', 'records'), jobs: read('jobs', 'jobs'),
-    wordings: read('questions', 'occurrences'), sources: read('sources', 'sources'),
-    taxonomy: readJson(join(root, 'config/taxonomy.json')),
-    groups: readJson(join(root, 'config/company-list.json')).watch_groups,
+    interviews: read('interviews', 'records'), jobs: read('jobs', 'jobs'), sources: read('sources', 'sources'),
+    posts: read('post-originals', 'records', true), descriptions: read('job-originals', 'jobs', true),
+    recruitmentGroups: readJson(join(root, 'config/taxonomy.json')).recruitment_groups,
     publication,
   };
-  // Reject broken fact links even if the affected rows await review.
   for (const row of tracker.interviews.values()) {
     requireThat(row.source_ids?.length && row.source_ids.every(id => tracker.sources.has(id))
       && (!row.parent_source_id || tracker.sources.has(row.parent_source_id)), `${row.id} 缺少面经来源`);
-  }
-  for (const row of tracker.wordings.values()) {
-    const interview = tracker.interviews.get(row.interview_id);
-    const parent = tracker.wordings.get(row.follow_up_to);
-    requireThat(interview?.source_ids.includes(row.source_id) && ID.questions.test(row.question_id)
-      && (!row.follow_up_to || (parent?.interview_id === row.interview_id && parent.id < row.id)),
-    `${row.id} 问法引用无效`);
+    for (const match of row.job_matches ?? []) {
+      requireThat(tracker.jobs.has(match.job_id) && ['matched', 'reference'].includes(match.type),
+        `${row.id} 岗位关联无效`);
+    }
   }
   for (const row of tracker.jobs.values()) {
     requireThat(tracker.sources.has(row.source_id), `${row.id} 缺少岗位来源`);
   }
+  for (const post of tracker.posts.values()) {
+    const row = tracker.interviews.get(post.id);
+    requireThat(row && post.sourceId === row.source_ids[0] && isBody(post.title)
+      && ['full', 'partial', 'missing'].includes(post.scope)
+      && Array.isArray(post.images) && (post.content === null || isBody(post.content))
+      && (post.scope === 'missing' ? post.content === null && !post.images.length : post.content || post.images.length),
+    `${post.id} 原帖归档无效`);
+    validateThread(post.comments, comment => isBody(comment.content) && row.source_ids.includes(comment.sourceId));
+  }
+  for (const job of tracker.descriptions.values()) {
+    requireThat(tracker.jobs.get(job.id)?.source_id === job.sourceId && isBody(job.title)
+      && ['full', 'partial'].includes(job.scope)
+      && [job.responsibilities, job.requirements].every(value => value === null || isBody(value))
+      && (job.responsibilities || job.requirements), `${job.id} 原始岗位描述无效`);
+  }
   return tracker;
 }
 
-function sourceView(row) {
-  requireThat(row && !row.disposition && !/登录|付费|私有|下架|移除|访问受限/.test(row.access || '')
-    && !['未读', '仅页面框架'].includes(row.access), '公开来源不可用或访问范围未经确认');
-  return {
-    id: row.id, platform: row.platform, url: publicUrl(row.url),
-    nature: /转载|转录|二手|镜像/.test(row.access) ? '转载或二手资料' : '公开来源',
-  };
+function sourceView(tracker, id, isPublic) {
+  const row = tracker.sources.get(id);
+  requireThat(row, `${id} 缺少来源`);
+  if (isPublic) {
+    requireThat(!row.disposition && !/登录|付费|私有|下架|移除|访问受限/.test(row.access || '')
+      && !['未读', '仅页面框架'].includes(row.access), `${id} 来源当前无法公开核验`);
+  }
+  let url;
+  try {
+    url = publicUrl(row.url);
+  } catch (error) {
+    if (isPublic) throw error;
+    url = null;
+  }
+  return { id: row.id, platform: row.platform, url };
 }
 
-function sourceIdentity(sources, source) {
+function sourceIdentity(tracker, row) {
   const visited = new Set();
+  let source = tracker.sources.get(row.source_ids[0]);
   while (source?.relation === 'duplicate') {
     requireThat(!visited.has(source.id), '转载来源存在循环引用');
     visited.add(source.id);
-    source = sources.get(source.related_source_id);
+    source = tracker.sources.get(source.related_source_id);
   }
   requireThat(source, '转载缺少原始来源');
   const url = new URL(publicUrl(source.url));
   url.hash = '';
   url.pathname = url.pathname.replace(/\/$/, '');
-  return url.href;
+  return [url.href, row.comment_id ?? null, row.segment_id ?? null];
 }
 
-function metadata(tracker, row, reviewedOn) {
-  const { taxonomy, groups } = tracker;
-  const companyType = Object.entries(groups).find(([, companies]) => companies.includes(row.company))?.[0] || unknown;
-  return {
-    id: row.id, company: row.company, companyType, department: row.department, role: row.role,
-    roleCategory: row.role_category, roleLabel: taxonomy.roles[row.role_category],
-    recruitmentType: row.recruitment_type, recruitmentGroup: taxonomy.recruitment_groups[row.recruitment_type],
-    collectedAt: row.collected_at, reviewedOn,
-  };
+function postBody(content, images, isPublic) {
+  requireThat(images.every(image => typeof image.file === 'string' && mediaPath.test(image.file)), '原图路径无效');
+  const inline = content === null ? new Set() : inspectMarkdown(content, new Set(images.map(image => image.file)), isPublic);
+  return { content, images: images.map(({ file, alt, ocr }) => ({ file, alt, ocr, inline: inline.has(file) })) };
 }
 
-function reviewedMarkdown(row, config, field) {
-  const draft = config[field];
-  if (draft === undefined) return {};
-  requireThat(draft && ['summary', 'authorized'].includes(draft.mode), `${row.id} 缺少公开稿类型`);
-  if (draft.mode === 'authorized') {
-    requireThat(typeof row.republication_permission === 'string' && row.republication_permission.trim(),
-      `${row.id} 缺少转载授权记录`);
+function reviewContent(review, original, context) {
+  requireThat(isBody(review.basis), `${context} 缺少公开依据`);
+  if (review.mode === 'full') {
+    requireThat(original.scope === 'full', `${context} 完整发布需要完整原文`);
+    return original.content;
   }
-  return { [field]: draft };
+  requireThat(review.mode === 'excerpt' && isBody(review.content) && original.content?.includes(review.content),
+    `${context} 公开摘录须从原文逐字选取`);
+  return review.content;
+}
+
+function selectPost(post, config) {
+  if (config.post.mode === 'link') return { contentStatus: 'link', content: null, images: [] };
+  requireThat(post, '公开原文需要对应的归档记录');
+  const content = reviewContent(config.post, post, post.id);
+  const selected = config.post.images ?? [];
+  requireThat(Array.isArray(selected) && new Set(selected).size === selected.length
+    && selected.every(file => post.images.some(image => image.file === file)), '公开图片须从原始图片中选取');
+  const images = post.images.filter(image => selected.includes(image.file));
+  requireThat(content || images.length, '公开原文须包含正文或图片');
+  return { contentStatus: config.post.mode, ...postBody(content, images, true) };
+}
+
+function commentView(tracker, comment, content, contentStatus, isPublic) {
+  const { id, parentId, kind, publishedAt, sourceId } = comment;
+  return { id, parentId, kind, publishedAt, content, contentStatus, source: sourceView(tracker, sourceId, isPublic) };
+}
+
+function jobView(tracker, row, original, responsibilities, requirements, status, isPublic) {
+  return { id: row.id, company: row.company, title: original.title, responsibilities, requirements,
+    publishedAt: row.posted_at ?? null, contentStatus: status, source: sourceView(tracker, row.source_id, isPublic) };
+}
+
+function recordView(tracker, row, title, body, comments, jobMatch, isPublic) {
+  return { id: row.id, company: row.company, role: row.role, grade: row.grade, recruitmentType: row.recruitment_type,
+    recruitmentGroup: tracker.recruitmentGroups[row.recruitment_type] ?? row.recruitment_type ?? unknown,
+    rounds: row.rounds, interviewDate: row.interview_date ?? null, publishedAt: row.published_at ?? null,
+    title, ...body, comments, jobMatch, source: sourceView(tracker, row.source_ids[0], isPublic) };
+}
+
+function matchFor(tracker, row, id) {
+  const job = tracker.jobs.get(id);
+  const match = row.job_matches?.find(item => item.job_id === id);
+  requireThat(job && match && row.company === job.company && row.company !== unknown, `${row.id} 缺少同公司岗位关联`);
+  if (match.type === 'matched') {
+    requireThat(isBody(match.evidence)
+      && (row.department === job.department || [row.department, job.department].includes(unknown))
+      && (row.recruitment_type === job.recruitment_type
+        || tracker.recruitmentGroups[row.recruitment_type] && tracker.recruitmentGroups[row.recruitment_type] === tracker.recruitmentGroups[job.recruitment_type]),
+    `${row.id} 岗位关联缺少证据，或部门、招聘类型不一致`);
+  }
+  return { id, type: match.type };
 }
 
 export function candidate(tracker, type, id) {
   const config = tracker.publication[type]?.[id];
   const row = tracker[type]?.get(id);
-  requireThat(row && config, `${id} 找不到事实或审核条目`);
-  requireThat(validDate(config.reviewedOn) && config.reviewedOn >= row.collected_at, `${id} 审核日期无效`);
-  const main = metadata(tracker, row, config.reviewedOn);
+  requireThat(row && config && validDate(config.reviewedOn) && config.reviewedOn >= row.collected_at,
+    `${id} 找不到事实或有效的审核日期`);
   if (type === 'jobs') {
-    requireThat(keysAre(config, ['status', 'reviewedOn', 'digest', 'summary',
-      ...(Object.hasOwn(config, 'description') ? ['description'] : [])]), `${id} JD 审核字段无效`);
-    return {
-      ...main, grade: row.grade, technologies: row.technologies, summary: config.summary,
-      location: row.location, status: row.status, postedAt: row.posted_at, checkedAt: row.last_checked,
-      applicationOpens: row.application_opens, applicationCloses: row.application_closes,
-      source: sourceView(tracker.sources.get(row.source_id)),
-      ...reviewedMarkdown(row, config, 'description'),
-    };
+    const original = tracker.descriptions.get(id);
+    requireThat(original && ['full', 'excerpt'].includes(config.mode) && isBody(config.basis),
+      `${id} 缺少岗位原文或公开依据`);
+    const select = field => config.mode === 'full'
+      ? reviewContent(config, { scope: original.scope, content: original[field] }, id)
+      : config[field] === null ? null : reviewContent({ ...config, content: config[field] },
+        { content: original[field] }, `${id} ${field}`);
+    return jobView(tracker, row, original, select('responsibilities'), select('requirements'), config.mode, true);
   }
 
-  requireThat(keysAre(config, ['status', 'reviewedOn', 'digest', 'sourceIds', 'wordings', 'projectFollowups', 'commentNotes',
-    ...(Object.hasOwn(config, 'reading') ? ['reading'] : [])]),
-    `${id} 面经审核字段无效`);
   requireThat(row.unit === 'single' && row.dedup_status === 'confirmed_unique',
-    `${id} 只有已去重并可归属的独立面经可以公开`);
-  requireThat(Array.isArray(config.sourceIds) && config.sourceIds.includes(row.source_ids[0])
-    && config.sourceIds.every(sid => row.source_ids.includes(sid)), `${id} 公开来源与面经不一致`);
-  const sources = [...new Set([row.source_ids[0], ...config.sourceIds])].map(sid => sourceView(tracker.sources.get(sid)));
-  const match = config.reading?.jobMatch;
-  if (match) {
-    const job = tracker.jobs.get(match.id);
-    requireThat(job && job.company === row.company && row.company !== unknown, `${id} 岗位关联缺少同公司来源`);
-  }
-  const wordings = Object.entries(config.wordings).map(([oid, wording]) => {
-    const item = tracker.wordings.get(oid);
-    requireThat(item?.interview_id === id && config.sourceIds.includes(item.source_id)
-      && row.rounds.includes(item.round) && Object.hasOwn(kinds, item.kind), `${oid} 未找到匹配的问法、轮次或来源`);
-    return {
-      id: oid, questionId: item.question_id, title: item.question,
-      tags: Object.fromEntries(item.tags.map(tag => [tag, tracker.taxonomy.topics[tag]])),
-      sourceId: item.source_id, wording, kind: item.kind, round: item.round,
-      followUpTo: Object.hasOwn(config.wordings, item.follow_up_to) ? item.follow_up_to : null,
-      collectedAt: item.collected_at ?? row.collected_at,
-    };
-  }).sort(byId);
-  // These keys are used only to reject duplicate publication, never emitted.
-  const source = tracker.sources.get(row.source_ids[0]);
-  return {
-    ...main, grade: row.grade, rounds: row.rounds, interviewDate: row.interview_date, publishedAt: row.published_at,
-    sources, wordings, projectFollowups: config.projectFollowups, commentNotes: config.commentNotes,
-    ...reviewedMarkdown(row, config, 'reading'),
-    identity: [sourceIdentity(tracker.sources, source), row.comment_id ?? null, row.segment_id ?? null],
-  };
+    `${id} 只有已去重的独立面经可以公开`);
+  const post = tracker.posts.get(id);
+  requireThat(config.post && (config.title === null || config.title === (post?.title ?? tracker.sources.get(row.source_ids[0]).title))
+    && Array.isArray(config.comments), `${id} 缺少审核范围或标题与原帖不一致`);
+  const seen = new Set();
+  const reviews = new Map(config.comments.map(review => [review.id, review]));
+  const comments = (post?.comments ?? []).flatMap(comment => {
+    const review = reviews.get(comment.id);
+    if (!review) return [];
+    seen.add(comment.id);
+    const content = reviewContent(review, { ...comment, scope: 'full' }, `${id} 评论 ${comment.id}`);
+    return [commentView(tracker, comment, content, review.mode, true)];
+  });
+  requireThat(seen.size === config.comments.length, `${id} 评论审核条目无效或重复`);
+  validateThread(comments, () => true);
+  const match = config.jobId === null ? null : matchFor(tracker, row, config.jobId);
+  return { ...recordView(tracker, row, config.title, selectPost(post, config), comments, match, true),
+    reviewedOn: config.reviewedOn, identity: sourceIdentity(tracker, row) };
 }
 
 export function approved(tracker) {
   const identities = new Set();
   const select = type => Object.entries(tracker.publication[type]).flatMap(([id, entry]) => {
-    requireThat(tracker[type].has(id) && ['pending', 'approved', 'withheld'].includes(entry.status),
-      `${id} 审核状态无效或事实记录不存在`);
+    requireThat(tracker[type].has(id) && ['pending', 'approved', 'withheld'].includes(entry.status), `${id} 审核状态无效`);
     if (entry.status !== 'approved') return [];
-    const { identity, ...view } = candidate(tracker, type, id);
-    requireThat(hash(view) === entry.digest, `${id} 当前公开投影与已审核摘要不同，请重新复核`);
+    const { identity, reviewedOn, ...view } = candidate(tracker, type, id);
+    requireThat(hash({ ...view, reviewedOn: reviewedOn ?? entry.reviewedOn }) === entry.digest,
+      `${id} 当前公开投影与已审核摘要不同，请重新复核`);
     if (identity) {
       const key = JSON.stringify(identity);
       requireThat(!identities.has(key), `${id} 和已公开记录属于同一来源场次`);
       identities.add(key);
     }
-    return [canonical(view)];
+    return [view];
   }).sort(byId);
   return { records: select('interviews'), jobs: select('jobs') };
+}
+
+export function localReading(tracker) {
+  const jobs = [...tracker.descriptions.values()].map(original => jobView(tracker, tracker.jobs.get(original.id),
+    original, original.responsibilities, original.requirements, original.scope, false));
+  const records = [...tracker.interviews.values()].map(row => {
+    const post = tracker.posts.get(row.id);
+    const match = row.job_matches?.find(item => item.type === 'matched' && tracker.descriptions.has(item.job_id))
+      ?? row.job_matches?.find(item => tracker.descriptions.has(item.job_id));
+    const body = post ? postBody(post.content, post.images, false) : { content: null, images: [] };
+    const comments = (post?.comments ?? []).map(comment => commentView(tracker, comment, comment.content, 'full', false));
+    const source = tracker.sources.get(row.source_ids[0]);
+    const title = post?.title ?? (['正文和当前可见评论', '公开正文节选'].includes(source.access) ? source.title : null);
+    return recordView(tracker, row, title, { ...body, contentStatus: post?.scope ?? 'missing' },
+      comments, match ? matchFor(tracker, row, match.job_id) : null, false);
+  });
+  return { records, jobs };
 }

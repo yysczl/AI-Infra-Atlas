@@ -9,12 +9,14 @@
     "check": "node scripts/validate-content.mjs && node scripts/interviews.mjs check --public",
     "check:links": "node scripts/check-links.mjs",
     "test:ui": "node scripts/smoke-test.mjs",
+    "test:ui:interviews-local": "node scripts/smoke-test.mjs --interviews-local",
     "build": "npm run check && vite build",
     "preview": "vite preview",
+    "interviews:local": "vite --mode interviews-local --host 127.0.0.1",
     "interviews:generate": "node scripts/interviews.mjs generate",
     "interviews:check": "node scripts/interviews.mjs check",
     "interviews:review": "node scripts/interviews.mjs review",
-    "interviews:update": "python3 interview-tracker/tools/build.py && python3 interview-tracker/tools/build.py --check && npm run interviews:generate && npm run interviews:check && npm run build",
+    "interviews:update": "npm run interviews:generate && npm run interviews:check && npm run build",
     "test:interviews": "node --test scripts/interviews/data-test.mjs"
   },
   "dependencies": {

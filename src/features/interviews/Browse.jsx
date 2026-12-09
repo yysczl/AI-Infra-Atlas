@@ -44,38 +44,31 @@ export default function Browse({ rows, filters, setFilters }) {
   return <>
     <header className="page-title-row interview-heading"><h1>面经</h1></header>
     <div className="interview-library">
-      <nav className="interview-companies" aria-label="公司目录">
-        <h2>公司</h2>
-        {['', ...companies].map(name => <button key={name} type="button" aria-pressed={company === name}
-          onClick={() => selectCompany(name)}>{name || '全部公司'}</button>)}
-      </nav>
-      <div className="interview-results">
-        <div className="interview-filters">
-          <label className="interview-search">关键词搜索
-            <span className="interview-search-box"><Search size={17} aria-hidden="true" />
-              <input type="search" value={query} placeholder="搜索岗位、正文、评论或 JD" onChange={event => update('query', event.target.value)} />
-            </span>
-          </label>
-          <FilterSelect className="interview-company-select" label="公司名称" all="全部公司" items={companies} value={company} onChange={selectCompany} />
-          <FilterSelect label="岗位名称" all="全部岗位" items={roles} value={role} onChange={value => update('role', value)} />
-          <FilterSelect label="招聘类型" all="全部类型" items={['校招', '社招', '实习']} value={recruitment} onChange={value => update('recruitment', value)} />
-          <label>起始日期 <input type="date" value={from} onChange={event => update('from', event.target.value)} /></label>
-          <label>截止日期 <input type="date" value={to} onChange={event => update('to', event.target.value)} /></label>
-        </div>
-        {Object.values(filters).some(Boolean) && <button type="button" className="interview-reset"
-          onClick={() => setFilters(emptyFilters)}>清除筛选</button>}
-        {term && results?.term !== term ? <p className="interview-status" role="status">正在搜索面经…</p>
-          : term && results.error ? <p className="interview-status" role="alert">搜索加载失败，请刷新页面重试。</p>
-          : filtered.length ? <ul className="interview-list" aria-label="面经列表">
-            {filtered.map(row => <li key={row.id}>
-              <a className="interview-row" href={interviewsHref(row.id)}>
-                <strong>{known(row.company) ? row.company : '公司未明确'} — {row.role}</strong>
-                {row.title && <span className="interview-original-title">{row.title}</span>}
-                <RecordMeta row={row} />
-              </a>
-            </li>)}
-          </ul> : <p className="interview-status" role="status">{rows.length ? '没有符合筛选条件的面经。' : '暂无已发布的面经。'}</p>}
+      <div className="interview-filters">
+        <label className="interview-search">关键词搜索
+          <span className="interview-search-box"><Search size={17} aria-hidden="true" />
+            <input type="search" value={query} placeholder="搜索原帖标题或正文" onChange={event => update('query', event.target.value)} />
+          </span>
+        </label>
+        <FilterSelect label="公司名称" all="全部公司" items={companies} value={company} onChange={selectCompany} />
+        <FilterSelect label="岗位名称" all="全部岗位" items={roles} value={role} onChange={value => update('role', value)} />
+        <FilterSelect label="招聘类型" all="全部类型" items={options(rows.map(row => row.recruitmentGroup))} value={recruitment} onChange={value => update('recruitment', value)} />
+        <label>起始日期 <input type="date" value={from} onChange={event => update('from', event.target.value)} /></label>
+        <label>截止日期 <input type="date" value={to} onChange={event => update('to', event.target.value)} /></label>
       </div>
+      {Object.values(filters).some(Boolean) && <button type="button" className="interview-reset"
+        onClick={() => setFilters(emptyFilters)}>清除筛选</button>}
+      {term && results?.term !== term ? <p className="interview-status" role="status">正在搜索面经…</p>
+        : term && results.error ? <p className="interview-status" role="alert">搜索加载失败，请刷新页面重试。</p>
+        : filtered.length ? <ul className="interview-list" aria-label="面经列表">
+          {filtered.map(row => <li key={row.id}>
+            <a className="interview-row" href={interviewsHref(row.id)}>
+              <strong>{known(row.company) ? row.company : '公司未明确'} — {row.role}</strong>
+              {row.title && <span className="interview-original-title">{row.title}</span>}
+              <RecordMeta row={row} />
+            </a>
+          </li>)}
+        </ul> : <p className="interview-status" role="status">{rows.length ? '没有符合筛选条件的面经。' : '暂无已发布的面经。'}</p>}
     </div>
   </>;
 }

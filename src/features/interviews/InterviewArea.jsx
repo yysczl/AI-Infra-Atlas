@@ -8,10 +8,9 @@ import './styles.css';
 async function fetchPage(id) {
   const manifest = await loadManifest();
   if (!id) return { rows: await loadPublic(manifest.files.records) };
-  const path = `records/${id}.md`;
   const row = await loadPublic(`records/${id}.json`);
-  const body = await loadPublic(path).catch(() => { throw new Error('document'); });
-  return { row, body, path };
+  const job = row.jobMatch ? await loadPublic(`jobs/${row.jobMatch.id}.json`) : null;
+  return { row, job };
 }
 
 export default function InterviewArea({ route }) {

@@ -13,11 +13,6 @@ export function loadPublic(path) {
         if (path === 'manifest.json') throw new Error('unexpected document');
         throw Object.assign(new Error('missing'), { missing: true });
       }
-      if (path.endsWith('.md')) {
-        const body = await response.text();
-        if (!body.trim()) throw new Error('empty');
-        return body;
-      }
       return response.json();
     }).catch(error => {
       pending.delete(path);
@@ -29,7 +24,7 @@ export function loadPublic(path) {
 
 export async function loadManifest() {
   const manifest = await loadPublic('manifest.json');
-  if (manifest.schemaVersion !== 2 || !manifest.files?.records || !manifest.files?.search) {
+  if (manifest.schemaVersion !== 3 || !manifest.files?.records || !manifest.files?.search) {
     pending.delete('manifest.json');
     throw new Error('version');
   }

@@ -16,30 +16,19 @@
 
 ## 面经
 
-`#/interviews` 直接进入列表，支持公司、原始岗位、招聘类型、日期和关键词筛选。点开面经可阅读按原帖顺序整理的正文，以及有来源的评论补充和关联 JD。来源链接在文末。
+`#/interviews` 直接打开原帖列表。可按公司、岗位、招聘类型、时间和原帖关键词查找。详情依次显示原帖、有效评论与回复、对应 JD 和来源链接。
 
-| 目录 | 用途 |
+| 命令 | 用途 |
 | --- | --- |
-| `interview-tracker/` | 本地私有采集库，保留 JSONL、Markdown、配置、日志、历史和运行状态 |
-| `scripts/interviews.mjs` 与 `scripts/interviews/` | 审核投影、快照生成、校验与回归测试 |
-| `public/interviews/` | 已审核的面经索引、阅读文档和所引用的 JD |
-| `src/features/interviews/` | React 栏目、路由与数据读取。协议见[模块 README](src/features/interviews/README.md) |
+| `npm run dev` | 预览已审核的公开快照 |
+| `npm run interviews:local` | 用终端显示的 `127.0.0.1` 地址访问私有阅读版，新增数据后重启服务 |
+| `npm run interviews:update` | 生成公开快照、复核审核投影并构建网站 |
+| `npm run test:interviews` | 验证原文、增量、撤回、快照校验和私有数据隔离 |
+| `npm run test:ui`、`npm run test:ui:interviews-local` | 浏览器验收公开版与私有版 |
 
-在 Atlas 根目录运行 `npm run dev`，打开 `/#/interviews`。公共仓库的检出副本可独立预览或构建。只有生成新快照才需要私有 tracker。
+`interview-tracker/` 存放私有事实表、原帖、评论、JD、图片、历史与日志。历史摘要原样保留，待回访记录显示「待补充原文」。`data/publication-reading.json` 记录哪些原文、摘录和来源可公开。新增内容按数据协议入库，公开内容通过审核后随下一次构建自动展示。数据协议、采集规则、发布审核与定时任务分别见 tracker 中的 `DATA.md`、`WORKFLOW.md`、`PUBLISHING.md` 和 `DAILY_TASK.md`。
 
-采集事实以 tracker 的四份 JSONL 为准。内部 Markdown 由原 Python 工具生成。公开数据由私有 `data/publication.json` 逐条批准，通过字段白名单、审核摘要、引用校验和去重后写入 `public/interviews/`。正文、评论和 JD 的公开稿在审核文件中单独维护。新增记录获批后，无需调整页面或路由。
-
-在带有本地 tracker 的工作区内使用 Node.js 和 Python 3 执行：
-
-```bash
-npm run interviews:generate
-npm run interviews:check
-npm run interviews:update
-npm run test:interviews
-npm run test:ui
-```
-
-其中 `interviews:generate` 只更新公开快照，`interviews:update` 依序更新和校验内部文档、生成公开快照、校验数据并构建网站。相同输入产生相同快照；生成或校验失败时保留上一份有效数据，修复后可重跑。每日工作流、审核规则和定时任务 Prompt 分别在本地 tracker 的 `WORKFLOW.md`、`PUBLISHING.md`、`DAILY_TASK.md`。
+公开检出副本可独立运行 `npm run check` 和 `npm run build`。生产构建只读取 `public/interviews/` 的公开数据。相同输入生成相同快照，生成失败时保留上一份有效数据。
 
 ### Git 和部署
 

@@ -10,8 +10,7 @@
 
 ## 面经维护
 
-- 面经、问法、岗位和来源的事实记录归 `interview-tracker/data/*.jsonl`。采集前阅读该目录的 `AGENTS.md`、`WORKFLOW.md` 和 `PUBLISHING.md`，沿用原始 ID 与去重关系。
-- `interview-tracker/` 和 `.interviews-build/` 仅供本机使用。对外内容从逐条审核的白名单生成，禁止强制将私有文件加入 Atlas Git。基于真实资料的测试样本也要经过相同审核。
-- `public/interviews/` 是生成产物。修改事实表、审核记录或生成器后运行 `npm run interviews:update`。公开仓库独立构建时运行 `npm run check` 和 `npm run build`，面经数据回归运行 `npm run test:interviews`。
-- 原岗位名、招聘类型、证据分级和实际未知日期应保留。独立面经按场次去重，保留原帖叙述和追问顺序。评论中的独立候选人另建记录。JD 按来源逐条审核，关联依据写入面经，近似岗位标为参考。
-- 采集与构建均可在本地完成。只有获得当次授权后才执行 Atlas 远程推送、生产部署或更改定时任务。
+- 先读 `interview-tracker/` 的 AGENTS.md、WORKFLOW.md、DATA.md 与 PUBLISHING.md。按既有 ID 更新面经、来源和岗位事实，另表存放原帖、原始评论、原图和原始 JD。保留叙述、编号及回复次序。历史总结留档，缺原文的记录标为待补。
+- `interview-tracker/` 和 `.interviews-build/` 仅供本机使用。公开内容由独立审核表生成，限已核验的原文、摘录和原链接。私有文件及基于真实资料的测试样本按同一发布规则处理。
+- 修改数据后运行 `npm run interviews:update` 和 `npm run test:interviews`。私有版使用 `npm run interviews:local`，公开站点独立构建使用 `npm run check` 和 `npm run build`。
+- 获得当次授权后才执行 Atlas 远程推送、生产部署或更改定时任务。

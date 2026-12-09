@@ -14,7 +14,8 @@ import { testInterviewPages } from './interviews/browser-test.mjs';
 const root = join(dirname(fileURLToPath(import.meta.url)), '..');
 const artifacts = join(root, 'artifacts');
 mkdirSync(artifacts, { recursive: true });
-const port = 4173;
+const localInterviews = process.argv.includes('--interviews-local');
+const port = localInterviews ? 4174 : 4173;
 const base = `http://127.0.0.1:${port}`;
 const chromeCandidates = [
   process.env.CHROME_PATH,
@@ -27,7 +28,8 @@ if (!executablePath) {
   console.error('未找到 Chrome。请通过 CHROME_PATH=/path/to/chrome npm run test:ui 指定浏览器。');
   process.exit(1);
 }
-const server = spawn(process.execPath, [join(root, 'node_modules/vite/bin/vite.js'), '--host', '127.0.0.1', '--port', String(port), '--strictPort'], { cwd: root, stdio: 'pipe' });
+const server = spawn(process.execPath, [join(root, 'node_modules/vite/bin/vite.js'), '--host', '127.0.0.1', '--port', String(port), '--strictPort',
+  ...(localInterviews ? ['--mode', 'interviews-local'] : [])], { cwd: root, stdio: 'pipe' });
 let serverOutput = '';
 server.stdout.on('data', (chunk) => { serverOutput += chunk; });
 server.stderr.on('data', (chunk) => { serverOutput += chunk; });
@@ -557,7 +559,7 @@ try {
   await page.locator('.video-markdown').getByRole('heading', { name: '一条聊天消息背后，究竟有多少台机器在忙？', exact: true }).waitFor();
   console.log('✓ 科普视频导航、独立课件、资料下载、文章目录深链接、手机布局、无效地址与加载重试');
 
-  await testInterviewPages({ browser, base, artifacts });
+  await testInterviewPages({ browser, base, artifacts, local: localInterviews });
 
   assert(runtimeErrors.length === 0, `浏览器运行错误：${runtimeErrors.join(' | ')}`);
   console.log('✓ 没有捕获到浏览器运行错误');

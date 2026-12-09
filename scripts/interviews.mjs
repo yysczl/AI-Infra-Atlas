@@ -31,11 +31,11 @@ export function verifySnapshot(directory, expected) {
         return row;
       });
     }
-    expected = buildSnapshot(details);
+    expected = buildSnapshot(details, directory);
   }
   requireThat(paths.length === expected.size && paths.every(path => expected.has(path)), '公开目录存在缺失或额外文件');
   for (const [path, body] of expected) {
-    requireThat(readFileSync(join(directory, path), 'utf8') === body, `公开数据不一致 ${path}`);
+    requireThat(readFileSync(join(directory, path)).equals(Buffer.from(body)), `公开数据不一致 ${path}`);
   }
   return JSON.parse(expected.get('manifest.json'));
 }
@@ -56,7 +56,7 @@ export function generate(rootDir = root, trackerDir = join(rootDir, 'interview-t
   try {
     // Recover the previous snapshot if an interrupted swap left the output absent.
     if (existsSync(previous) && !existsSync(output)) renameSync(previous, output);
-    const snapshot = buildSnapshot(approved(loadTracker(trackerDir)));
+    const snapshot = buildSnapshot(approved(loadTracker(trackerDir)), join(trackerDir, 'data'));
     if (existsSync(output)) {
       try {
         return { changed: false, manifest: verifySnapshot(output, snapshot) };
@@ -91,13 +91,15 @@ function main([command, arg, id]) {
   const trackerRoot = join(root, 'interview-tracker');
   if (command === 'review') {
     requireThat(['interviews', 'jobs'].includes(arg) && id, '用法：review interviews|jobs ID');
-    const { identity, ...view } = candidate(loadTracker(trackerRoot), arg, id);
-    console.log(JSON.stringify({ digest: hash(view), payload: canonical(view) }, null, 2));
+    const tracker = loadTracker(trackerRoot);
+    const { identity, ...view } = candidate(tracker, arg, id);
+    const reviewed = { ...view, reviewedOn: tracker.publication[arg][id].reviewedOn };
+    console.log(JSON.stringify({ digest: hash(reviewed), payload: canonical(reviewed) }, null, 2));
     return;
   }
   if (command === 'check') {
     const trackerExists = existsSync(trackerRoot);
-    const expected = arg === '--public' || !trackerExists ? null : buildSnapshot(approved(loadTracker(trackerRoot)));
+    const expected = arg === '--public' || !trackerExists ? null : buildSnapshot(approved(loadTracker(trackerRoot)), join(trackerRoot, 'data'));
     const manifest = verifySnapshot(join(root, 'public/interviews'), expected);
     console.log(`面试公开快照校验通过 ${manifest.version}${expected ? '，已与本地审核投影对照' : ''}`);
     return;

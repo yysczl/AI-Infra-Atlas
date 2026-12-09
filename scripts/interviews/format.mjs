@@ -2,17 +2,10 @@ import { createHash } from 'node:crypto';
 
 export const ID = {
   records: /^I-\d{8}-\d{3,}$/,
-  occurrences: /^O-\d{8}-\d{3,}-\d{2,}$/,
-  questions: /^Q-[a-z0-9]+(?:-[a-z0-9]+)*$/,
   jobs: /^J-\d{8}-\d{3,}$/,
   sources: /^S-\d{8}-\d{3,}$/,
 };
 export const unknown = '未明确';
-export const kinds = {
-  technical: '技术问题', project: '项目追问', coding: '编程题',
-  'system-design': '系统设计题', behavioral: '行为面',
-};
-
 export function requireThat(condition, message) {
   if (!condition) throw new Error(message);
 }

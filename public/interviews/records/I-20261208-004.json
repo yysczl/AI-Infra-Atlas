@@ -1,100 +1,24 @@
 {
-  "collectedAt": "2026-12-08",
-  "commentNotes": [],
+  "comments": [],
   "company": "腾讯",
-  "companyType": "互联网与大模型",
-  "department": "混元",
+  "content": null,
+  "contentStatus": "link",
   "grade": "C",
   "id": "I-20261208-004",
+  "images": [],
   "interviewDate": null,
-  "projectFollowups": [],
+  "jobMatch": null,
   "publishedAt": "2026-10-15",
-  "reading": {
-    "comments": [],
-    "content": "### 项目介绍与 GPU 架构\n\n题单开头要求结合做过的 AI Infra 项目或论文，说明本人的贡献以及解决过的技术难点。接下来比较 Ampere、Hopper 和 Blackwell，从 TMA 搬运、张量内存及异步调度聊到 FP4、FP6 的硬件支持。\n\n随后把比较缩小到矩阵指令：Hopper 的 WGMMA 为什么按 Warp Group 发起，Blackwell 的 UMMA 为何可以由单 Warp 发起？缩放因子怎样配合 Tensor Memory 使用？\n\n### 推理路由与仿真\n\n推理路由从线上热点实例负载不均切入。先说明怎样同时给缓存命中和实例负载打分，再解释平衡系数 λ 怎么取、调参会怎样影响命中率。下一层追问是跨实例共享 KV Cache：如何实现、适用于哪些业务场景，以及与 Dynamo 原生策略的差异和性能表现。\n\n之后转到 Intel TILE Cache 仿真项目。题单要求交代如何搭建仿真环境、在系统层做过哪些优化，以及怎样据仿真结果为业务选择并行配置和 Prefill/Decode 配比。\n\n### 稀疏算子与现场编程\n\n接着讨论 W4A4 稀疏推理 kernel。先讲基于 WMMA 的适配方法和量化精度，再解释让四个 Tile 共用一张 Bitmap 的设计，以及它对稀疏计算效率的影响。后续追问涉及 key 拆分、双缓冲、LSBD 流水线，以及选择 M16N8K64 矩阵分块的条件和依据。\n\n现场题是手写 Softmax。题单中的名称写作 `Save Softmax`。完成基本实现后，还要解释怎样用 Warp Shuffle 做归约，怎样复用寄存器来减少片上访存。\n\n### 反问\n\n最后问了团队的主要业务和当前推理瓶颈、GPU 资源怎样分配，以及调度、推理框架和底层算子各组的研发分工。",
-    "jobMatch": null,
-    "mode": "summary",
-    "title": "腾讯混元AI Infra二面"
-  },
   "recruitmentGroup": "未明确",
   "recruitmentType": "未明确",
-  "reviewedOn": "2026-12-09",
   "role": "AI Infra",
-  "roleCategory": "inference",
-  "roleLabel": "大模型推理与系统",
   "rounds": [
     "技术二面"
   ],
-  "sources": [
-    {
-      "id": "S-20261208-004",
-      "nature": "公开来源",
-      "platform": "牛客网",
-      "url": "https://www.nowcoder.com/feed/main/detail/c90e13bc30a4485d930808c2e7196e5c"
-    }
-  ],
-  "wordings": [
-    {
-      "collectedAt": "2026-12-08",
-      "followUpTo": null,
-      "id": "O-20261208-004-01",
-      "kind": "project",
-      "questionId": "Q-project-ownership",
-      "round": "技术二面",
-      "sourceId": "S-20261208-004",
-      "tags": {
-        "project": "项目经历与工程能力"
-      },
-      "title": "说明项目背景、本人负责部分与实现贡献",
-      "wording": "从一个 AI Infra 项目说明自己的职责和实现贡献。"
-    },
-    {
-      "collectedAt": "2026-12-08",
-      "followUpTo": null,
-      "id": "O-20261208-004-04",
-      "kind": "system-design",
-      "questionId": "Q-cache-aware-routing",
-      "round": "技术二面",
-      "sourceId": "S-20261208-004",
-      "tags": {
-        "kv-cache": "KV Cache与动态批处理",
-        "serving": "PD分离与推理调度",
-        "system-design": "系统设计"
-      },
-      "title": "如何设计兼顾 KV 缓存命中和实例负载的推理路由？",
-      "wording": "热点实例过载时，怎样在路由评分里权衡缓存命中和实例负载？"
-    },
-    {
-      "collectedAt": "2026-12-08",
-      "followUpTo": "O-20261208-004-04",
-      "id": "O-20261208-004-05",
-      "kind": "project",
-      "questionId": "Q-cross-instance-kv",
-      "round": "技术二面",
-      "sourceId": "S-20261208-004",
-      "tags": {
-        "frameworks": "推理框架",
-        "kv-cache": "KV Cache与动态批处理",
-        "serving": "PD分离与推理调度"
-      },
-      "title": "如何实现跨实例 KV Cache 共享并与引擎调度比较？",
-      "wording": "在哪些场景值得跨实例共享 KV Cache？如何与现有调度策略比较？"
-    },
-    {
-      "collectedAt": "2026-12-08",
-      "followUpTo": null,
-      "id": "O-20261208-004-08",
-      "kind": "coding",
-      "questionId": "Q-cuda-softmax",
-      "round": "技术二面",
-      "sourceId": "S-20261208-004",
-      "tags": {
-        "coding": "现场编程与算法题",
-        "cuda": "CUDA与异构编程",
-        "operators": "GPU算子开发"
-      },
-      "title": "实现并优化 CUDA Softmax 算子",
-      "wording": "编写 Softmax 前向算子，并解释如何通过 Warp 内归约和寄存器复用优化。"
-    }
-  ]
+  "source": {
+    "id": "S-20261208-004",
+    "platform": "牛客网",
+    "url": "https://www.nowcoder.com/feed/main/detail/c90e13bc30a4485d930808c2e7196e5c"
+  },
+  "title": "腾讯混元AI Infra二面"
 }

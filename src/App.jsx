@@ -322,9 +322,9 @@ function App() {
           <span className="brand-mark"><span>IA</span><i /></span>
           <span><strong>Infra Atlas</strong><small>AI 基础设施学习指南</small></span>
         </button>
-        <div className="sidebar-label">学习目录</div>
+        <div className="sidebar-label">{activePage === 'interviews' ? '阅读目录' : '学习目录'}</div>
         <nav className="main-nav" aria-label="主导航">
-          {NAV_ITEMS.map((item) => {
+          {NAV_ITEMS.filter(item => activePage !== 'interviews' || item.id === 'interviews').map((item) => {
             const Icon = item.icon;
             return <button key={item.id} className={activePage === item.id ? 'active' : ''} onClick={() => navigate(item.id)}>
               <Icon size={19} /><span>{PAGE_META[item.id].label}</span>
@@ -334,13 +334,15 @@ function App() {
           })}
         </nav>
         <div className="sidebar-spacer" />
-        <div className="sidebar-progress">
-          <div className="sidebar-progress-head"><span>我的学习进度</span><strong>{overallProgress}%</strong></div>
-          <div className="linear-track"><i style={{ width: `${overallProgress}%` }} /></div>
-          <p>已完成 {completedTopics} / {ALL_TOPICS.length} 个主题</p>
-          <button onClick={() => nextTopic ? openTopic(nextTopic.module.id, nextTopic.id) : navigate('curriculum')}>{nextTopic ? '继续学习' : '查看课程'} <ArrowRight size={14} /></button>
-        </div>
-        <div className="sidebar-foot"><span className="status-dot" />学习记录仅保存在当前浏览器</div>
+        {activePage !== 'interviews' && <>
+          <div className="sidebar-progress">
+            <div className="sidebar-progress-head"><span>我的学习进度</span><strong>{overallProgress}%</strong></div>
+            <div className="linear-track"><i style={{ width: `${overallProgress}%` }} /></div>
+            <p>已完成 {completedTopics} / {ALL_TOPICS.length} 个主题</p>
+            <button onClick={() => nextTopic ? openTopic(nextTopic.module.id, nextTopic.id) : navigate('curriculum')}>{nextTopic ? '继续学习' : '查看课程'} <ArrowRight size={14} /></button>
+          </div>
+          <div className="sidebar-foot"><span className="status-dot" />学习记录仅保存在当前浏览器</div>
+        </>}
       </aside>
 
       <div className="main-shell">

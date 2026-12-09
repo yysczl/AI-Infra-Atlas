@@ -1,7 +1,40 @@
 import assert from 'node:assert/strict';
+import { mkdtempSync, rmSync } from 'node:fs';
+import { tmpdir } from 'node:os';
 import { join } from 'node:path';
+import { makeTracker, recordId } from './fixtures.mjs';
+import { approved, loadTracker } from './source.mjs';
+import { buildSnapshot } from './snapshot.mjs';
 
-export async function testInterviewPages({ browser, base, artifacts }) {
+async function testOriginalFormatting(page, base) {
+  const tracker = mkdtempSync(join(tmpdir(), 'atlas-interviews-browser-'));
+  try {
+    makeTracker(tracker);
+    const snapshot = buildSnapshot(approved(loadTracker(tracker)), join(tracker, 'data'));
+    const url = `${base}/interviews/`;
+    await page.route(`${url}**`, route => {
+      const path = route.request().url().slice(url.length);
+      const body = snapshot.get(path);
+      return body ? route.fulfill({ contentType: path.endsWith('.png') ? 'image/png' : 'application/json', body })
+        : route.fulfill({ status: 404 });
+    });
+    await page.goto(`${base}/#/interviews/records/${recordId}`, { waitUntil: 'domcontentloaded' });
+    await page.getByRole('heading', { name: '原编号', exact: true }).waitFor();
+    assert.equal(await page.locator('.interview-markdown ol').first().getAttribute('start'), '3');
+    await page.locator('.interview-markdown pre code').filter({ hasText: 'auto n = 3;' }).waitFor();
+    await page.locator('.interview-markdown .katex').waitFor();
+    await page.getByAltText('合成原图').scrollIntoViewIfNeeded();
+    await page.waitForFunction(() => document.querySelector('.interview-markdown img').naturalWidth > 0);
+    await page.getByText('图片文字识别结果').waitFor();
+    await page.locator('#comment-abc #comment-def').getByText('原帖作者', { exact: true }).waitFor();
+    await page.getByText('测试作者回复。', { exact: true }).waitFor();
+    assert.equal(await page.locator('#comment-def time').getAttribute('datetime'), '2026-01-03T14:30+08:00');
+  } finally {
+    rmSync(tracker, { recursive: true, force: true });
+  }
+}
+
+export async function testInterviewPages({ browser, base, artifacts, local = false }) {
   const context = await browser.newContext({ viewport: { width: 1440, height: 1000 } });
   try {
     const page = await context.newPage();
@@ -9,8 +42,9 @@ export async function testInterviewPages({ browser, base, artifacts }) {
     page.on('pageerror', error => errors.push(error.message));
     const heading = name => page.getByRole('heading', { name, exact: true });
     const rows = page.getByRole('list', { name: '面经列表' }).getByRole('link');
-    const company = name => page.getByRole('navigation', { name: '公司目录' }).getByRole('button', { name, exact: true });
     const clear = () => page.getByRole('button', { name: '清除筛选' }).click();
+    const detailUrl = id => `${base}/interviews/records/${id}.json`;
+    const sample = 'I-20261208-001';
 
     await page.goto(`${base}/#/dashboard`);
     await page.route('**/interviews/manifest.json', route => route.fulfill({ status: 503 }), { times: 1 });
@@ -18,21 +52,22 @@ export async function testInterviewPages({ browser, base, artifacts }) {
     await heading('面经加载失败').waitFor();
     await page.getByRole('button', { name: '重新加载' }).click();
     await heading('面经').waitFor();
-    const published = await (await fetch(`${base}/interviews/records/index.json`)).json();
+    const index = await (await fetch(`${base}/interviews/records/index.json`)).json();
     assert.deepEqual(await rows.evaluateAll(nodes => nodes.map(node => node.hash)),
-      published.map(row => `#/interviews/records/${row.id}`));
-    assert.equal(await rows.filter({ hasText: '腾讯 — AI Infra' }).locator('time').getAttribute('datetime'), '2026-10-15');
-    assert.match(await rows.filter({ hasText: '腾讯 — AI Infra' }).innerText(), /发帖时间/);
-    assert.match(await rows.filter({ hasText: '思朗科技 — 算子开发工程师' }).innerText(), /面试时间 2026-10-14/);
-    await page.screenshot({ path: join(artifacts, 'interviews-list-desktop.png'), fullPage: true, animations: 'disabled' });
+      index.map(row => `#/interviews/records/${row.id}`));
+    assert.deepEqual(await page.getByRole('navigation', { name: '主导航' }).getByRole('button').allTextContents(), ['面经']);
+    assert.match(await rows.filter({ hasText: '腾讯 — AI Infra' }).first().innerText(), /发帖时间/);
+    await page.screenshot({ path: join(artifacts, `interviews-list-${local ? 'local' : 'public'}.png`), fullPage: true, animations: 'disabled' });
 
-    await company('思朗科技').click();
-    assert.equal(await rows.count(), 1);
-    await page.getByLabel('岗位名称').selectOption('算子开发工程师');
-    await page.getByLabel('招聘类型').selectOption('社招');
-    await page.getByText('没有符合筛选条件的面经。').waitFor();
+    await page.getByLabel('公司名称').selectOption('摩尔线程');
     await page.getByLabel('招聘类型').selectOption('校招');
-    assert.equal(await rows.count(), 1);
+    await page.getByLabel('起始日期').fill('2024-11-15');
+    await page.getByLabel('截止日期').fill('2024-11-15');
+    await page.getByText('没有符合筛选条件的面经。').waitFor();
+    await clear();
+    await page.getByLabel('公司名称').selectOption('思朗科技');
+    await page.getByLabel('岗位名称').selectOption('算子开发工程师');
+    await page.getByLabel('招聘类型').selectOption('校招');
     await page.getByLabel('起始日期').fill('2026-10-15');
     await page.getByText('没有符合筛选条件的面经。').waitFor();
     await page.getByLabel('起始日期').fill('2026-10-14');
@@ -40,65 +75,91 @@ export async function testInterviewPages({ browser, base, artifacts }) {
     assert.equal(await rows.count(), 1);
     await rows.first().click();
     await heading('思朗科技 — 算子开发工程师').waitFor();
-    assert.deepEqual(await page.locator('.interview-markdown h2').allTextContents(), ['面经正文', '岗位描述（JD）', '信息来源']);
-    await page.getByText('参考岗位描述。', { exact: true }).waitFor();
-    await heading('任职要求').waitFor();
+    assert.equal(await page.locator('.interview-article-heading time').count(), 2);
     const originalLink = page.getByRole('link', { name: '原始面经 · 牛客网' });
-    assert.equal(await originalLink.getAttribute('href'), 'https://www.nowcoder.com/feed/main/detail/b394034bb17c4ded8e13ea0caaac1d64');
+    const article = await (await fetch(detailUrl(sample))).json();
+    assert.equal(await originalLink.getAttribute('href'), article.source.url);
     assert.equal(await originalLink.getAttribute('target'), '_blank');
-    assert.equal(await page.locator('.interview-markdown').getByRole('link').last().getAttribute('href'),
-      'https://www.nowcoder.com/jobs/detail/463021');
-    await page.screenshot({ path: join(artifacts, 'interviews-detail-desktop.png'), fullPage: true, animations: 'disabled' });
+    assert.deepEqual(await page.locator('.interview-section > h2').allTextContents(),
+      local ? ['原始帖子', '岗位描述', '原始链接'] : ['原始帖子', '原始链接']);
+
+    if (local) {
+      assert(article.content.includes('Nsight'));
+      await page.locator('.interview-markdown').getByText(article.content, { exact: false }).waitFor();
+      await page.getByText('参考 JD', { exact: true }).waitFor();
+      const job = await (await fetch(`${base}/interviews/jobs/${article.jobMatch.id}.json`)).json();
+      await heading('岗位职责').waitFor();
+      await heading('任职要求').waitFor();
+      await page.getByText(job.requirements.slice(2), { exact: true }).waitFor();
+      assert.equal(await page.getByRole('link', { name: '招聘 JD · 牛客网' }).getAttribute('href'), job.source.url);
+    } else {
+      assert.equal(article.content, null);
+      assert.deepEqual(article.comments, []);
+      await page.getByText('请到原帖阅读正文。').waitFor();
+    }
+    await page.screenshot({ path: join(artifacts, `interviews-detail-${local ? 'local' : 'public'}.png`), fullPage: true, animations: 'disabled' });
     await page.goBack();
     await rows.first().waitFor();
-    assert.equal(await rows.count(), 1);
     assert.equal(await page.getByLabel('岗位名称').inputValue(), '算子开发工程师');
     await clear();
 
-    await page.getByLabel('关键词搜索').fill('Hessian');
-    await rows.filter({ hasText: '摩尔线程 — 深度学习平台开发' }).waitFor();
+    await page.getByLabel('关键词搜索').fill(local ? 'Nsight' : '腾讯混元');
+    await rows.first().waitFor();
     assert.equal(await rows.count(), 1);
-    await rows.first().click();
-    await heading('评论区补充').waitFor();
-    await heading('评论者补充').waitFor();
-    assert.deepEqual(await page.locator('.interview-markdown h2').allTextContents(), ['面经正文', '评论区补充', '信息来源']);
-    assert.equal(await page.getByRole('link', { name: '评论或补充 · 牛客网' }).getAttribute('href'),
-      'https://www.nowcoder.com/discuss/comment/20909914');
+    if (local) {
+      assert.match(await rows.first().innerText(), /思朗科技/);
+      await page.goto(`${base}/#/interviews/records/I-20261209-011`);
+      const moore = await (await fetch(detailUrl('I-20261209-011'))).json();
+      const [comment] = moore.comments;
+      await heading('评论区').waitFor();
+      const item = page.locator(`#comment-${comment.id}`);
+      await item.getByText(comment.content, { exact: true }).waitFor();
+      assert.equal(await item.locator('time').getAttribute('datetime'), comment.publishedAt);
+      assert.equal(await page.getByRole('link', { name: '评论来源 · 牛客网' }).getAttribute('href'), comment.source.url);
+      const unarchived = index.find(row => row.id === 'I-20261208-002');
+      await page.goto(`${base}/#/interviews/records/${unarchived.id}`);
+      await page.getByText('待补充原文', { exact: true }).waitFor();
+    } else {
+      assert.match(await rows.first().innerText(), /腾讯混元/);
+      await rows.first().click();
+      await heading('原始帖子').waitFor();
+    }
+
     await page.getByRole('button', { name: '切换明暗主题' }).click();
     await page.waitForFunction(() => document.documentElement.dataset.theme === 'dark');
     await page.setViewportSize({ width: 390, height: 844 });
-    await page.screenshot({ path: join(artifacts, 'interviews-detail-mobile-dark.png'), fullPage: true, animations: 'disabled' });
     assert(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth + 1));
-
-    await page.getByRole('link', { name: '返回面经列表' }).click();
-    await heading('面经').waitFor();
-    await clear();
-    await page.getByLabel('公司名称').selectOption('腾讯');
-    await rows.filter({ hasText: '腾讯 — AI Infra' }).waitFor();
-    assert.equal(await rows.count(), 1);
-    await clear();
-    assert(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth + 1));
-    await page.screenshot({ path: join(artifacts, 'interviews-list-mobile-dark.png'), fullPage: true, animations: 'disabled' });
-
-    await page.locator('.search-trigger').click();
-    await page.locator('.search-palette input').fill('Nsight');
-    await page.locator('.search-results button').filter({ hasText: '面经' }).filter({ hasText: '算子开发工程师' }).click();
-    await page.waitForURL('**/#/interviews/records/I-20261208-001');
-    await page.goto(`${base}/#/interviews/records/I-20261209-999`);
-    await heading('没有找到这条面经').waitFor();
     await page.goto(`${base}/#/interviews/questions`);
     await heading('面经').waitFor();
-    assert.deepEqual(errors, []);
+    await page.getByRole('button', { name: '打开导航' }).click();
+    assert.deepEqual(await page.getByRole('navigation', { name: '主导航' }).getByRole('button').allTextContents(), ['面经']);
+    await page.getByRole('button', { name: '关闭导航' }).click({ position: { x: 370, y: 120 } });
+    assert(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth + 1));
+    await page.locator('.search-trigger').click();
+    await page.locator('.search-palette input').fill(local ? 'Nsight' : '腾讯混元');
+    await page.locator('.search-results button').filter({ hasText: '面经' }).filter({ hasText: local ? '算子开发工程师' : '腾讯' }).click();
+    await page.waitForURL(`**/#/interviews/records/${local ? sample : 'I-20261208-004'}`);
+    await page.goto(`${base}/#/interviews/records/I-20261209-999`);
+    await heading('没有找到这条面经').waitFor();
 
     for (const path of [
-      '/interview-tracker/data/interviews.jsonl', '/interview-tracker/TASK_STATE.json',
-      '/interview-tracker/data/publication.json', '/interview-tracker/logs/runs.jsonl',
+      '/interview-tracker/data/interviews.jsonl', '/interview-tracker/data/post-originals.jsonl?raw',
+      '/interview-tracker/data/publication-reading.json', '/interview-tracker/logs/runs.jsonl',
       '/.interviews-build/previous/manifest.json',
     ]) {
       const response = await fetch(`${base}${path}`);
-      assert([403, 404].includes(response.status), `预览服务公开了私有路径 ${path}`);
+      assert([403, 404].includes(response.status), `预览服务暴露了私有文件 ${path}`);
     }
-    console.log('✓ 真实面经列表、筛选、正文、评论、JD、全站搜索、移动端、主题与私有路径隔离');
+    if (local) {
+      const response = await fetch(detailUrl(sample), { headers: { Origin: 'https://example.com' } });
+      assert.equal(response.status, 403);
+      const sameOrigin = await fetch(detailUrl(sample));
+      assert.equal(sameOrigin.headers.get('cache-control'), 'no-store');
+    } else {
+      await testOriginalFormatting(page, base);
+    }
+    assert.deepEqual(errors, []);
+    console.log(local ? '✓ 真实原文、评论、JD、来源和私有阅读入口' : '✓ 面经导航、筛选、来源、代码公式、原图、回复关系和公开隔离');
   } finally {
     await context.close();
   }

@@ -26,7 +26,7 @@ function documentHeadings(body) {
 }
 
 export default function MarkdownDocument({ body, title, section, sectionHref, fileHref, namespace,
-  layoutClass, tocClass, articleClass, showToc = true }) {
+  layoutClass, tocClass, articleClass, resolveImage, showToc = true }) {
   const headings = useMemo(() => documentHeadings(body), [body]);
   const headingsByLine = useMemo(() => new Map(headings.map(item => [item.line, item])), [headings]);
   const anchorId = id => `${namespace}-section-${id}`;
@@ -43,7 +43,8 @@ export default function MarkdownDocument({ body, title, section, sectionHref, fi
   components.a = ({ node, href, children, ...props }) => <a {...props} href={href}
     {...(/^https?:\/\//.test(href || '') ? { target: '_blank', rel: 'noopener noreferrer' } : {})}>{children}</a>;
 
-  function resolveUrl(value) {
+  function resolveUrl(value, attribute) {
+    if (attribute === 'src' && resolveImage) return value ? resolveImage(value) : undefined;
     if (!value) return '';
     if (value.startsWith('#/')) return value;
     if (value.startsWith('#')) {
