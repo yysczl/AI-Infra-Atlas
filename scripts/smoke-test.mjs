@@ -29,7 +29,7 @@ if (!executablePath) {
   process.exit(1);
 }
 const server = spawn(process.execPath, [join(root, 'node_modules/vite/bin/vite.js'), '--host', '127.0.0.1', '--port', String(port), '--strictPort',
-  ...(localInterviews ? ['--mode', 'interviews-local'] : [])], { cwd: root, stdio: 'pipe' });
+  ...(localInterviews ? [] : ['--mode', 'interviews-public'])], { cwd: root, stdio: 'pipe' });
 let serverOutput = '';
 server.stdout.on('data', (chunk) => { serverOutput += chunk; });
 server.stderr.on('data', (chunk) => { serverOutput += chunk; });

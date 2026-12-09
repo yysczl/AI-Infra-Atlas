@@ -91,7 +91,7 @@ export async function testInterviewPages({ browser, base, artifacts, local = fal
     assert.equal(await originalLink.getAttribute('href'), article.source.url);
     assert.equal(await originalLink.getAttribute('target'), '_blank');
     assert.deepEqual(await page.locator('.interview-section > h2').allTextContents(),
-      local ? ['原始帖子', '评论区', '岗位描述', '原始链接'] : ['原始帖子', '原始链接']);
+      local ? [article.title, '评论区', '岗位描述', '原始链接'] : [article.title, '原始链接']);
 
     if (local) {
       assert(article.content.includes('Nsight'));
@@ -136,7 +136,7 @@ export async function testInterviewPages({ browser, base, artifacts, local = fal
     } else {
       assert.match(await rows.first().innerText(), /腾讯混元/);
       await rows.first().click();
-      await heading('原始帖子').waitFor();
+      await heading('腾讯混元AI Infra二面').waitFor();
     }
 
     await page.getByRole('button', { name: '切换明暗主题' }).click();

@@ -20,8 +20,9 @@
 
 | 命令 | 用途 |
 | --- | --- |
-| `npm run dev` | 预览已审核的公开快照 |
-| `npm run interviews:local` | 用终端显示的 `127.0.0.1` 地址访问私有阅读版，新增数据后重启服务 |
+| `npm run dev` | 有本地原文库时，通过终端显示的 `127.0.0.1` 地址在站内阅读；首次检出可预览公开快照 |
+| `npm run interviews:local` | 显式启动私有阅读版，新增数据后重启服务 |
+| `npm run dev -- --mode interviews-public` | 预览已审核的公开快照 |
 | `npm run interviews:update` | 生成公开快照、复核审核投影并构建网站 |
 | `npm run interviews:status` | 查看完整、部分和未获取正文的数量，以及正文、评论和 JD 的待补队列 |
 | `npm run interviews:archive -- <类型> <文件>` | 用 `post`、`job` 或 `media` 导入已核验的原帖、岗位描述或原图 |
@@ -47,7 +48,7 @@ npm install
 npm run dev
 ```
 
-终端会显示本地预览地址。需要指定地址与端口时：
+终端会显示本地预览地址。使用以下命令可在局域网预览公开版并指定端口。
 
 ```bash
 npm run dev -- --host 0.0.0.0 --port 7100

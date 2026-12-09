@@ -67,8 +67,7 @@ export default function Record({ row, job, route }) {
     </header>
 
     {(row.title || row.content || row.images.length > 0) && <section className="interview-section">
-      <h2>原始帖子</h2>
-      {row.title && <h3 className="interview-post-title">{row.title}</h3>}
+      {row.title && <h2>{row.title}</h2>}
       {row.contentStatus === 'partial' && <p className="interview-status">已归档部分原文</p>}
       {row.contentStatus === 'excerpt' && <p className="interview-status">原文摘录</p>}
       {row.content !== null && renderMarkdown(row.content, 'post')}

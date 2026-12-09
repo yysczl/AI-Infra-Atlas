@@ -2,11 +2,18 @@ import { join } from 'node:path';
 import { buildSnapshot } from './snapshot.mjs';
 import { loadTracker, localReading } from './source.mjs';
 
-export function privateInterviewServer(root) {
+const loopbackHost = '127.0.0.1';
+
+export function privateInterviewServer(root, { requireLocal }) {
   const tracker = join(root, 'interview-tracker');
   return {
     name: 'atlas-private-interviews',
+    config(config) {
+      if (config.server.host === loopbackHost) return { server: { cors: false } };
+      if (requireLocal) throw new Error('私有面经模式只能绑定到 127.0.0.1');
+    },
     configureServer(server) {
+      if (server.config.server.host !== loopbackHost) return;
       const files = buildSnapshot(localReading(loadTracker(tracker)), join(tracker, 'data'), { isPublic: false });
       const prefix = `${server.config.base}interviews/`;
       server.middlewares.use((request, response, next) => {
@@ -15,8 +22,8 @@ export function privateInterviewServer(root) {
         response.setHeader('Cache-Control', 'no-store');
         response.setHeader('Cross-Origin-Resource-Policy', 'same-origin');
         response.setHeader('X-Content-Type-Options', 'nosniff');
-        const expectedHost = `127.0.0.1:${server.httpServer?.address()?.port}`;
-        if (request.socket.remoteAddress !== '127.0.0.1' || request.headers.host !== expectedHost
+        const expectedHost = `${loopbackHost}:${server.httpServer?.address()?.port}`;
+        if (request.socket.remoteAddress !== loopbackHost || request.headers.host !== expectedHost
           || (request.headers.origin && request.headers.origin !== `http://${expectedHost}`)
           || (request.headers['sec-fetch-site'] && !['none', 'same-origin'].includes(request.headers['sec-fetch-site']))) {
           response.statusCode = 403;
