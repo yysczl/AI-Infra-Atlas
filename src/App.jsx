@@ -25,7 +25,6 @@ import { parseInterviewRoute } from './features/interviews/routes.js';
 const VideoArea = lazy(() => import('./features/videos/VideoArea.jsx'));
 const TopicArea = lazy(() => import('./features/topics/TopicArea.jsx'));
 const InterviewArea = lazy(() => import('./features/interviews/InterviewArea.jsx'));
-const RelatedQuestions = lazy(() => import('./features/interviews/RelatedQuestions.jsx'));
 
 const PAGE_IDS = ['dashboard', 'start', 'videos', 'topics', 'interviews', 'curriculum', 'map', 'resources', 'labs', 'notes', 'maintenance'];
 const PAGE_META = {
@@ -33,7 +32,7 @@ const PAGE_META = {
   start: { label: '新手起步', eyebrow: '第 0 步' },
   videos: { label: '科普视频', eyebrow: '视频配套资料' },
   topics: { label: '专题学习', eyebrow: '专题目录' },
-  interviews: { label: '面试与求职', eyebrow: 'Interview Atlas' },
+  interviews: { label: '面经' },
   curriculum: { label: '学习路径', eyebrow: '课程' },
   map: { label: '知识地图', eyebrow: '知识地图' },
   resources: { label: '资源库', eyebrow: '资源库' },
@@ -296,8 +295,8 @@ function App() {
     openTopic={openTopic} openLab={openLab} openResources={openResources} />;
   else if (activePage === 'videos') content = <Suspense fallback={<p role="status">正在加载视频资料…</p>}><VideoArea route={parseVideoRoute(routeHash)} /></Suspense>;
   else if (activePage === 'topics') content = <Suspense fallback={<p role="status">正在加载专题…</p>}><TopicArea route={topicRoute} inferenceCourseState={inferenceCourseState} setInferenceCourseState={setInferenceCourseState} openTopic={openTopic} /></Suspense>;
-  else if (activePage === 'interviews') content = <Suspense fallback={<p role="status">正在加载面试与求职…</p>}>
-    {interviewRoute ? <InterviewArea route={interviewRoute} /> : <p role="status">正在加载面试与求职…</p>}
+  else if (activePage === 'interviews') content = <Suspense fallback={<p role="status">正在加载面经…</p>}>
+    {interviewRoute ? <InterviewArea route={interviewRoute} /> : <p role="status">正在加载面经…</p>}
   </Suspense>;
   else if (activePage === 'curriculum') content = <CurriculumPage {...shared} selectedModuleId={selectedModuleId}
     setSelectedModuleId={setSelectedModuleId} setTopicDetail={setTopicDetail} openResources={openResources}
@@ -1117,7 +1116,6 @@ function TopicDrawer({ module, topic, progress, setProgress, onClose, openResour
       {tab === 'learn' && <div className="drawer-tab-panel" id="lesson-panel-learn" role="tabpanel" aria-labelledby="lesson-tab-learn">
         <div className="lesson-meta"><span><Clock3 size={14} />约 {lesson.minutes} 分钟</span><span>站内微课 · 无需跳转</span></div>
         <article className="markdown-body lesson-markdown"><ReactMarkdown remarkPlugins={[remarkGfm]}>{lesson.content}</ReactMarkdown></article>
-        <Suspense fallback={null}><RelatedQuestions type="topicIds" id={topic.id} /></Suspense>
         <div className="key-question"><span>思考题</span><h3>{topic.question}</h3><p>先用自己的话回答，再去练习页核对自测答案。</p></div>
         <button className="lesson-next-step" onClick={() => setTab('practice')}><span><ListChecks size={18} /><strong>读完去做一个小练习</strong></span><ArrowRight size={17} /></button>
       </div>}

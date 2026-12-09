@@ -94,6 +94,17 @@ function metadata(tracker, row, reviewedOn) {
   };
 }
 
+function reviewedMarkdown(row, config, field) {
+  const draft = config[field];
+  if (draft === undefined) return {};
+  requireThat(draft && ['summary', 'authorized'].includes(draft.mode), `${row.id} 缺少公开稿类型`);
+  if (draft.mode === 'authorized') {
+    requireThat(typeof row.republication_permission === 'string' && row.republication_permission.trim(),
+      `${row.id} 缺少转载授权记录`);
+  }
+  return { [field]: draft };
+}
+
 export function candidate(tracker, type, id) {
   const config = tracker.publication[type]?.[id];
   const row = tracker[type]?.get(id);
@@ -101,22 +112,30 @@ export function candidate(tracker, type, id) {
   requireThat(validDate(config.reviewedOn) && config.reviewedOn >= row.collected_at, `${id} 审核日期无效`);
   const main = metadata(tracker, row, config.reviewedOn);
   if (type === 'jobs') {
-    requireThat(keysAre(config, ['status', 'reviewedOn', 'digest', 'summary']), `${id} JD 审核字段无效`);
+    requireThat(keysAre(config, ['status', 'reviewedOn', 'digest', 'summary',
+      ...(Object.hasOwn(config, 'description') ? ['description'] : [])]), `${id} JD 审核字段无效`);
     return {
       ...main, grade: row.grade, technologies: row.technologies, summary: config.summary,
       location: row.location, status: row.status, postedAt: row.posted_at, checkedAt: row.last_checked,
       applicationOpens: row.application_opens, applicationCloses: row.application_closes,
       source: sourceView(tracker.sources.get(row.source_id)),
+      ...reviewedMarkdown(row, config, 'description'),
     };
   }
 
-  requireThat(keysAre(config, ['status', 'reviewedOn', 'digest', 'sourceIds', 'wordings', 'projectFollowups', 'commentNotes']),
+  requireThat(keysAre(config, ['status', 'reviewedOn', 'digest', 'sourceIds', 'wordings', 'projectFollowups', 'commentNotes',
+    ...(Object.hasOwn(config, 'reading') ? ['reading'] : [])]),
     `${id} 面经审核字段无效`);
   requireThat(row.unit === 'single' && row.dedup_status === 'confirmed_unique',
     `${id} 只有已去重并可归属的独立面经可以公开`);
   requireThat(Array.isArray(config.sourceIds) && config.sourceIds.includes(row.source_ids[0])
     && config.sourceIds.every(sid => row.source_ids.includes(sid)), `${id} 公开来源与面经不一致`);
   const sources = [...new Set([row.source_ids[0], ...config.sourceIds])].map(sid => sourceView(tracker.sources.get(sid)));
+  const match = config.reading?.jobMatch;
+  if (match) {
+    const job = tracker.jobs.get(match.id);
+    requireThat(job && job.company === row.company && row.company !== unknown, `${id} 岗位关联缺少同公司来源`);
+  }
   const wordings = Object.entries(config.wordings).map(([oid, wording]) => {
     const item = tracker.wordings.get(oid);
     requireThat(item?.interview_id === id && config.sourceIds.includes(item.source_id)
@@ -134,6 +153,7 @@ export function candidate(tracker, type, id) {
   return {
     ...main, grade: row.grade, rounds: row.rounds, interviewDate: row.interview_date, publishedAt: row.published_at,
     sources, wordings, projectFollowups: config.projectFollowups, commentNotes: config.commentNotes,
+    ...reviewedMarkdown(row, config, 'reading'),
     identity: [sourceIdentity(tracker.sources, source), row.comment_id ?? null, row.segment_id ?? null],
   };
 }

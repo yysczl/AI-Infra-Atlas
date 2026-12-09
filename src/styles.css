@@ -1364,16 +1364,3 @@ button:focus-visible, a:focus-visible, input:focus-visible, select:focus-visible
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { scroll-behavior: auto !important; animation-duration: .01ms !important; animation-iteration-count: 1 !important; transition-duration: .01ms !important; }
 }
-
-.related-interview-questions {
-  margin: 16px 0;
-  padding: 13px 16px;
-  border: 1px solid var(--line);
-  border-radius: 12px;
-  background: var(--surface-alt);
-}
-.related-interview-questions h3 { margin: 0 0 8px; font-size: 15px; }
-.related-interview-questions ul { margin: 0; padding-inline-start: 18px; }
-.related-interview-questions li + li { margin-top: 5px; }
-.related-interview-questions a { color: var(--accent-deep); text-decoration: underline; text-underline-offset: 3px; }
-.related-interview-questions small { color: var(--muted); }

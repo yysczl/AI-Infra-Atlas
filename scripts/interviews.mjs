@@ -104,8 +104,7 @@ function main([command, arg, id]) {
   }
   requireThat(command === 'generate', '用法：generate | check [--public] | review interviews|jobs ID');
   const { changed, manifest } = generate();
-  const { records, questions, jobs } = manifest.counts;
-  console.log(`${changed ? '已更新' : '无变更'} ${manifest.version} · ${records} 条独立面经，${questions} 道标准题，${jobs} 条岗位`);
+  console.log(`${changed ? '已更新' : '无变更'} ${manifest.version} · ${manifest.counts.records} 条独立面经`);
 }
 
 if (process.argv[1] && import.meta.url === pathToFileURL(resolve(process.argv[1])).href) {

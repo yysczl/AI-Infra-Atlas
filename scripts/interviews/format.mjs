@@ -6,14 +6,12 @@ export const ID = {
   questions: /^Q-[a-z0-9]+(?:-[a-z0-9]+)*$/,
   jobs: /^J-\d{8}-\d{3,}$/,
   sources: /^S-\d{8}-\d{3,}$/,
-  companies: /^company-[a-f0-9]{16}$/,
 };
 export const unknown = '未明确';
 export const kinds = {
   technical: '技术问题', project: '项目追问', coding: '编程题',
   'system-design': '系统设计题', behavioral: '行为面',
 };
-export const reportTypes = { daily: '日报', weekly: '周报', monthly: '月报' };
 
 export function requireThat(condition, message) {
   if (!condition) throw new Error(message);
@@ -68,8 +66,4 @@ export function publicUrl(value) {
   // Preserve a reviewed direct comment anchor where the platform provides one.
   if (!/^#(?:comment[-_])\d+$/.test(url.hash)) url.hash = '';
   return url.href;
-}
-
-export function companyId(name) {
-  return `company-${hash(name).slice(0, 16)}`;
 }

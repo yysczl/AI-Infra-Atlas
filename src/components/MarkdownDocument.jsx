@@ -26,7 +26,7 @@ function documentHeadings(body) {
 }
 
 export default function MarkdownDocument({ body, title, section, sectionHref, fileHref, namespace,
-  layoutClass, tocClass, articleClass }) {
+  layoutClass, tocClass, articleClass, showToc = true }) {
   const headings = useMemo(() => documentHeadings(body), [body]);
   const headingsByLine = useMemo(() => new Map(headings.map(item => [item.line, item])), [headings]);
   const anchorId = id => `${namespace}-section-${id}`;
@@ -55,7 +55,7 @@ export default function MarkdownDocument({ body, title, section, sectionHref, fi
 
   const toc = headings.filter(item => item.level === 2 || item.level === 3);
   return <div className={layoutClass}>
-    {toc.length > 0 && <aside className={tocClass} aria-label="文章目录"><strong>本文目录</strong><nav>
+    {showToc && toc.length > 0 && <aside className={tocClass} aria-label="文章目录"><strong>本文目录</strong><nav>
       {toc.map(item => <a key={item.id} className={item.level === 3 ? 'is-subheading' : ''}
         href={sectionHref(item.id)} aria-current={section === item.id ? 'location' : undefined}>{item.title}</a>)}
     </nav></aside>}

@@ -1,0 +1,39 @@
+{
+  "applicationCloses": null,
+  "applicationOpens": null,
+  "checkedAt": "2026-12-09",
+  "collectedAt": "2026-12-09",
+  "company": "思朗科技",
+  "companyType": "GPU与芯片",
+  "department": "未明确",
+  "description": {
+    "content": "#### 工作职责\n\n- 为自研 AI 芯片开发训练和推理算子库，涉及 GEMM、卷积、Attention、归一化、Softmax、归约及 Scatter/Gather。\n- 结合计算单元、SRAM 和缓存、HBM 带宽、片上网络及 DMA 建立算子性能模型，用 Roofline、访存和流水线分析定位瓶颈。\n- 设计 kernel 调度和分块策略，包括多级 tiling、数据布局与打包、向量化、张量化、多缓冲及算子融合。\n- 建设算子库的接口、版本管理、性能回归与单测，并验证数值精度、稳定性和跨平台兼容性。\n- 接入 PyTorch、TensorFlow、ONNX Runtime 或自研框架，提升算子覆盖率和模型端到端性能，用 profiling 和 trace 排查问题。\n\n#### 任职要求\n\n- 计算机、电子、自动化或数学等相关专业。理解常用深度学习算子的数值实现，以及训练和推理在梯度、混合精度和量化上的差异。\n- 有扎实的 C/C++ 基础，能用 profiling、trace、perf、火焰图或自研工具定位性能问题。\n- 掌握至少一种加速器编程模型或并行体系，如 CUDA、OpenCL、ROCm、Triton 或 CUTLASS，能将经验迁移至自研指令集和运行时。\n- 理解存储层次、带宽与延迟、缓存和预取、NUMA、DMA 与并行同步，能据此开展算子优化。\n\n#### 加分项\n\n- 在 GPU、NPU、FPGA 或自研芯片上开发 kernel；有编译器、自动调优、算子融合或 IR 优化经验。\n- 做过 Attention、KV Cache、FlashAttention、低精度量化、MoE 或集合通信相关优化，熟悉算子库生态或低精度数值分析。",
+    "mode": "summary"
+  },
+  "grade": "D",
+  "id": "J-20261209-015",
+  "location": "上海、北京、成都",
+  "postedAt": null,
+  "recruitmentGroup": "校招",
+  "recruitmentType": "校园招聘",
+  "reviewedOn": "2026-12-09",
+  "role": "2027校招-算子开发工程师（上海/北京/成都）",
+  "roleCategory": "gpu",
+  "roleLabel": "GPU 与高性能计算",
+  "source": {
+    "id": "S-20261209-042",
+    "nature": "公开来源",
+    "platform": "牛客网",
+    "url": "https://www.nowcoder.com/jobs/detail/463021"
+  },
+  "status": "雇主校招入口可见",
+  "summary": "为自研 AI 芯片实现、建模并优化训练和推理算子，维护算子库的工程质量和框架接入。",
+  "technologies": [
+    "CUDA",
+    "Triton",
+    "CUTLASS",
+    "Roofline",
+    "算子融合",
+    "性能回归"
+  ]
+}

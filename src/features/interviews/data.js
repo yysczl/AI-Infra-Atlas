@@ -29,15 +29,9 @@ export function loadPublic(path) {
 
 export async function loadManifest() {
   const manifest = await loadPublic('manifest.json');
-  if (manifest.schemaVersion !== 1 || !manifest.files || !manifest.counts) {
+  if (manifest.schemaVersion !== 2 || !manifest.files?.records || !manifest.files?.search) {
     pending.delete('manifest.json');
     throw new Error('version');
   }
   return manifest;
-}
-
-export function matchesText(query, ...values) {
-  const terms = query.toLowerCase().trim().split(/\s+/).filter(Boolean);
-  const haystack = values.flat(Infinity).join(' ').toLowerCase();
-  return terms.every(term => haystack.includes(term));
 }

@@ -1,0 +1,49 @@
+{
+  "collectedAt": "2026-12-09",
+  "commentNotes": [],
+  "company": "摩尔线程",
+  "companyType": "GPU与芯片",
+  "department": "未明确",
+  "grade": "A",
+  "id": "I-20261209-011",
+  "interviewDate": null,
+  "projectFollowups": [],
+  "publishedAt": "2024-11-15",
+  "reading": {
+    "comments": [
+      {
+        "content": "原帖谈到 Hessian 的用途后，有读者结合多元函数求极值留言，补充了牛顿迭代的用法，以及 Hessian 与梯度如何共同决定更新方向和步长。",
+        "kind": "discussion",
+        "sourceId": "S-20261209-041"
+      }
+    ],
+    "content": "作者记录的是 10 月 24 日的一面，约 35 分钟。原帖正文未写面试年份。\n\n### 经历与框架\n\n面试从自我介绍和实习经历开始，追问做过的细节与遇到的 bug，然后转到项目。聊到 LLVM 时，面试官先问是否接触过 LLVM，接着确认有没有写过 Pass，并请作者大致讲讲实现方法。\n\n随后问了 CUDA 和 GPU 架构，作者自述对架构不太熟。框架部分从是否熟悉 PyTorch，问到 PyTorch 与 TensorFlow 的差别，再追到自动微分的实现。作者说当时没答出来。\n\n### 模型训练、C++ 和现场编程\n\n- 先聊怎样理解深度学习。作者从寻找最优解谈起，面试官继续问怎样搜索、怎样处理落入局部最优的问题，再请他描述模型训练的过程。\n- 数学部分先问是否学过矩阵，再问 Hessian 的用途。作者没答上来，对方接着问矩阵的秩。\n- 问过 C++ 和 Python 哪个用得更频繁后，面试官转到 C++，依次问了 `static` 的用途和原理、模板的实现机制、完美转发。\n- 现场编程是交换单链表中的两个节点。原帖未给具体输入条件。\n\n### 反问\n\n作者询问业务，听到的方向包括将 PyTorch 适配到摩尔线程的 GPU 并做优化落地。面试方说结果很快会出，作者当时对通过的预期不高。",
+    "jobMatch": null,
+    "mode": "summary",
+    "title": "摩尔线程 深度学习平台开发 一面"
+  },
+  "recruitmentGroup": "未明确",
+  "recruitmentType": "未明确",
+  "reviewedOn": "2026-12-09",
+  "role": "深度学习平台开发",
+  "roleCategory": "gpu",
+  "roleLabel": "GPU 与高性能计算",
+  "rounds": [
+    "技术一面"
+  ],
+  "sources": [
+    {
+      "id": "S-20261209-024",
+      "nature": "公开来源",
+      "platform": "牛客网",
+      "url": "https://www.nowcoder.com/discuss/686893630484742144"
+    },
+    {
+      "id": "S-20261209-041",
+      "nature": "公开来源",
+      "platform": "牛客网",
+      "url": "https://www.nowcoder.com/discuss/comment/20909914"
+    }
+  ],
+  "wordings": []
+}
