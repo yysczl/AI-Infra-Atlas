@@ -10,7 +10,8 @@
 
 ## 面经维护
 
-- 先读 `interview-tracker/` 的 AGENTS.md、WORKFLOW.md、DATA.md 与 PUBLISHING.md。按既有 ID 更新面经、来源和岗位事实，另表存放原帖、原始评论、原图和原始 JD。保留叙述、编号及回复次序。历史总结留档，缺原文的记录标为待补。
+- 先读 `interview-tracker/` 的 AGENTS.md、WORKFLOW.md、DATA.md、PUBLISHING.md 与 DAILY_TASK.md。从 `npm run interviews:status` 的待补队列开始，优先回访缺失和不完整的历史原帖，再采集新帖。按既有 ID 保存原始内容、有效评论、原图和对应 JD。保留段落、编号、回复次序及作者补充。
+- 用 `npm run interviews:archive -- post|job|media <文件>` 导入已核验并允许本地保存的内容。记录正文、评论和 JD 各自的访问范围。缺正文的历史记录留在待补队列。
 - `interview-tracker/` 和 `.interviews-build/` 仅供本机使用。公开内容由独立审核表生成，限已核验的原文、摘录和原链接。私有文件及基于真实资料的测试样本按同一发布规则处理。
-- 修改数据后运行 `npm run interviews:update` 和 `npm run test:interviews`。私有版使用 `npm run interviews:local`，公开站点独立构建使用 `npm run check` 和 `npm run build`。
+- 修改数据后运行 `npm run interviews:update` 和 `npm run test:interviews`。私有阅读用 `npm run interviews:local`。界面变化后运行 `npm run test:ui` 和 `npm run test:ui:interviews-local`。
 - 获得当次授权后才执行 Atlas 远程推送、生产部署或更改定时任务。

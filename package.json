@@ -16,6 +16,8 @@
     "interviews:generate": "node scripts/interviews.mjs generate",
     "interviews:check": "node scripts/interviews.mjs check",
     "interviews:review": "node scripts/interviews.mjs review",
+    "interviews:archive": "node scripts/interviews.mjs archive",
+    "interviews:status": "node scripts/interviews.mjs status",
     "interviews:update": "npm run interviews:generate && npm run interviews:check && npm run build",
     "test:interviews": "node --test scripts/interviews/data-test.mjs"
   },

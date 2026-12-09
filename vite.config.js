@@ -12,7 +12,7 @@ export default defineConfig(({ mode, command, isPreview }) => {
       host: local ? '127.0.0.1' : '0.0.0.0',
       ...(local ? { cors: false } : {}),
       fs: {
-        deny: ['.env', '.env.*', '*.{crt,pem}', '**/.git/**', '**/interview-tracker/**', '**/.interviews-build/**'],
+        deny: ['.env', '.env.*', '*.{crt,pem}', '**/.git/**', '**/interview-tracker/**', '**/.interviews-build/**', '**/artifacts/**'],
       },
     },
     build: {

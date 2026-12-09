@@ -14,7 +14,7 @@ const jobSourceId = 'S-20260103-003';
 const company = '测试公司甲';
 const pixel = Buffer.from('iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mP8/x8AAwMCAO+aX1sAAAAASUVORK5CYII=', 'base64');
 export const imageFile = `media/${createHash('sha256').update(pixel).digest('hex')}.png`;
-const original = '## 原编号\n\n3. 模型显存配额 $x^2$\n\n```cpp\nauto n = 3;\n```\n';
+const original = '## 原编号\n\n3. 模型显存配额 $x^2$\n\n```cpp\nauto n = 3;\n```\n\n[原帖资料][ref]\n\n[ref]: https://example.com/reference\n';
 const material = `${original}\n![合成原图](${imageFile})`;
 const commentMeta = { publishedAt: '2026-01-03T14:30+08:00', sourceId };
 const first = {
@@ -22,7 +22,7 @@ const first = {
   recruitment_type: '校园招聘', collected_at: '2026-01-02', interview_date: '2026-01-01', published_at: '2026-01-02',
   grade: 'A', rounds: ['技术一面'], source_ids: [sourceId], candidate_background: privateMarker,
   content_markdown: privateMarker, unit: 'single', dedup_status: 'confirmed_unique',
-  job_matches: [{ job_id: fixtureJob, type: 'reference', evidence: '同公司其他周期' }],
+  job_matches: [{ job_id: fixtureJob, type: 'matched', evidence: '测试岗位编号一致' }],
 };
 const second = {
   ...first, id: nextRecordId, company: '测试公司乙', published_at: '2026-01-03', collected_at: '2026-01-03',
@@ -47,7 +47,7 @@ export function makeTracker(directory) {
   writeJsonl(join(data, 'interviews.jsonl'), [first, second]);
   writeJsonl(join(data, 'sources.jsonl'), [source(sourceId, 'record-a'), source(nextSourceId, 'record-b'), source(jobSourceId, 'job-c')]);
   writeJsonl(join(data, 'jobs.jsonl'), [{ id: fixtureJob, company, source_id: jobSourceId, role: '测试岗位',
-    department: '推理平台部', recruitment_type: '社会招聘', collected_at: '2026-01-03', posted_at: null, summary: privateMarker }]);
+    department: '推理平台部', recruitment_type: '校园招聘', collected_at: '2026-01-03', posted_at: null, summary: privateMarker }]);
   writeJsonl(join(data, 'post-originals.jsonl'), [{
     id: recordId, title: '测试原帖标题', scope: 'full', content: material, sourceId,
     images: [{ file: imageFile, alt: '合成原图', sourceUrl: privateMarker, ocr: '样例图片识别文字' }],

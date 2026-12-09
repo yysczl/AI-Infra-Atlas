@@ -4,34 +4,36 @@ import { dirname, join } from 'node:path';
 import { byId, canonical, compareText, hash, requireThat } from './format.mjs';
 import { mediaPath, validateDetails } from './validate.mjs';
 
+export function mediaExtension(bytes) {
+  const header = bytes.toString('ascii', 0, 12);
+  if (bytes.subarray(0, 8).toString('hex') === '89504e470d0a1a0a') return 'png';
+  if (bytes.subarray(0, 3).toString('hex') === 'ffd8ff') return 'jpeg';
+  if (/^GIF8[79]a/.test(header)) return 'gif';
+  if (header.startsWith('RIFF') && header.slice(8) === 'WEBP') return 'webp';
+  return null;
+}
+
 export function readMedia(directory, path) {
   requireThat(mediaPath.test(path), '图片路径无效');
   const file = join(directory, path);
   requireThat(lstatSync(dirname(file)).isDirectory() && lstatSync(file).isFile(), '图片目录和文件必须是实际文件');
   const bytes = readFileSync(file);
   const extension = path.split('.').at(-1);
-  const ascii = (start, end) => bytes.toString('ascii', start, end);
-  const valid = {
-    png: bytes.subarray(0, 8).toString('hex') === '89504e470d0a1a0a',
-    jpeg: bytes.subarray(0, 3).toString('hex') === 'ffd8ff',
-    gif: ['GIF87a', 'GIF89a'].includes(ascii(0, 6)),
-    webp: ascii(0, 4) === 'RIFF' && ascii(8, 12) === 'WEBP',
-  };
-  requireThat(valid[extension === 'jpg' ? 'jpeg' : extension]
+  requireThat(mediaExtension(bytes) === (extension === 'jpg' ? 'jpeg' : extension)
     && path.includes(createHash('sha256').update(bytes).digest('hex')), `图片格式或摘要无效 ${path}`);
   return bytes;
 }
 
 export function buildSnapshot(details, directory, { isPublic = true } = {}) {
   const jobs = new Map(details.jobs.map(row => [row.id, row]));
-  const records = details.records.map(row => row.jobMatch && !jobs.has(row.jobMatch.id)
+  const records = details.records.map(row => row.jobMatch && (row.jobMatch.type !== 'matched' || !jobs.has(row.jobMatch.id))
     ? { ...row, jobMatch: null } : row);
   validateDetails({ records, jobs: details.jobs }, isPublic);
 
   const files = new Map();
   const put = (path, data) => files.set(path, `${JSON.stringify(canonical(data), null, 2)}\n`);
-  const rows = records.map(({ id, company, role, title, recruitmentType, recruitmentGroup, rounds, interviewDate, publishedAt }) =>
-    ({ id, company, role, title, recruitmentType, recruitmentGroup, rounds, interviewDate, publishedAt }))
+  const rows = records.map(({ id, company, role, title, recruitmentType, recruitmentGroup, rounds, interviewDate, publishedAt, contentStatus }) =>
+    ({ id, company, role, title, recruitmentType, recruitmentGroup, rounds, interviewDate, publishedAt, contentStatus }))
     .sort((a, b) => compareText(b.interviewDate || b.publishedAt || '', a.interviewDate || a.publishedAt || '') || byId(a, b));
 
   const byRecordId = new Map(records.map(row => [row.id, row]));

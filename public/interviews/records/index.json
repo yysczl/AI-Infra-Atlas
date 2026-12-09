@@ -1,6 +1,7 @@
 [
   {
     "company": "腾讯",
+    "contentStatus": "link",
     "id": "I-20261208-004",
     "interviewDate": null,
     "publishedAt": "2026-10-15",
@@ -14,6 +15,7 @@
   },
   {
     "company": "思朗科技",
+    "contentStatus": "link",
     "id": "I-20261208-001",
     "interviewDate": "2026-10-14",
     "publishedAt": "2026-10-16",
@@ -27,6 +29,7 @@
   },
   {
     "company": "寒武纪",
+    "contentStatus": "link",
     "id": "I-20261208-015",
     "interviewDate": null,
     "publishedAt": "2026-04-16",
@@ -41,6 +44,7 @@
   },
   {
     "company": "摩尔线程",
+    "contentStatus": "link",
     "id": "I-20261209-011",
     "interviewDate": null,
     "publishedAt": "2024-11-15",

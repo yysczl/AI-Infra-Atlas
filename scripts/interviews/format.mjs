@@ -42,6 +42,7 @@ export function keysAre(value, keys) {
 const safeParams = {
   'www.shlab.org.cn': ['mode'],
   'mianstack.com': ['view'],
+  'www.nowcoder.com': ['sourceSSR'],
 };
 export function publicUrl(value) {
   const url = new URL(value);

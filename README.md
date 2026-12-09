@@ -23,10 +23,12 @@
 | `npm run dev` | 预览已审核的公开快照 |
 | `npm run interviews:local` | 用终端显示的 `127.0.0.1` 地址访问私有阅读版，新增数据后重启服务 |
 | `npm run interviews:update` | 生成公开快照、复核审核投影并构建网站 |
+| `npm run interviews:status` | 查看完整、部分和未获取正文的数量，以及正文、评论和 JD 的待补队列 |
+| `npm run interviews:archive -- <类型> <文件>` | 用 `post`、`job` 或 `media` 导入已核验的原帖、岗位描述或原图 |
 | `npm run test:interviews` | 验证原文、增量、撤回、快照校验和私有数据隔离 |
 | `npm run test:ui`、`npm run test:ui:interviews-local` | 浏览器验收公开版与私有版 |
 
-`interview-tracker/` 存放私有事实表、原帖、评论、JD、图片、历史与日志。历史摘要原样保留，待回访记录显示「待补充原文」。`data/publication-reading.json` 记录哪些原文、摘录和来源可公开。新增内容按数据协议入库，公开内容通过审核后随下一次构建自动展示。数据协议、采集规则、发布审核与定时任务分别见 tracker 中的 `DATA.md`、`WORKFLOW.md`、`PUBLISHING.md` 和 `DAILY_TASK.md`。
+`interview-tracker/` 存放私有事实表、原帖、评论、JD、图片、历史与日志。缺正文的记录保存在待补队列中。公开站点把仅获准保留链接的记录放在「原帖索引」。`data/publication-reading.json` 控制公开范围。数据协议、采集规则、发布审核与定时任务分别见 tracker 中的 `DATA.md`、`WORKFLOW.md`、`PUBLISHING.md` 和 `DAILY_TASK.md`。
 
 公开检出副本可独立运行 `npm run check` 和 `npm run build`。生产构建只读取 `public/interviews/` 的公开数据。相同输入生成相同快照，生成失败时保留上一份有效数据。
 

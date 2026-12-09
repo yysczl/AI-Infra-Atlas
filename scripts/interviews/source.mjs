@@ -1,7 +1,7 @@
 import { existsSync, readFileSync } from 'node:fs';
 import { join } from 'node:path';
 import { byId, hash, ID, keysAre, publicUrl, requireThat, unknown, validDate } from './format.mjs';
-import { inspectMarkdown, isBody, mediaPath, validateThread } from './validate.mjs';
+import { inspectMarkdown, isBody, isOriginalBody, mediaPath, validateThread } from './validate.mjs';
 
 export const readJson = path => JSON.parse(readFileSync(path, 'utf8'));
 
@@ -23,7 +23,7 @@ function readJsonl(path, kind, optional = false) {
   return rows;
 }
 
-export function loadTracker(root) {
+export function loadTracker(root, originals = {}) {
   const read = (file, kind, optional) => readJsonl(join(root, 'data', `${file}.jsonl`), kind, optional);
   const publicationPath = join(root, 'data/publication-reading.json');
   const publication = existsSync(publicationPath) ? readJson(publicationPath)
@@ -32,7 +32,8 @@ export function loadTracker(root) {
     'publication-reading.json 的格式或版本无效');
   const tracker = {
     interviews: read('interviews', 'records'), jobs: read('jobs', 'jobs'), sources: read('sources', 'sources'),
-    posts: read('post-originals', 'records', true), descriptions: read('job-originals', 'jobs', true),
+    posts: originals.posts ?? read('post-originals', 'records', true),
+    descriptions: originals.descriptions ?? read('job-originals', 'jobs', true),
     recruitmentGroups: readJson(join(root, 'config/taxonomy.json')).recruitment_groups,
     publication,
   };
@@ -51,16 +52,23 @@ export function loadTracker(root) {
     const row = tracker.interviews.get(post.id);
     requireThat(row && post.sourceId === row.source_ids[0] && isBody(post.title)
       && ['full', 'partial', 'missing'].includes(post.scope)
-      && Array.isArray(post.images) && (post.content === null || isBody(post.content))
+      && Array.isArray(post.images) && (post.content === null || isOriginalBody(post.content))
+      && post.content?.trim() !== post.title.trim()
       && (post.scope === 'missing' ? post.content === null && !post.images.length : post.content || post.images.length),
     `${post.id} 原帖归档无效`);
-    validateThread(post.comments, comment => isBody(comment.content) && row.source_ids.includes(comment.sourceId));
+    postBody(post.content, post.images, false);
+    validateThread(post.comments, comment => row.source_ids.includes(comment.sourceId)
+      && Boolean(inspectMarkdown(comment.content, new Set(), false)));
   }
   for (const job of tracker.descriptions.values()) {
     requireThat(tracker.jobs.get(job.id)?.source_id === job.sourceId && isBody(job.title)
       && ['full', 'partial'].includes(job.scope)
-      && [job.responsibilities, job.requirements].every(value => value === null || isBody(value))
-      && (job.responsibilities || job.requirements), `${job.id} 原始岗位描述无效`);
+      && [job.content ?? null, job.responsibilities, job.requirements].every(value => value === null || isOriginalBody(value))
+      && (job.content ? job.responsibilities === null && job.requirements === null : job.responsibilities || job.requirements),
+    `${job.id} 原始岗位描述无效`);
+    for (const value of [job.content, job.responsibilities, job.requirements]) {
+      if (value) inspectMarkdown(value, new Set(), false);
+    }
   }
   return tracker;
 }
@@ -79,7 +87,8 @@ function sourceView(tracker, id, isPublic) {
     if (isPublic) throw error;
     url = null;
   }
-  return { id: row.id, platform: row.platform, url };
+  return { id: row.id, platform: row.platform, url,
+    ...(!isPublic && isBody(row.archive_credit) ? { attribution: row.archive_credit } : {}) };
 }
 
 function sourceIdentity(tracker, row) {
@@ -133,6 +142,7 @@ function commentView(tracker, comment, content, contentStatus, isPublic) {
 
 function jobView(tracker, row, original, responsibilities, requirements, status, isPublic) {
   return { id: row.id, company: row.company, title: original.title, responsibilities, requirements,
+    ...(original.content ? { content: original.content } : {}),
     publishedAt: row.posted_at ?? null, contentStatus: status, source: sourceView(tracker, row.source_id, isPublic) };
 }
 
@@ -166,6 +176,10 @@ export function candidate(tracker, type, id) {
     const original = tracker.descriptions.get(id);
     requireThat(original && ['full', 'excerpt'].includes(config.mode) && isBody(config.basis),
       `${id} 缺少岗位原文或公开依据`);
+    if (original.content) {
+      const content = reviewContent(config, original, id);
+      return jobView(tracker, row, { ...original, content }, null, null, config.mode, true);
+    }
     const select = field => config.mode === 'full'
       ? reviewContent(config, { scope: original.scope, content: original[field] }, id)
       : config[field] === null ? null : reviewContent({ ...config, content: config[field] },
@@ -215,16 +229,14 @@ export function approved(tracker) {
 export function localReading(tracker) {
   const jobs = [...tracker.descriptions.values()].map(original => jobView(tracker, tracker.jobs.get(original.id),
     original, original.responsibilities, original.requirements, original.scope, false));
-  const records = [...tracker.interviews.values()].map(row => {
+  const records = [...tracker.interviews.values()].flatMap(row => {
     const post = tracker.posts.get(row.id);
-    const match = row.job_matches?.find(item => item.type === 'matched' && tracker.descriptions.has(item.job_id))
-      ?? row.job_matches?.find(item => tracker.descriptions.has(item.job_id));
-    const body = post ? postBody(post.content, post.images, false) : { content: null, images: [] };
-    const comments = (post?.comments ?? []).map(comment => commentView(tracker, comment, comment.content, 'full', false));
-    const source = tracker.sources.get(row.source_ids[0]);
-    const title = post?.title ?? (['正文和当前可见评论', '公开正文节选'].includes(source.access) ? source.title : null);
-    return recordView(tracker, row, title, { ...body, contentStatus: post?.scope ?? 'missing' },
-      comments, match ? matchFor(tracker, row, match.job_id) : null, false);
+    if (!post || post.scope === 'missing') return [];
+    const match = row.job_matches?.find(item => item.type === 'matched' && tracker.descriptions.has(item.job_id));
+    const body = postBody(post.content, post.images, false);
+    const comments = post.comments.map(comment => commentView(tracker, comment, comment.content, 'full', false));
+    return [recordView(tracker, row, post.title, { ...body, contentStatus: post.scope },
+      comments, match ? matchFor(tracker, row, match.job_id) : null, false)];
   });
   return { records, jobs };
 }

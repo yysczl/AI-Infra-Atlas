@@ -2,10 +2,18 @@ import { ArrowLeft } from 'lucide-react';
 import MarkdownDocument from '../../components/MarkdownDocument.jsx';
 import { known, RecordMeta } from './components.jsx';
 import { fileHref } from './data.js';
+import { markdownSources } from './markdownLinks.js';
 import { interviewsHref } from './routes.js';
 
 function SourceLink({ source, children }) {
-  return <a href={source.url} target="_blank" rel="noopener noreferrer">{children} · {source.platform}</a>;
+  return <>{source.url
+    ? <a href={source.url} target="_blank" rel="noopener noreferrer">{children} · {source.platform}</a>
+    : <span>{children} · {source.platform}</span>}
+    {source.attribution && <span> · {source.attribution}</span>}</>;
+}
+
+function InlineLink({ href, children }) {
+  return href?.startsWith('#') ? <a href={href}>{children}</a> : <span>{children}</span>;
 }
 
 function Comments({ comments, renderMarkdown }) {
@@ -35,10 +43,21 @@ export default function Record({ row, job, route }) {
   const renderMarkdown = (body, part, source = row.source) => <MarkdownDocument body={body}
     title={title} section={part === 'post' ? section : undefined} showToc={false}
     sectionHref={anchor => interviewsHref(row.id, { section: anchor })}
-    fileHref={source.url || fileHref('manifest.json')} resolveImage={fileHref}
+    fileHref={source.url || fileHref('manifest.json')} resolveImage={fileHref} renderLink={InlineLink}
     namespace={`interview-${part}`} articleClass="interview-markdown" />;
-  const commentSources = [...new Map(row.comments.map(comment => [comment.source.url, comment.source])).values()]
-    .filter(source => source.url);
+  const sourceLinks = new Map();
+  for (const [source, label] of [[row.source, '原始面经'],
+    ...row.comments.map(comment => [comment.source, '评论来源']), [job?.source, '招聘 JD']]) {
+    if (source && (source.url || source.attribution)) sourceLinks.set(source.id, { source, label });
+  }
+  const knownUrls = new Set([...sourceLinks.values()].map(({ source }) => source.url));
+  const embeddedLinks = new Map();
+  for (const [body, source] of [[row.content, row.source], ...row.comments.map(comment => [comment.content, comment.source]),
+    ...[job?.content, job?.responsibilities, job?.requirements].map(body => [body, job?.source])]) {
+    for (const link of markdownSources(body, source?.url)) {
+      if (!knownUrls.has(link.url) && !embeddedLinks.has(link.url)) embeddedLinks.set(link.url, link.label);
+    }
+  }
 
   return <div className="interview-reader">
     <a className="interview-back" href={interviewsHref()}><ArrowLeft size={16} />返回面经列表</a>
@@ -47,21 +66,17 @@ export default function Record({ row, job, route }) {
       <RecordMeta row={row} detail />
     </header>
 
-    <section className="interview-section">
+    {(row.title || row.content || row.images.length > 0) && <section className="interview-section">
       <h2>原始帖子</h2>
       {row.title && <h3 className="interview-post-title">{row.title}</h3>}
-      {row.grade === 'C' && <p className="interview-status">候选人亲历情况待核实。</p>}
-      {row.contentStatus === 'link' && <p className="interview-status">请到原帖阅读正文。</p>}
-      {row.contentStatus === 'missing' && <p className="interview-status">待补充原文</p>}
       {row.contentStatus === 'partial' && <p className="interview-status">已归档部分原文</p>}
       {row.contentStatus === 'excerpt' && <p className="interview-status">原文摘录</p>}
       {row.content !== null && renderMarkdown(row.content, 'post')}
-      {row.images.filter(image => !image.inline || image.ocr !== null).map(image =>
+      {row.images.filter(image => !image.inline).map(image =>
         <figure className="interview-image" key={image.file}>
-          {!image.inline && <img src={fileHref(image.file)} alt={image.alt} referrerPolicy="no-referrer" loading="lazy" />}
-          {image.ocr !== null && <figcaption>图片文字识别结果<pre>{image.ocr}</pre></figcaption>}
+          <img src={fileHref(image.file)} alt={image.alt} referrerPolicy="no-referrer" loading="lazy" />
         </figure>)}
-    </section>
+    </section>}
 
     {row.comments.length > 0 && <section className="interview-section">
       <h2>评论区</h2>
@@ -71,11 +86,8 @@ export default function Record({ row, job, route }) {
     {job && <section className="interview-section">
       <h2>岗位描述</h2>
       <h3>{job.title}</h3>
-      <div className="interview-meta">
-        {row.jobMatch.type === 'reference' && <span>参考 JD</span>}
-        {job.contentStatus !== 'full' && <span>原文摘录</span>}
-        {job.publishedAt && <time dateTime={job.publishedAt}>{job.publishedAt}</time>}
-      </div>
+      {job.contentStatus !== 'full' && <p className="interview-status">原文摘录</p>}
+      {job.content && renderMarkdown(job.content, 'job', job.source)}
       {job.responsibilities !== null && <>
         <h4>岗位职责</h4>{renderMarkdown(job.responsibilities, 'responsibilities', job.source)}
       </>}
@@ -84,12 +96,11 @@ export default function Record({ row, job, route }) {
       </>}
     </section>}
 
-    {(row.source.url || commentSources.length > 0 || job?.source.url) && <section className="interview-section">
+    {(sourceLinks.size > 0 || embeddedLinks.size > 0) && <section className="interview-section">
       <h2>原始链接</h2>
       <ul className="interview-source-links">
-        {row.source.url && <li><SourceLink source={row.source}>原始面经</SourceLink></li>}
-        {commentSources.map(source => <li key={source.url}><SourceLink source={source}>评论来源</SourceLink></li>)}
-        {job?.source.url && <li><SourceLink source={job.source}>招聘 JD</SourceLink></li>}
+        {[...sourceLinks].map(([id, { source, label }]) => <li key={id}><SourceLink source={source}>{label}</SourceLink></li>)}
+        {[...embeddedLinks].map(([url, label]) => <li key={url}><a href={url} target="_blank" rel="noopener noreferrer">{label}</a></li>)}
       </ul>
     </section>}
   </div>;

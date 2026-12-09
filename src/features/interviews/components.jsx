@@ -12,6 +12,5 @@ export function RecordMeta({ row, detail = false }) {
     {!detail && !row.interviewDate && <DateMeta label={row.publishedAt ? '发帖时间' : '时间'} date={row.publishedAt} />}
     <span>{known(row.recruitmentType) ? row.recruitmentType : '招聘类型未明确'}</span>
     {rounds.length > 0 && <span>{rounds.join('、')}</span>}
-    {detail && <DateMeta label="发帖时间" date={row.publishedAt} />}
   </div>;
 }

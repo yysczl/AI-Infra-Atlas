@@ -12,9 +12,9 @@ import { topicModules } from '../src/features/topics/catalog.js';
 import { testInterviewPages } from './interviews/browser-test.mjs';
 
 const root = join(dirname(fileURLToPath(import.meta.url)), '..');
-const artifacts = join(root, 'artifacts');
-mkdirSync(artifacts, { recursive: true });
 const localInterviews = process.argv.includes('--interviews-local');
+const artifacts = join(root, localInterviews ? '.interviews-build/ui' : 'artifacts');
+mkdirSync(artifacts, { recursive: true });
 const port = localInterviews ? 4174 : 4173;
 const base = `http://127.0.0.1:${port}`;
 const chromeCandidates = [

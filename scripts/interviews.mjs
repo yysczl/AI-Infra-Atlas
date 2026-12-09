@@ -1,9 +1,10 @@
 import { existsSync, lstatSync, mkdirSync, readdirSync, readFileSync, renameSync, rmSync, writeFileSync } from 'node:fs';
 import { dirname, join, resolve } from 'node:path';
 import { pathToFileURL, fileURLToPath } from 'node:url';
-import { approved, candidate, loadTracker, readJson } from './interviews/source.mjs';
+import { approved, candidate, loadTracker, localReading, readJson } from './interviews/source.mjs';
 import { canonical, hash, ID, requireThat } from './interviews/format.mjs';
 import { buildSnapshot } from './interviews/snapshot.mjs';
+import { archiveMedia, archiveOriginals, archiveStatus } from './interviews/archive.mjs';
 
 const root = fileURLToPath(new URL('../', import.meta.url));
 
@@ -89,6 +90,18 @@ export function generate(rootDir = root, trackerDir = join(rootDir, 'interview-t
 
 function main([command, arg, id]) {
   const trackerRoot = join(root, 'interview-tracker');
+  if (command === 'archive') {
+    if (arg === 'media' && id) console.log(archiveMedia(trackerRoot, id));
+    else {
+      requireThat(['post', 'job'].includes(arg) && id, '用法：archive post|job|media 文件');
+      console.log(`已核验并保存 ${archiveOriginals(trackerRoot, arg, readJson(id))} 条原文记录`);
+    }
+    return;
+  }
+  if (command === 'status') {
+    console.log(JSON.stringify(archiveStatus(trackerRoot, loadTracker(trackerRoot)), null, 2));
+    return;
+  }
   if (command === 'review') {
     requireThat(['interviews', 'jobs'].includes(arg) && id, '用法：review interviews|jobs ID');
     const tracker = loadTracker(trackerRoot);
@@ -99,12 +112,15 @@ function main([command, arg, id]) {
   }
   if (command === 'check') {
     const trackerExists = existsSync(trackerRoot);
-    const expected = arg === '--public' || !trackerExists ? null : buildSnapshot(approved(loadTracker(trackerRoot)), join(trackerRoot, 'data'));
+    const tracker = arg === '--public' || !trackerExists ? null : loadTracker(trackerRoot);
+    const data = join(trackerRoot, 'data');
+    if (tracker) buildSnapshot(localReading(tracker), data, { isPublic: false });
+    const expected = tracker ? buildSnapshot(approved(tracker), data) : null;
     const manifest = verifySnapshot(join(root, 'public/interviews'), expected);
     console.log(`面试公开快照校验通过 ${manifest.version}${expected ? '，已与本地审核投影对照' : ''}`);
     return;
   }
-  requireThat(command === 'generate', '用法：generate | check [--public] | review interviews|jobs ID');
+  requireThat(command === 'generate', '用法：generate | check [--public] | status | archive post|job|media 文件 | review interviews|jobs ID');
   const { changed, manifest } = generate();
   console.log(`${changed ? '已更新' : '无变更'} ${manifest.version} · ${manifest.counts.records} 条独立面经`);
 }

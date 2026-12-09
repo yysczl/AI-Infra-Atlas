@@ -40,6 +40,17 @@ export default function Browse({ rows, filters, setFilters }) {
       && (!from || (date && date >= from)) && (!to || (date && date <= to))
       && (!term || results?.ids?.has(row.id));
   });
+  const readable = filtered.filter(row => row.contentStatus !== 'link');
+  const linkOnly = filtered.filter(row => row.contentStatus === 'link');
+  const renderRows = (items, label) => <ul className="interview-list" aria-label={label}>
+    {items.map(row => <li key={row.id}>
+      <a className="interview-row" href={interviewsHref(row.id)}>
+        <strong>{known(row.company) ? row.company : '公司未明确'} — {row.role}</strong>
+        {row.title && <span className="interview-original-title">{row.title}</span>}
+        <RecordMeta row={row} />
+      </a>
+    </li>)}
+  </ul>;
 
   return <>
     <header className="page-title-row interview-heading"><h1>面经</h1></header>
@@ -60,15 +71,13 @@ export default function Browse({ rows, filters, setFilters }) {
         onClick={() => setFilters(emptyFilters)}>清除筛选</button>}
       {term && results?.term !== term ? <p className="interview-status" role="status">正在搜索面经…</p>
         : term && results.error ? <p className="interview-status" role="alert">搜索加载失败，请刷新页面重试。</p>
-        : filtered.length ? <ul className="interview-list" aria-label="面经列表">
-          {filtered.map(row => <li key={row.id}>
-            <a className="interview-row" href={interviewsHref(row.id)}>
-              <strong>{known(row.company) ? row.company : '公司未明确'} — {row.role}</strong>
-              {row.title && <span className="interview-original-title">{row.title}</span>}
-              <RecordMeta row={row} />
-            </a>
-          </li>)}
-        </ul> : <p className="interview-status" role="status">{rows.length ? '没有符合筛选条件的面经。' : '暂无已发布的面经。'}</p>}
+        : filtered.length ? <>
+          {readable.length > 0 && renderRows(readable, '面经列表')}
+          {linkOnly.length > 0 && <section aria-labelledby="interview-source-index">
+            <h2 id="interview-source-index">原帖索引</h2>
+            {renderRows(linkOnly, '原帖索引')}
+          </section>}
+        </> : <p className="interview-status" role="status">{rows.length ? '没有符合筛选条件的面经。' : '暂无已归档的面经。'}</p>}
     </div>
   </>;
 }

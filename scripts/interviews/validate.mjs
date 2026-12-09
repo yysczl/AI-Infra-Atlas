@@ -16,6 +16,7 @@ export function timestamp(value) {
     && !Number.isNaN(Date.parse(value)));
 }
 export const isBody = value => typeof value === 'string' && Boolean(value.trim()) && !value.includes('\0');
+export const isOriginalBody = value => isBody(value) && !/^(?:请(?:前往|到|查看)原帖(?:阅读|查看)?(?:完整)?(?:正文|原文)?|待补充(?:正文|原文)|暂无(?:正文|原文|岗位描述)|原文待补|仅保存链接)[。.!！\s]*$/u.test(value.trim());
 
 export function publicSourceOk(source) {
   try {
@@ -27,7 +28,7 @@ export function publicSourceOk(source) {
 }
 
 export function inspectMarkdown(value, media, isPublic) {
-  requireThat(isBody(value) && (!isPublic || !contact.test(value)), '正文为空或含有不得公开的信息');
+  requireThat(isOriginalBody(value) && (!isPublic || !contact.test(value)), '正文为空、含有占位文字或不得公开的信息');
   const inline = new Set();
   function visit(node) {
     if (node.type === 'image') {
@@ -72,13 +73,14 @@ export function validateDetails({ records, jobs }, isPublic) {
   const sourceOk = source => isPublic ? publicSourceOk(source) : source && ID.sources.test(source.id);
   const jobIds = new Map();
   for (const job of jobs) {
-    requireThat(keysAre(job, ['id', 'company', 'title', 'responsibilities', 'requirements', 'publishedAt', 'contentStatus', 'source'])
+    requireThat(keysAre(job, ['id', 'company', 'title', 'responsibilities', 'requirements', 'publishedAt', 'contentStatus', 'source',
+      ...(Object.hasOwn(job, 'content') ? ['content'] : [])])
       && ID.jobs.test(job.id) && !jobIds.has(job.id) && sourceOk(job.source)
       && [job.title, job.company].every(value => safeText(value, 240))
       && optionalDate(job.publishedAt) && ['full', 'excerpt', 'partial'].includes(job.contentStatus)
       && (!isPublic || job.contentStatus !== 'partial')
-      && (job.responsibilities !== null || job.requirements !== null), '岗位阅读数据无效');
-    for (const value of [job.responsibilities, job.requirements]) {
+      && (job.content || job.responsibilities !== null || job.requirements !== null), '岗位阅读数据无效');
+    for (const value of [job.content ?? null, job.responsibilities, job.requirements]) {
       if (value !== null) inspectMarkdown(value, new Set(), isPublic);
     }
     jobIds.set(job.id, job);
@@ -112,7 +114,7 @@ export function validateDetails({ records, jobs }, isPublic) {
     if (row.jobMatch !== null) {
       const match = row.jobMatch;
       const job = jobIds.get(match.id);
-      requireThat(keysAre(match, ['id', 'type']) && ['matched', 'reference'].includes(match.type)
+      requireThat(keysAre(match, ['id', 'type']) && match.type === 'matched'
         && job?.company === row.company, `${row.id} 缺少匹配岗位`);
     }
   }
