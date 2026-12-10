@@ -1,0 +1,29 @@
+{
+  "id": "I-20261208-015",
+  "sourceId": "S-20261208-070",
+  "title": "26届春招 寒武纪 AIGC推理框架研发工程师",
+  "scope": "full",
+  "content": "2025.4.16，感谢信\n\n2025.4.13，二面，20min\n\n1. C++函数模板、规避内存泄露的方法\n2. torch compiler、cuda graph\n3. 是否了解 ptx\n\n2026.3.25，一面，1h\n\n1. 推理框架研发工程师岗位的理解\n2. 降低大模型推理成本手段\n3. 为什么要做算子融合\n4. cuda graph 原理、作用、使用场景\n5. 3D 并行 & EP & CP & SP 原理、作用\n6. 模型量化类型、原理、作用\n7. 介绍MTP\n8. vllm的整体架构，请求在内部是如何流转的\n9. kvcache的空间如何计算\n10. prefix cache介绍\n11. vllm V0/V1 比较\n12. TP下，不同的模块如何汇总结果\n13. 口述multi head attention\n14. 一些git、pytorch相关的问题",
+  "images": [],
+  "comments": [
+    {
+      "id": "22634819",
+      "parentId": null,
+      "kind": "discussion",
+      "publishedAt": "2026-04-23T01:36:27+08:00",
+      "content": "兄弟你接到hr面了吗，多久出的结果啊",
+      "sourceId": "S-20261209-052"
+    },
+    {
+      "id": "22622113",
+      "parentId": null,
+      "kind": "discussion",
+      "publishedAt": "2026-04-19T00:49:56+08:00",
+      "content": "谁说没有3D并行！！",
+      "sourceId": "S-20261209-053"
+    }
+  ],
+  "collectedAt": "2026-12-09",
+  "updatedAt": "2026-12-09",
+  "archiveBasis": "牛客公开原页，仅限个人学习、研究和本机阅读，按著作权法第二十四条保留署名和出处，牛客转载规则见 https://www.nowcoder.com/html/disclaimer。未获得公开转载授权。"
+}

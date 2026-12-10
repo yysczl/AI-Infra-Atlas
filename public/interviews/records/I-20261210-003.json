@@ -1,0 +1,32 @@
+{
+  "comments": [],
+  "company": "蚂蚁集团",
+  "content": "自我介绍\n模型\n挑一个你熟悉的transformer模型，讲一下模型结构，和一个请求喂进去，forward到最终输出的过程。大模型MoE的router选的topk中k是几？模型有多少层？DeepSeepV3.2的61层都是MoE吗？FFN的维度是多少？升维和降维是多少？有MTP吗？\n\nPD分离\n为啥用PD分离？解决的问题是什么？PD都是用相同的机器吗？有做TP吗？prefill在H200上是多少卡？权重是怎么拆到P和D集群的卡上的？怎么装的下的？671B都在专家上吧？有做EP吗？EP开多少？EP是在8P里面还是16D里面还是24张卡上？\n\n操作系统\n从线程A切换到线程B需要做哪些事情？CPU调度算法有哪些？操作系统中最常用的是什么？\n常用的数据有哪些？树有哪些？邻接表如何求节点入度，时间复杂度是多少？\n\n手撕\n排序链表，说思路\n\n#24h新鲜面经 #面经 #大模型 #人工智能就业 #求职辅导 #校招 #互联网大厂 #面试题 #AIInfra面试",
+  "contentStatus": "full",
+  "grade": "C",
+  "id": "I-20261210-003",
+  "images": [
+    {
+      "alt": "原帖封面",
+      "file": "media/ecf8f8d81d176cd9539401f2591e92c992f263b7ccd3ab8d5738eb4e0a4501db.webp",
+      "inline": false,
+      "ocr": null
+    }
+  ],
+  "interviewDate": null,
+  "jobMatch": null,
+  "publishedAt": "2026-12-05",
+  "recruitmentGroup": "校招",
+  "recruitmentType": "校园招聘",
+  "role": "AI Infra工程师",
+  "rounds": [
+    "未明确"
+  ],
+  "source": {
+    "attribution": "offer来来来",
+    "id": "S-20261210-036",
+    "platform": "小红书",
+    "url": "https://www.xiaohongshu.com/explore/6b13a42d000000000402404f"
+  },
+  "title": "蚂蚁-AI Infra工程师面经"
+}

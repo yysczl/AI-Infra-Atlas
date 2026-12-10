@@ -15,6 +15,34 @@
       }
     },
     {
+      "content": "有1145就有25的，不要害怕",
+      "contentStatus": "full",
+      "id": "22775424",
+      "kind": "author",
+      "parentId": "22774867",
+      "publishedAt": "2026-07-11T05:09:00+08:00",
+      "source": {
+        "attribution": "Leon_zhu",
+        "id": "S-20261210-056",
+        "platform": "牛客网",
+        "url": "https://www.nowcoder.com/discuss/comment/22775424"
+      }
+    },
+    {
+      "content": "过了过了，泡池子了",
+      "contentStatus": "full",
+      "id": "22776636",
+      "kind": "discussion",
+      "parentId": "22775424",
+      "publishedAt": "2026-07-12T11:01:00+08:00",
+      "source": {
+        "attribution": "活泼的杰克准备笔试",
+        "id": "S-20261210-057",
+        "platform": "牛客网",
+        "url": "https://www.nowcoder.com/discuss/comment/22776636"
+      }
+    },
+    {
       "content": "主播，手撕代码题的话是不是主要准备链表题，我只会python 也非科班 代码基础薄弱 如果是的话 我就主刷链表了",
       "contentStatus": "full",
       "id": "22829980",
@@ -29,6 +57,20 @@
       }
     },
     {
+      "content": "不止链表题，不能只刷链表",
+      "contentStatus": "full",
+      "id": "22831640",
+      "kind": "author",
+      "parentId": "22829980",
+      "publishedAt": "2026-08-11T16:11:00+08:00",
+      "source": {
+        "attribution": "Leon_zhu",
+        "id": "S-20261210-058",
+        "platform": "牛客网",
+        "url": "https://www.nowcoder.com/discuss/comment/22831640"
+      }
+    },
+    {
       "content": "ai岗开的这么快吗 通软感觉都要泡烂了",
       "contentStatus": "full",
       "id": "22780993",
@@ -40,6 +82,20 @@
         "id": "S-20261209-057",
         "platform": "牛客网",
         "url": "https://www.nowcoder.com/discuss/comment/22780993"
+      }
+    },
+    {
+      "content": "这个是当时华为打电话让我投的，好像有点缺人。投的时候就挺晚的，应该里面一直在推进度。",
+      "contentStatus": "full",
+      "id": "22781578",
+      "kind": "author",
+      "parentId": "22780993",
+      "publishedAt": "2026-07-14T22:03:00+08:00",
+      "source": {
+        "attribution": "Leon_zhu",
+        "id": "S-20261210-059",
+        "platform": "牛客网",
+        "url": "https://www.nowcoder.com/discuss/comment/22781578"
       }
     }
   ],

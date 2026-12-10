@@ -1,0 +1,44 @@
+{
+  "comments": [],
+  "company": "MiniMax",
+  "content": "1.MSA 不减少 KV Cache，你会优先压缩哪类 token，如何防关键信息漏召？\n2.从线性注意力换到 MSA，丢失了什么、换回了什么？4M 上下文如何选型？\n3.如何设计离线指标，在训练早期检测稀疏注意力“读了但没看对”？\n4.CISPO 裁剪重要性权重，何时会从保留信号变成放大噪声？用什么统计量监控？\n5.MoE 的 RL 训练中路由漂移与策略更新如何耦合？CISPO 是解决还是绕开？\n6.400B MoE 做 RL 训练，EP/PP/DP 如何分配？rollout 长度方差大时需动态调整吗？\n7.预训练、后训练、推理优化只能加注一个，你选哪个？依据是什么？\n8.什么信号出现时，应反向操作：收窄上下文、把算力还给推理深度？\n9.M2 降低激活参数对 Agent 的隐性代价是什么？如何量化？\n10.设计稀疏化预算分配器：注意力/MoE/跳层之间如何分配？目标函数是什么？\n11.MSA 上 loss 正常但 256K 后检索不提升，排查顺序是什么？为什么？\n12.讲一个你做过的效率与能力取舍决策：牺牲了什么、证据是什么、边界在哪？\n13.设计 LFU 缓存：get/put 均 O(1)，满时淘汰频率最低的 key，同频淘汰最久未使用。\n#大模型 #大模型面试 #大模型算法 #互联网大厂 #Minimax #大模型微调 #面试求职",
+  "contentStatus": "full",
+  "grade": "C",
+  "id": "I-20261210-001",
+  "images": [
+    {
+      "alt": "原帖附图 1 · 第 1 至 5 题",
+      "file": "media/89384105ae8978ed663fa69e7f118c8af1644b9067d9b35f14fa9a106d8c5fa6.webp",
+      "inline": false,
+      "ocr": null
+    },
+    {
+      "alt": "原帖附图 2 · 第 6 至 12 题",
+      "file": "media/65c1f73e7664d03b13a12910dc9ba6fdc08515de25e3d86ec26bfe12eb52e89e.webp",
+      "inline": false,
+      "ocr": null
+    },
+    {
+      "alt": "原帖附图 3 · 第 13 题",
+      "file": "media/e9113fb9bbb73236bda520229457a77bff5ac796fdfae1fa1a4c93721a52aa12.webp",
+      "inline": false,
+      "ocr": null
+    }
+  ],
+  "interviewDate": "2026-11-30",
+  "jobMatch": null,
+  "publishedAt": "2026-11-30",
+  "recruitmentGroup": "未明确",
+  "recruitmentType": "未明确",
+  "role": "大模型算法",
+  "rounds": [
+    "技术三面"
+  ],
+  "source": {
+    "attribution": "知识分享官01p",
+    "id": "S-20261210-030",
+    "platform": "小红书",
+    "url": "https://www.xiaohongshu.com/explore/6b0d4f49000000002b005fdd"
+  },
+  "title": "Minimax大模型算法三面11.30"
+}

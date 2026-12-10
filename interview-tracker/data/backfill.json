@@ -1,13 +1,13 @@
 {
   "I-20261208-001": {
-    "checkedAt": "2026-12-09",
+    "checkedAt": "2026-12-10",
     "body": {
       "status": "full",
       "reason": "已核对并保存当前公开原帖。"
     },
     "comments": {
-      "status": "partial",
-      "reason": "原页公开载入 4 条顶层评论，页面统计 5 条，公开页面未返回剩余楼中楼。另抽查了访客界面，出现登录限制。已保留当中有效原文。"
+      "status": "checked",
+      "reason": "登录后核对了页面显示的 5 / 5 条评论与回复，保留 2 条相关讨论。"
     },
     "job": {
       "status": "partial",
@@ -31,14 +31,14 @@
     }
   },
   "I-20261208-003": {
-    "checkedAt": "2026-12-09",
+    "checkedAt": "2026-12-10",
     "body": {
       "status": "full",
       "reason": "已核对并保存当前公开原帖。"
     },
     "comments": {
-      "status": "partial",
-      "reason": "原页公开载入 2 条顶层评论，页面统计 3 条，公开页面未返回剩余楼中楼。另抽查了访客界面，出现登录限制。已保留当中有效原文。"
+      "status": "checked",
+      "reason": "登录后核对了页面显示的 3 / 3 条评论与回复，保留 1 条相关讨论。"
     },
     "job": {
       "status": "missing",
@@ -76,14 +76,14 @@
     }
   },
   "I-20261208-006": {
-    "checkedAt": "2026-12-09",
+    "checkedAt": "2026-12-10",
     "body": {
       "status": "full",
       "reason": "已核对并保存当前公开原帖。"
     },
     "comments": {
-      "status": "partial",
-      "reason": "原页公开载入 3 条顶层评论，页面统计 6 条，公开页面未返回剩余楼中楼。另抽查了访客界面，出现登录限制。已保留当中有效原文。"
+      "status": "checked",
+      "reason": "登录后核对了页面显示的 6 / 6 条评论与回复，保留 6 条相关讨论。"
     },
     "job": {
       "status": "full",
@@ -92,10 +92,10 @@
     }
   },
   "I-20261208-007": {
-    "checkedAt": "2026-12-09",
+    "checkedAt": "2026-12-10",
     "body": {
       "status": "partial",
-      "reason": "保存浏览器完整显示的报告概览与注册提示前的试读段落。其余段落需要注册。"
+      "reason": "已在登录状态复查。全文明确需要 5 点 Karma 或高级版，目前保留已保存的试读。"
     },
     "comments": {
       "status": "missing",
@@ -107,14 +107,14 @@
     }
   },
   "I-20261208-008": {
-    "checkedAt": "2026-12-09",
+    "checkedAt": "2026-12-10",
     "body": {
       "status": "full",
       "reason": "已核对并保存当前公开原帖。保留整帖，面试场次继续沿用已有归属。"
     },
     "comments": {
       "status": "partial",
-      "reason": "原页公开载入 9 条顶层评论，页面统计 17 条，公开页面未返回剩余楼中楼。另抽查了访客界面，出现登录限制。已保留当中有效原文。"
+      "reason": "登录后核对了页面显示的 15 / 17 条评论与回复，保留 8 条相关讨论。剩余折叠回复待核对。"
     },
     "job": {
       "status": "missing",
@@ -122,14 +122,14 @@
     }
   },
   "I-20261208-009": {
-    "checkedAt": "2026-12-09",
+    "checkedAt": "2026-12-10",
     "body": {
       "status": "full",
       "reason": "已核对并保存当前公开原帖。保留整帖，面试场次继续沿用已有归属。"
     },
     "comments": {
       "status": "partial",
-      "reason": "原页公开载入 9 条顶层评论，页面统计 17 条，公开页面未返回剩余楼中楼。另抽查了访客界面，出现登录限制。已保留当中有效原文。"
+      "reason": "登录后核对了页面显示的 15 / 17 条评论与回复，保留 8 条相关讨论。剩余折叠回复待核对。"
     },
     "job": {
       "status": "missing",
@@ -137,10 +137,10 @@
     }
   },
   "I-20261208-010": {
-    "checkedAt": "2026-12-09",
+    "checkedAt": "2026-12-10",
     "body": {
       "status": "partial",
-      "reason": "原页显示付费提示。已保存访客当前可见的全部正文。"
+      "reason": "已登录 Chrome 复核，原页仍显示剩余 60% 需购买或订阅。"
     },
     "comments": {
       "status": "none",
@@ -197,10 +197,10 @@
     }
   },
   "I-20261208-014": {
-    "checkedAt": "2026-12-09",
+    "checkedAt": "2026-12-10",
     "body": {
       "status": "partial",
-      "reason": "保存浏览器完整显示的报告概览与注册提示前的试读段落。其余段落需要注册。"
+      "reason": "已登录复查，试读结束处只显示高级版解锁。"
     },
     "comments": {
       "status": "missing",
@@ -212,14 +212,14 @@
     }
   },
   "I-20261208-015": {
-    "checkedAt": "2026-12-09",
+    "checkedAt": "2026-12-10",
     "body": {
       "status": "full",
       "reason": "已核对并保存当前公开原帖。"
     },
     "comments": {
-      "status": "partial",
-      "reason": "原页公开载入 5 条顶层评论，页面统计 7 条，公开页面未返回剩余楼中楼。另抽查了访客界面，出现登录限制。已保留当中有效原文。"
+      "status": "checked",
+      "reason": "登录后核对了页面显示的 7 / 7 条评论与回复，保留 5 条相关讨论。"
     },
     "job": {
       "status": "missing",
@@ -227,14 +227,14 @@
     }
   },
   "I-20261209-001": {
-    "checkedAt": "2026-12-09",
+    "checkedAt": "2026-12-10",
     "body": {
       "status": "full",
       "reason": "已核对并保存当前公开原帖。"
     },
     "comments": {
-      "status": "partial",
-      "reason": "原页公开载入 1 条顶层评论，页面统计 4 条，公开页面未返回剩余楼中楼。另抽查了访客界面，出现登录限制。已保留当中有效原文。"
+      "status": "checked",
+      "reason": "登录后核对了页面显示的 4 / 4 条评论与回复，保留 4 条相关讨论。"
     },
     "job": {
       "status": "missing",
@@ -257,14 +257,14 @@
     }
   },
   "I-20261209-003": {
-    "checkedAt": "2026-12-09",
+    "checkedAt": "2026-12-10",
     "body": {
       "status": "full",
       "reason": "已核对并保存当前公开原帖。"
     },
     "comments": {
-      "status": "partial",
-      "reason": "原页公开载入 3 条顶层评论，页面统计 7 条，公开页面未返回剩余楼中楼。另抽查了访客界面，出现登录限制。已保留当中有效原文。"
+      "status": "checked",
+      "reason": "登录后核对了页面显示的 7 / 7 条评论与回复，保留 7 条相关讨论。"
     },
     "job": {
       "status": "missing",
@@ -272,14 +272,14 @@
     }
   },
   "I-20261209-004": {
-    "checkedAt": "2026-12-09",
+    "checkedAt": "2026-12-10",
     "body": {
       "status": "missing",
-      "reason": "PracHub 是二手整理，未找到可核验的候选人原帖。 PracHub 和 FastPrep 报告均有寄存器溢出、矩阵转置题，未能核验为可独立确认的候选人原帖。 本轮用本机浏览器回访，浏览器访问返回 HTTP 403。"
+      "reason": "找到 2026-09-18 发表的多伦多 AMD GPU Software Engineer 面经。登录后仍需积分高于 200 才能读正文，未能核对是否与 PracHub 所编摘要属同一场。"
     },
     "comments": {
-      "status": "missing",
-      "reason": "原始候选人评论区未定位。"
+      "status": "none",
+      "reason": "关联待核验的一亩三分地候选原帖显示 0 条回复。"
     },
     "job": {
       "status": "missing",
@@ -287,14 +287,14 @@
     }
   },
   "I-20261209-005": {
-    "checkedAt": "2026-12-09",
+    "checkedAt": "2026-12-10",
     "body": {
       "status": "full",
       "reason": "已核对并保存当前公开原帖。"
     },
     "comments": {
       "status": "partial",
-      "reason": "原页公开载入 3 条顶层评论，页面统计 8 条，公开页面未返回剩余楼中楼。另抽查了访客界面，出现登录限制。已保留当中有效原文。"
+      "reason": "登录后核对了页面显示的 7 / 8 条评论与回复，保留 6 条相关讨论。剩余折叠回复待核对。"
     },
     "job": {
       "status": "missing",
@@ -377,14 +377,14 @@
     }
   },
   "I-20261209-011": {
-    "checkedAt": "2026-12-09",
+    "checkedAt": "2026-12-10",
     "body": {
       "status": "full",
       "reason": "已核对并保存当前公开原帖。"
     },
     "comments": {
-      "status": "partial",
-      "reason": "原页公开载入 2 条顶层评论，页面统计 4 条，公开页面未返回剩余楼中楼。另抽查了访客界面，出现登录限制。已保留当中有效原文。"
+      "status": "checked",
+      "reason": "登录后核对原页全部 4 条（含两条回复）；保留评论原文及作者说明，滤除一条纯表情。"
     },
     "job": {
       "status": "missing",
@@ -392,14 +392,14 @@
     }
   },
   "I-20261209-012": {
-    "checkedAt": "2026-12-09",
+    "checkedAt": "2026-12-10",
     "body": {
       "status": "full",
       "reason": "已核对并保存当前公开原帖。"
     },
     "comments": {
-      "status": "partial",
-      "reason": "原页公开载入 3 条顶层评论，页面统计 4 条，公开页面未返回剩余楼中楼。另抽查了访客界面，出现登录限制。已保留当中有效原文。"
+      "status": "checked",
+      "reason": "登录后核对了页面显示的 5 / 5 条评论与回复，保留 3 条相关讨论。"
     },
     "job": {
       "status": "missing",
@@ -407,14 +407,14 @@
     }
   },
   "I-20261209-013": {
-    "checkedAt": "2026-12-09",
+    "checkedAt": "2026-12-10",
     "body": {
-      "status": "partial",
-      "reason": "公开预览来自 SSP Job 转载页。小红书原帖地址与全文需登录后查看。"
+      "status": "full",
+      "reason": "已核对小红书原帖 9 条文字题和 3 张附图，附图额外含第 10 至 12 题。"
     },
     "comments": {
-      "status": "missing",
-      "reason": "评论区需登录。"
+      "status": "checked",
+      "reason": "原页显示 2 条评论，已归档 1 条相关讨论，置顶的题库推广仅用于核对投稿来源。"
     },
     "job": {
       "status": "missing",
@@ -422,14 +422,14 @@
     }
   },
   "I-20261209-014": {
-    "checkedAt": "2026-12-09",
+    "checkedAt": "2026-12-10",
     "body": {
       "status": "full",
       "reason": "已核对并保存当前公开原帖。保留整帖，面试场次继续沿用已有归属。"
     },
     "comments": {
-      "status": "partial",
-      "reason": "原页公开载入 2 条顶层评论，页面统计 5 条，公开页面未返回剩余楼中楼。另抽查了访客界面，出现登录限制。已保留当中有效原文。"
+      "status": "checked",
+      "reason": "登录后核对了页面显示的 5 / 5 条评论与回复，保留 3 条相关讨论。"
     },
     "job": {
       "status": "missing",
@@ -512,10 +512,10 @@
     }
   },
   "I-20261209-020": {
-    "checkedAt": "2026-12-09",
+    "checkedAt": "2026-12-10",
     "body": {
       "status": "partial",
-      "reason": "原页显示付费提示。已保存访客当前可见的全部正文。"
+      "reason": "已登录 Chrome 复核，原页仍显示剩余 60% 需购买或订阅。"
     },
     "comments": {
       "status": "none",
@@ -737,14 +737,14 @@
     }
   },
   "I-20261209-035": {
-    "checkedAt": "2026-12-09",
+    "checkedAt": "2026-12-10",
     "body": {
-      "status": "partial",
-      "reason": "已核对公开原页并录入少量原文，全文归档范围待核实。 本轮用本机浏览器回访，浏览器访问返回 HTTP 403。"
+      "status": "full",
+      "reason": "在 Chrome 访客页核对完整技术电话面，含 CUDA、vLLM、项目追问和 DSA 题。"
     },
     "comments": {
       "status": "partial",
-      "reason": "仅核对访客可见页面，评论分页和楼中楼待回访。"
+      "reason": "原页显示 5 条评论及未展开的回复，正文已核验，评论正文还待确认。"
     },
     "job": {
       "status": "missing",
@@ -767,14 +767,14 @@
     }
   },
   "I-20261209-037": {
-    "checkedAt": "2026-12-09",
+    "checkedAt": "2026-12-10",
     "body": {
-      "status": "partial",
-      "reason": "已核对公开原页并录入少量原文，全文归档范围待核实。 本轮用本机浏览器回访，浏览器访问返回 HTTP 403。"
+      "status": "full",
+      "reason": "在已登录 Chrome 读取全部正文，保留标题和段落，剔除网页插入的推广卡片。"
     },
     "comments": {
       "status": "partial",
-      "reason": "仅核对访客可见页面，评论分页和楼中楼待回访。"
+      "reason": "核对两页回复，已保存 30 条有内容的原评论与追问。第一页仍有折叠讨论待核对。"
     },
     "job": {
       "status": "missing",
@@ -1052,10 +1052,10 @@
     }
   },
   "I-20261209-056": {
-    "checkedAt": "2026-12-09",
+    "checkedAt": "2026-12-10",
     "body": {
       "status": "partial",
-      "reason": "本机浏览器访问公开原页，已保存付费提示前可见的正文。"
+      "reason": "已登录 Chrome 复核，原页仍显示剩余 60% 需购买或订阅。"
     },
     "comments": {
       "status": "partial",
@@ -1199,6 +1199,81 @@
     "job": {
       "status": "missing",
       "reason": "原帖未明确招聘编号，按公司、岗位和招聘批次继续反查。"
+    }
+  },
+  "I-20261210-001": {
+    "checkedAt": "2026-12-10",
+    "body": {
+      "status": "full",
+      "reason": "核实原帖正文及全部 3 张附图。"
+    },
+    "comments": {
+      "status": "none",
+      "reason": "评论区只有作者的题库推广，投稿来源已记录。"
+    },
+    "job": {
+      "status": "missing",
+      "reason": "待核验岗位关联。"
+    }
+  },
+  "I-20261210-002": {
+    "checkedAt": "2026-12-10",
+    "body": {
+      "status": "full",
+      "reason": "核实原帖正文及全部 1 张附图。"
+    },
+    "comments": {
+      "status": "partial",
+      "reason": "原页显示 7 条评论，保存已展开的 2 组问答，仍有折叠回复待补。"
+    },
+    "job": {
+      "status": "missing",
+      "reason": "待核验岗位关联。"
+    }
+  },
+  "I-20261210-003": {
+    "checkedAt": "2026-12-10",
+    "body": {
+      "status": "full",
+      "reason": "核实原帖正文及全部 1 张附图。"
+    },
+    "comments": {
+      "status": "none",
+      "reason": "原页当前无评论。"
+    },
+    "job": {
+      "status": "missing",
+      "reason": "待核验岗位关联。"
+    }
+  },
+  "I-20261210-004": {
+    "checkedAt": "2026-12-10",
+    "body": {
+      "status": "full",
+      "reason": "核实原帖正文及全部 1 张附图。"
+    },
+    "comments": {
+      "status": "checked",
+      "reason": "原页显示 2 条评论，均核对并保存。"
+    },
+    "job": {
+      "status": "missing",
+      "reason": "待核验岗位关联。"
+    }
+  },
+  "I-20261210-005": {
+    "checkedAt": "2026-12-10",
+    "body": {
+      "status": "full",
+      "reason": "核实原帖正文及全部 1 张附图。"
+    },
+    "comments": {
+      "status": "none",
+      "reason": "原页当前无评论。"
+    },
+    "job": {
+      "status": "missing",
+      "reason": "待核验岗位关联。"
     }
   }
 }

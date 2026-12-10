@@ -13,6 +13,48 @@
         "platform": "牛客网",
         "url": "https://www.nowcoder.com/discuss/comment/23036129"
       }
+    },
+    {
+      "content": "是的",
+      "contentStatus": "full",
+      "id": "23036464",
+      "kind": "author",
+      "parentId": "23036129",
+      "publishedAt": "2026-11-28T12:03:00+08:00",
+      "source": {
+        "attribution": "uuuuu1111",
+        "id": "S-20261210-053",
+        "platform": "牛客网",
+        "url": "https://www.nowcoder.com/discuss/comment/23036464"
+      }
+    },
+    {
+      "content": "大佬过了吗？",
+      "contentStatus": "full",
+      "id": "23038705",
+      "kind": "discussion",
+      "parentId": "23036464",
+      "publishedAt": "2026-11-30T10:48:00+08:00",
+      "source": {
+        "attribution": "我只想要个offerTAT",
+        "id": "S-20261210-054",
+        "platform": "牛客网",
+        "url": "https://www.nowcoder.com/discuss/comment/23038705"
+      }
+    },
+    {
+      "content": "履历完全不对口，hr硬捞起来面的，秒挂",
+      "contentStatus": "full",
+      "id": "23038851",
+      "kind": "author",
+      "parentId": "23038705",
+      "publishedAt": "2026-11-30T13:12:00+08:00",
+      "source": {
+        "attribution": "uuuuu1111",
+        "id": "S-20261210-055",
+        "platform": "牛客网",
+        "url": "https://www.nowcoder.com/discuss/comment/23038851"
+      }
     }
   ],
   "company": "字节跳动",

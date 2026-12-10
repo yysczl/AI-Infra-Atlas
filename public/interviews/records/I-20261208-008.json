@@ -15,6 +15,34 @@
       }
     },
     {
+      "content": "如果是大模型部署和推理优化的话，感觉还需要了解一点fastertransformer、flashattention和vllm之类的框架",
+      "contentStatus": "full",
+      "id": "19069059",
+      "kind": "author",
+      "parentId": "19067894",
+      "publishedAt": "2024-03-21T14:04:00+08:00",
+      "source": {
+        "attribution": "Litt1e0range",
+        "id": "S-20261210-046",
+        "platform": "牛客网",
+        "url": "https://www.nowcoder.com/discuss/comment/19069059"
+      }
+    },
+    {
+      "content": "能麻烦佬再讲一点嘛，我看您的总结里面没有提到这些",
+      "contentStatus": "full",
+      "id": "19071660",
+      "kind": "discussion",
+      "parentId": "19069059",
+      "publishedAt": "2024-03-21T17:44:00+08:00",
+      "source": {
+        "attribution": "Chrispp3",
+        "id": "S-20261210-047",
+        "platform": "牛客网",
+        "url": "https://www.nowcoder.com/discuss/comment/19071660"
+      }
+    },
+    {
       "content": "cuda实现：reduction，softmax，matrix transpose，avg pooling，算两堆bbox的iou，大部分情况下都是实现kernel即可，少数情况需要跟cpu对齐。  c++实现：NMS，conv2d，双线性插值，layernorm，单例模式 请问这些实现有什么比较好的参考吗",
       "contentStatus": "full",
       "id": "21074968",
@@ -43,6 +71,20 @@
       }
     },
     {
+      "content": "《cuda c编程权威指南》，《通用图形处理器设计——GPGPU编程模型与架构原理》我主要是看的这两本书",
+      "contentStatus": "full",
+      "id": "19819630",
+      "kind": "author",
+      "parentId": "19791536",
+      "publishedAt": "2024-07-15T20:37:00+08:00",
+      "source": {
+        "attribution": "Litt1e0range",
+        "id": "S-20261210-048",
+        "platform": "牛客网",
+        "url": "https://www.nowcoder.com/discuss/comment/19819630"
+      }
+    },
+    {
       "content": "请教楼主，[牛泪]请问怎么找高性能计算相关的项目呢，目前研一下，之前自学了一些cuda和机器学习，想找一份日常实习，但是没什么相关的项目和经验。",
       "contentStatus": "full",
       "id": "19084668",
@@ -54,6 +96,20 @@
         "id": "S-20261209-051",
         "platform": "牛客网",
         "url": "https://www.nowcoder.com/discuss/comment/19084668"
+      }
+    },
+    {
+      "content": "可以试试用cuda实现reduce/histogram/softmax/gemm/scan/sort之类的算法，尤其是gemm，感觉高性能计算方向大概率会问，知乎上也有很多大佬写的文章可以参考，cuda core和tensor core的实现都有。（如果都实现过了，当我没说...",
+      "contentStatus": "full",
+      "id": "19087275",
+      "kind": "author",
+      "parentId": "19084668",
+      "publishedAt": "2024-03-23T08:37:00+08:00",
+      "source": {
+        "attribution": "Litt1e0range",
+        "id": "S-20261210-049",
+        "platform": "牛客网",
+        "url": "https://www.nowcoder.com/discuss/comment/19087275"
       }
     }
   ],

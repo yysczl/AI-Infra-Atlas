@@ -1,14 +1,48 @@
 {
-  "comments": [],
+  "comments": [
+    {
+      "content": "他们居然还有audio？",
+      "contentStatus": "full",
+      "id": "6b09abb2000000003100c583",
+      "kind": "discussion",
+      "parentId": null,
+      "publishedAt": "2026-11-28",
+      "source": {
+        "attribution": "miao!",
+        "id": "S-20261210-027",
+        "platform": "小红书",
+        "url": "https://www.xiaohongshu.com/explore/6b095ff5000000002b003d5a"
+      }
+    }
+  ],
   "company": "MiniMax",
-  "content": "1.64 卡 A100 训 70B：PP/TP/DP/ZeRO 如何选？什么量化信号应推翻初案而非继续调 micro-batch？ 2.ZeRO-3 长序列吞吐骤降：设计实验分离通信等待、显存碎片、重计算开销，并说明优先改哪层。 3.异构/慢节点下 Ring-AllReduce 尾延迟放大：算法层、调度层各做什么？何时…",
-  "contentStatus": "partial",
+  "content": "1.64 卡 A100 训 70B：PP/TP/DP/ZeRO 如何选？什么量化信号应推翻初案而非继续调 micro-batch？  \n2.ZeRO-3 长序列吞吐骤降：设计实验分离通信等待、显存碎片、重计算开销，并说明优先改哪层。  \n3.异构/慢节点下 Ring-AllReduce 尾延迟放大：算法层、调度层各做什么？何时放弃集合通信改任务切分？  \n4.PPO 后期熵降、奖励升、KL 升：建归因树区分 Clip 失效、KL 不当、奖励 hack、参考漂移，并给每类最小验证实验。  \n5.DPO 在偏好数据噪声、长度偏置、分布偏移下各如何系统性劣于 PPO？只改数据层时的处理优先级？  \n6.设计诊断指标，区分奖励模型欠拟合、过拟合偏好数据、策略利用奖励漏洞三种状态。  \n7.10B 实时对话 P99 不达标且长上下文高方差：量化、连续批、PagedAttention、KV 淘汰的联合调参顺序、验收指标与回滚条件？  \n8.长上下文高方差下，如何建“块大小—批大小—P99—显存碎片”联合实验矩阵，并给出停止搜索判据？  \n9.Transformer 到 LLaMA 哪项改动稳定性与效率张力最大？设计消融证明；只能回退一项时选谁及代价？  \n10.MoE 负载不均来自路由 scoring、数据分布、容量因子、辅助损失：如何诊断主因？只改路由如何防强者愈强且不牺牲吞吐？  \n11.后训练改动离线涨、在线不涨：pipeline 何处设离线—在线一致性检查？如何区分指标过拟合、流量偏差、环境差异？  \n12.两周提升复杂格式指令遵循且仅一轮训练：数据、目标、解码预算如何分配？用什么最小实验判断预算倾斜？  \n#大模型 #大模型面试 #互联网大厂 #大模型算法  #校招上岸经验局 #Minimax #大模型微调 #算法 #面试求职",
+  "contentStatus": "full",
   "grade": "C",
   "id": "I-20261209-013",
-  "images": [],
+  "images": [
+    {
+      "alt": "原帖附图 1 · 第 1 至 4 题",
+      "file": "media/4c129afe07d20b2cd0b8d6b12af74dec4eae5a8fbe266dbffd29da432e384b63.webp",
+      "inline": false,
+      "ocr": "1.64 卡 A100 训 70B：PP/TP/DP/ZeRO 如何选？什么量化信号应推翻初案而非继续调 micro-batch？\n2.ZeRO-3 长序列吞吐骤降：设计实验分离通信等待、显存碎片、重计算开销，并说明优先改哪层。\n3.异构/慢节点下 Ring-AllReduce 尾延迟放大：算法层、调度层各做什么？何时放弃集合通信改任务切分？\n4.PPO 后期熵降、奖励升、KL 升：建归因树区分 Clip 失效、KL 不当、奖励 hack、参考漂移，并给每类最小验证实验。"
+    },
+    {
+      "alt": "原帖附图 2 · 第 5 至 9 题",
+      "file": "media/e30110811d456594a341c9adc5b4331b38a6d7fdafa150c880e6f6654e739e27.webp",
+      "inline": false,
+      "ocr": "5.DPO 在偏好数据噪声、长度偏置、分布偏移下各如何系统性劣于 PPO？只改数据层时的处理优先级？\n6.设计诊断指标，区分奖励模型欠拟合、过拟合偏好数据、策略利用奖励漏洞三种状态。\n7.10B 实时对话 P99 不达标且长上下文高方差：量化、连续批、PagedAttention、KV 淘汰的联合调参顺序、验收指标与回滚条件？\n8.长上下文高方差下，如何建“块大小—批大小—P99—显存碎片”联合实验矩阵，并给出停止搜索判据？\n9.Transformer 到 LLaMA 哪项改动稳定性与效率张力最大？设计消融证明；只能回退一项时选谁及代价？"
+    },
+    {
+      "alt": "原帖附图 3 · 第 10 至 12 题",
+      "file": "media/adfb6ffafe9d0e7f634023a804f42dfcbc9b0860296ffe234046ed164b7a8c9b.webp",
+      "inline": false,
+      "ocr": "10. MoE 负载不均来自路由 scoring、数据分布、容量因子、辅助损失：如何诊断主因？只改路由如何防强者愈强且不牺牲吞吐？\n11. 后训练改动离线涨、在线不涨：pipeline 何处设离线—在线一致性检查？如何区分指标过拟合、流量偏差、环境差异？\n12. 两周提升复杂格式指令遵循且仅一轮训练：数据、目标、解码预算如何分配？用什么最小实验判断预算倾斜？"
+    }
+  ],
   "interviewDate": "2026-11-27",
   "jobMatch": null,
-  "publishedAt": "2026-11-28",
+  "publishedAt": "2026-11-27",
   "recruitmentGroup": "未明确",
   "recruitmentType": "未明确",
   "role": "大模型算法",
@@ -16,9 +50,10 @@
     "技术二面"
   ],
   "source": {
-    "id": "S-20261209-027",
-    "platform": "SSP Job",
-    "url": "https://sspjob.com/posts/p_5789459f2c84"
+    "attribution": "知识分享官01p",
+    "id": "S-20261210-026",
+    "platform": "小红书",
+    "url": "https://www.xiaohongshu.com/explore/6b095ff5000000002b003d5a"
   },
   "title": "Minimax大模型算法二面11.27"
 }

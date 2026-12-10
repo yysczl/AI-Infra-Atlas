@@ -1,0 +1,12 @@
+{
+  "id": "I-20261209-037",
+  "sourceId": "S-20261209-083",
+  "title": "赛博土木LLM Inference Role面试总结",
+  "scope": "partial",
+  "content": "serving framework、inference engine、kernel、distributed inference、KV cache、prefill/decode、performance optimization",
+  "images": [],
+  "comments": [],
+  "collectedAt": "2026-12-09T21:39:31+08:00",
+  "updatedAt": "2026-12-09T21:39:31+08:00",
+  "archiveBasis": "访客可读的原页，保留少量逐字摘录与来源供本地个人学习。"
+}

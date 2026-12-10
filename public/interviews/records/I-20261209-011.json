@@ -1,6 +1,34 @@
 {
   "comments": [
     {
+      "content": "我擦，你都没过我有啥资格过",
+      "contentStatus": "full",
+      "id": "21008980",
+      "kind": "discussion",
+      "parentId": null,
+      "publishedAt": "2024-12-03T11:52+08:00",
+      "source": {
+        "attribution": "牛客482196251号",
+        "id": "S-20261210-028",
+        "platform": "牛客网",
+        "url": "https://www.nowcoder.com/discuss/comment/21008980"
+      }
+    },
+    {
+      "content": "佬！我挺多没答出来的啊",
+      "contentStatus": "full",
+      "id": "21009390",
+      "kind": "author",
+      "parentId": "21008980",
+      "publishedAt": "2024-12-03T12:59+08:00",
+      "source": {
+        "attribution": "Xiaooo_jian",
+        "id": "S-20261210-029",
+        "platform": "牛客网",
+        "url": "https://www.nowcoder.com/discuss/comment/21009390"
+      }
+    },
+    {
       "content": "（不全面，但可行） 找多元函数的极值时，可以使用牛顿迭代法，搜索导函数（Jacobi向量）为0向量的点。 那么可以使用Jacobi向量乘Hessian矩阵的逆来预估每次的步长以及方向。",
       "contentStatus": "full",
       "id": "20909914",

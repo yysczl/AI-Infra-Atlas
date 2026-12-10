@@ -15,6 +15,34 @@
       }
     },
     {
+      "content": "？还有这种事？我朋友跟我是一套卷子，你这个有点离谱了",
+      "contentStatus": "full",
+      "id": "22876627",
+      "kind": "author",
+      "parentId": "22876618",
+      "publishedAt": "2026-09-03T11:31:00+08:00",
+      "source": {
+        "attribution": "镜子Miracoln",
+        "id": "S-20261210-060",
+        "platform": "牛客网",
+        "url": "https://www.nowcoder.com/discuss/comment/22876627"
+      }
+    },
+    {
+      "content": "好像是可以选的，c++和python选其中一个",
+      "contentStatus": "full",
+      "id": "22940373",
+      "kind": "discussion",
+      "parentId": "22876627",
+      "publishedAt": "2026-10-02T22:39:00+08:00",
+      "source": {
+        "attribution": "vxyn",
+        "id": "S-20261210-061",
+        "platform": "牛客网",
+        "url": "https://www.nowcoder.com/discuss/comment/22940373"
+      }
+    },
+    {
       "content": "沐曦的选择题八股真阴啊, 而且量真的很大[牛泪],另外问一下老哥笔试大概多久出结果",
       "contentStatus": "full",
       "id": "22875762",
@@ -26,6 +54,20 @@
         "id": "S-20261209-059",
         "platform": "牛客网",
         "url": "https://www.nowcoder.com/discuss/comment/22875762"
+      }
+    },
+    {
+      "content": "我周一上午投中午发笔试，晚上做完周二中午就约面了，笔试应该就是走个流程本质看简历吧",
+      "contentStatus": "full",
+      "id": "22875931",
+      "kind": "author",
+      "parentId": "22875762",
+      "publishedAt": "2026-09-02T23:50:00+08:00",
+      "source": {
+        "attribution": "镜子Miracoln",
+        "id": "S-20261210-062",
+        "platform": "牛客网",
+        "url": "https://www.nowcoder.com/discuss/comment/22875931"
       }
     },
     {

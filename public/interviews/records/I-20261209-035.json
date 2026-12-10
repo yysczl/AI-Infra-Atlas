@@ -1,8 +1,8 @@
 {
   "comments": [],
   "company": "NVIDIA",
-  "content": "This led to a series of follow-ups around model serving and my work with inference engines like vLLM.",
-  "contentStatus": "partial",
+  "content": "**Company:** NVIDIA  \n**Role:** Deep Learning Software Engineer – Inference  \n**Round:** First (Technical Phone Screen) with hiring manager\n\n**Interview Experience:**\nStarted off with a deep dive into my CUDA experience — what I’ve worked on, specific kernels, optimizations, and any challenges I tackled. This led to a series of follow-ups around model serving and my work with inference engines like vLLM.\n\nThey also asked:\n\n- What were your exact contributions to the projects mentioned?\n- What technical skills do you want to pick up next?\n\nDSA Question:\n\n- Serialize and Deserialize a Binary Tree (Focus was on clean code and optimal time/space complexity)\n\n**Overall:** It was a mix of system-level understanding, project ownership, and one solid DSA question. Felt fair and relevant to the role.",
+  "contentStatus": "full",
   "grade": "A",
   "id": "I-20261209-035",
   "images": [],
@@ -19,7 +19,7 @@
     "attribution": "Sukanya Saha",
     "id": "S-20261209-081",
     "platform": "LeetCode",
-    "url": "https://leetcode.com/discuss/post/6809037/"
+    "url": "https://leetcode.com/discuss/post/6809037/nvidia-interview-experiencerejection-by-v0hgv/"
   },
   "title": "NVIDIA interview experience(rejection)"
 }

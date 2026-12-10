@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
-  "last_run_date": "2026-12-09",
+  "last_run_date": "2026-12-10",
   "timezone": "Asia/Shanghai",
-  "last_run": "2026-12-09T22:17:34+08:00",
-  "latest_run_id": "2026-12-09",
+  "last_run": "2026-12-10T10:19:35+08:00",
+  "latest_run_id": "2026-12-10",
   "search_window": [
     "2026-11-26",
     "2026-12-09"
@@ -16,11 +16,12 @@
     "2023-12-09",
     "2026-11-25"
   ],
-  "backfill_status": "本地库共 80 条，其中 71 条完整正文、8 条部分正文、1 条缺正文。站内检索补录 27 条。",
+  "backfill_status": "共 85 条面经记录，其中 79 条完整正文、5 条部分正文、1 条待补正文。已保存 85 条不同评论或回复。",
   "next_actions": [
-    "从访问限制日志回访度小满、蚂蚁、太初元碁及模型部署的小红书原帖，核对未读评论和对应招聘批次。",
-    "从 interviews:status 队列回访四条未归档正文和一条付费节选，再补剩余楼中楼和有证据的对应 JD。",
-    "优先核对 MiniMax 11 月 27 日与 30 日两份记录是否同一候选人的轮次，并寻找可公开读取的原帖。",
+    "继续查看度小满和一亩三分地推理总结的折叠回复，并核对牛客历史原帖未加载的讨论。",
+    "核对一亩三分地 AMD 候选人帖与 PracHub 摘要是否同一场。AMD 和 NVIDIA 论坛条目要求积分高于 200。",
+    "牛客的字节、华为和理想汽车帖仍需购买或订阅。Chill Interview 的 NVIDIA 页需 5 点 Karma 或高级版，Baseten 页显示高级版。",
+    "继续核对 MiniMax 二面与三面是否为同一候选人，为已归档原帖匹配对应 JD，并核对小红书旧线索。",
     "按 Forge、RL Rollout 尾延迟、ONNX Runtime 感知推理、DRW 质量回归、蔚来 A148170 和商汤 A141577 反查新面经。",
     "继续补 AMD 一手复盘、摩尔线程近期 PyTorch/MUSA 和 MCCL 训练样本，追踪字节 Data、腾讯 WXG 的后续轮次。",
     "回访蚂蚁评论、华为海思原帖、商汤 A33818 及涉登录的小红书线索，继续补近三年的编译、集合通信与集群样本。",
@@ -320,5 +321,62 @@
       "commentsSaved": 23,
       "jobsArchived": 3
     }
+  },
+  "signed_in_source_followup": {
+    "new_post_ids": [
+      "I-20261210-001",
+      "I-20261210-002",
+      "I-20261210-003",
+      "I-20261210-004",
+      "I-20261210-005"
+    ],
+    "upgraded_full_posts": [
+      "I-20261209-013",
+      "I-20261209-035",
+      "I-20261209-037"
+    ],
+    "comment_only_updates": [
+      "I-20261209-011"
+    ],
+    "new_comments": 34,
+    "new_images": 10,
+    "job_ids": [
+      "J-20261208-010"
+    ],
+    "totals": {
+      "total": 85,
+      "full": 79,
+      "partial": 5,
+      "missing": 1,
+      "commentsSaved": 57,
+      "jobsArchived": 4
+    },
+    "snapshot": "4543c40bbc7379191ee3"
+  },
+  "threaded_comment_followup": {
+    "search_id": "SEARCH-20261210-02",
+    "comments_added": 28,
+    "updated_post_ids": [
+      "I-20261208-006",
+      "I-20261208-008",
+      "I-20261208-009",
+      "I-20261208-015",
+      "I-20261209-001",
+      "I-20261209-003",
+      "I-20261209-005",
+      "I-20261209-012",
+      "I-20261209-014",
+      "I-20261209-037"
+    ],
+    "amd_candidate_source_id": "S-20261210-070",
+    "totals": {
+      "total": 85,
+      "full": 79,
+      "partial": 5,
+      "missing": 1,
+      "commentsSaved": 85,
+      "jobsArchived": 4
+    },
+    "snapshot": "a684b5797efb019cc482"
   }
 }

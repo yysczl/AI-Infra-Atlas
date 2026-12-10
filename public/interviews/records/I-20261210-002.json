@@ -1,0 +1,89 @@
+{
+  "comments": [
+    {
+      "content": "实习还是秋招啊？",
+      "contentStatus": "full",
+      "id": "6b0e6e7f000000002d00f9e4",
+      "kind": "discussion",
+      "parentId": null,
+      "publishedAt": "2026-12-01",
+      "source": {
+        "attribution": "iii",
+        "id": "S-20261210-032",
+        "platform": "小红书",
+        "url": "https://www.xiaohongshu.com/explore/6b0d2b14000000002a0252b3"
+      }
+    },
+    {
+      "content": "是实习都会明确标准哦",
+      "contentStatus": "full",
+      "id": "6b0e7293000000003000514a",
+      "kind": "author",
+      "parentId": "6b0e6e7f000000002d00f9e4",
+      "publishedAt": "2026-12-01",
+      "source": {
+        "attribution": "offer来来来",
+        "id": "S-20261210-033",
+        "platform": "小红书",
+        "url": "https://www.xiaohongshu.com/explore/6b0d2b14000000002a0252b3"
+      }
+    },
+    {
+      "content": "实习吗？",
+      "contentStatus": "full",
+      "id": "6b0d98f70000000031006219",
+      "kind": "discussion",
+      "parentId": null,
+      "publishedAt": "2026-11-30",
+      "source": {
+        "attribution": "lsl",
+        "id": "S-20261210-034",
+        "platform": "小红书",
+        "url": "https://www.xiaohongshu.com/explore/6b0d2b14000000002a0252b3"
+      }
+    },
+    {
+      "content": "实习都会明确标注噢",
+      "contentStatus": "full",
+      "id": "6b0e72b6000000002d00d039",
+      "kind": "author",
+      "parentId": "6b0d98f70000000031006219",
+      "publishedAt": "2026-12-01",
+      "source": {
+        "attribution": "offer来来来",
+        "id": "S-20261210-035",
+        "platform": "小红书",
+        "url": "https://www.xiaohongshu.com/explore/6b0d2b14000000002a0252b3"
+      }
+    }
+  ],
+  "company": "度小满",
+  "content": "推理infra\n输入token是多少？输出token是多少？\n你们后续最终采用什么样的配比，以及并行参数是什么样的？用的什么卡型？TTFT和TPOT是什么样的？\n采用PD分离之后和不采用PD分离，成本差了多少？如果采用非PD分离方式，你们有没有对比呢？\n你觉得如果要比较PD分离和非PD分离的话，要怎么测算它们的收益？吞吐量、计算还是哪些指标？并发数设定的是多少？最后你采用什么PD分离的配比？比1P1D提升多少？\n最终比较吞吐量还是QPS？\nPD有没有考虑cache命中的情况，以及采用投机解码真实和模拟时的最终误差？测算的是随机数据，接受率偏高，这时测出来的decode配比可能和实际的不太一致，这时应该怎么算？\nPD分离的情况下，输入是64k，kvcache命中率是90%，是不是可以认为等价于6.4k呢？可以这样等价吗？prefill阶段和decode阶段分别是什么样的？\n假设PD分离服务负载太高了，KVCache传输超时了，你是怎么处理的呢？vLLM会有超时设置的时间吗？KVCache什么时候是传输失败了呢？传输失败后是怎么解决呢？\n\nvLLM\n除了做过DeepSeek还做过哪些大模型的优化？vLLM中一条请求从输入到输出整体的过程是怎么样的，其中是怎么调度的？\n#面经 #大模型 #人工智能就业 #大厂 #校招 #人工智能发展 #面试求职 #AI",
+  "contentStatus": "full",
+  "grade": "C",
+  "id": "I-20261210-002",
+  "images": [
+    {
+      "alt": "原帖封面",
+      "file": "media/2eb372f939a753e3f67ceb4d511b5a0d5104e0180ebcb33897da78625541f203.webp",
+      "inline": false,
+      "ocr": null
+    }
+  ],
+  "interviewDate": null,
+  "jobMatch": null,
+  "publishedAt": null,
+  "recruitmentGroup": "未明确",
+  "recruitmentType": "未明确",
+  "role": "AI Infra工程师",
+  "rounds": [
+    "未明确"
+  ],
+  "source": {
+    "attribution": "offer来来来",
+    "id": "S-20261210-031",
+    "platform": "小红书",
+    "url": "https://www.xiaohongshu.com/explore/6b0d2b14000000002a0252b3"
+  },
+  "title": "度小满-AI Infra工程师面经"
+}

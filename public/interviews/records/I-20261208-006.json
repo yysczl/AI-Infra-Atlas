@@ -15,6 +15,48 @@
       }
     },
     {
+      "content": "一面说我简历都是软件方向，一面挂的",
+      "contentStatus": "full",
+      "id": "22957991",
+      "kind": "author",
+      "parentId": "22957320",
+      "publishedAt": "2026-10-13T20:55:00+08:00",
+      "source": {
+        "attribution": "toM14",
+        "id": "S-20261210-042",
+        "platform": "牛客网",
+        "url": "https://www.nowcoder.com/discuss/comment/22957991"
+      }
+    },
+    {
+      "content": "有的2面，有的3面",
+      "contentStatus": "full",
+      "id": "22962571",
+      "kind": "discussion",
+      "parentId": "22957320",
+      "publishedAt": "2026-10-15T16:03:00+08:00",
+      "source": {
+        "attribution": "嵌入式太难了",
+        "id": "S-20261210-043",
+        "platform": "牛客网",
+        "url": "https://www.nowcoder.com/discuss/comment/22962571"
+      }
+    },
+    {
+      "content": "主包还学过编译器吗",
+      "contentStatus": "full",
+      "id": "23036506",
+      "kind": "discussion",
+      "parentId": null,
+      "publishedAt": "2026-11-28T13:02:00+08:00",
+      "source": {
+        "attribution": "chosen101",
+        "id": "S-20261210-044",
+        "platform": "牛客网",
+        "url": "https://www.nowcoder.com/discuss/comment/23036506"
+      }
+    },
+    {
       "content": "比较好奇这个岗位的笔试最后有一个vibe coding，博主最后得分了吗？vibe coding没过最后笔试没过，很好奇啊",
       "contentStatus": "full",
       "id": "22994035",
@@ -26,6 +68,20 @@
         "id": "S-20261209-047",
         "platform": "牛客网",
         "url": "https://www.nowcoder.com/discuss/comment/22994035"
+      }
+    },
+    {
+      "content": "太久了，忘了都",
+      "contentStatus": "full",
+      "id": "22994162",
+      "kind": "author",
+      "parentId": "22994035",
+      "publishedAt": "2026-10-30T00:31:00+08:00",
+      "source": {
+        "attribution": "toM14",
+        "id": "S-20261210-045",
+        "platform": "牛客网",
+        "url": "https://www.nowcoder.com/discuss/comment/22994162"
       }
     }
   ],

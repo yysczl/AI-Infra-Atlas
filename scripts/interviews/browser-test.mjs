@@ -117,12 +117,15 @@ export async function testInterviewPages({ browser, base, artifacts }) {
     assert.match(await rows.first().innerText(), /思朗科技/);
     await page.goto(`${base}/#/interviews/records/I-20261209-011`);
     const moore = await (await fetch(detailUrl('I-20261209-011'))).json();
-    const [comment] = moore.comments;
+    const comment = moore.comments.find(row => row.content.includes('Hessian'));
+    assert(comment, '摩尔线程面经缺少 Hessian 讨论');
     await heading('评论区').waitFor();
     const item = page.locator(`#comment-${comment.id}`);
     await item.getByText(/Hessian/).waitFor();
     assert.equal(await item.locator('time').getAttribute('datetime'), comment.publishedAt);
-    assert.equal(await page.getByRole('link', { name: '评论来源 · 牛客网' }).getAttribute('href'), comment.source.url);
+    const commentLinks = await page.getByRole('link', { name: '评论来源 · 牛客网' })
+      .evaluateAll(links => links.map(link => link.getAttribute('href')));
+    assert(commentLinks.includes(comment.source.url));
     assert(!index.some(row => row.id === 'I-20261209-004'));
     await page.goto(`${base}/#/interviews/records/I-20261209-004`);
     await heading('没有找到这条面经').waitFor();

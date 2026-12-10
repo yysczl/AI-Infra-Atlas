@@ -1,0 +1,61 @@
+{
+  "comments": [
+    {
+      "content": "大佬咋还面这个，大厂不够面吗",
+      "contentStatus": "full",
+      "id": "6b176e3e000000002c031417",
+      "kind": "discussion",
+      "parentId": null,
+      "publishedAt": null,
+      "source": {
+        "attribution": "苦咖啡",
+        "id": "S-20261210-038",
+        "platform": "小红书",
+        "url": "https://www.xiaohongshu.com/explore/6b15513c0000000028010488"
+      }
+    },
+    {
+      "content": "多个信息源噢",
+      "contentStatus": "full",
+      "id": "6b176ed9000000003b005316",
+      "kind": "author",
+      "parentId": "6b176e3e000000002c031417",
+      "publishedAt": null,
+      "source": {
+        "attribution": "offer来来来",
+        "id": "S-20261210-039",
+        "platform": "小红书",
+        "url": "https://www.xiaohongshu.com/explore/6b15513c0000000028010488"
+      }
+    }
+  ],
+  "company": "太初元碁",
+  "content": "手撕\n无重复字符的最长子串\n\n推理PD分离\n关于PD分离，原理，怎么解决的，带来哪些提升？有哪些场景不适合PD分离呢？单请求在PD分离时完整的链路？TTFT和TPOT都包含哪些时间？\n\n#24h新鲜面经 #秋招邪修版 #秋招每周复盘 #面经 #大模型 #人工智能就业 #面试题 #人工智能发展",
+  "contentStatus": "full",
+  "grade": "C",
+  "id": "I-20261210-004",
+  "images": [
+    {
+      "alt": "原帖封面",
+      "file": "media/cd7fb3fe9dbc16c76bd945ec3f9963d12982cfa8070fb69d828a27c347b9d86d.webp",
+      "inline": false,
+      "ocr": null
+    }
+  ],
+  "interviewDate": null,
+  "jobMatch": null,
+  "publishedAt": "2026-12-06",
+  "recruitmentGroup": "未明确",
+  "recruitmentType": "未明确",
+  "role": "AI推理框架工程师",
+  "rounds": [
+    "未明确"
+  ],
+  "source": {
+    "attribution": "offer来来来",
+    "id": "S-20261210-037",
+    "platform": "小红书",
+    "url": "https://www.xiaohongshu.com/explore/6b15513c0000000028010488"
+  },
+  "title": "太初元碁-AI推理框架工程师面经"
+}

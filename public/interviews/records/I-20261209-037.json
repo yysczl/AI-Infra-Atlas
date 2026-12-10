@@ -1,8 +1,429 @@
 {
-  "comments": [],
+  "comments": [
+    {
+      "content": "相比于内部转组，去一个10-20人创业公司当swe, 然后花50%时间跨组做llm inference的活怎么样",
+      "contentStatus": "full",
+      "id": "21158163",
+      "kind": "discussion",
+      "parentId": null,
+      "publishedAt": "2026-09-07",
+      "source": {
+        "attribution": "迷路的刺猬",
+        "id": "S-20261210-001",
+        "platform": "一亩三分地",
+        "url": "https://www.1point3acres.com/home/thread/1188659"
+      }
+    },
+    {
+      "content": "没问题的，主要是找机会能够有hands on的经验，怎么有效怎么来",
+      "contentStatus": "full",
+      "id": "21158169",
+      "kind": "author",
+      "parentId": "21158163",
+      "publishedAt": "2026-09-07",
+      "source": {
+        "attribution": "勇敢的仙人掌",
+        "id": "S-20261210-002",
+        "platform": "一亩三分地",
+        "url": "https://www.1point3acres.com/home/thread/1188659"
+      }
+    },
+    {
+      "content": "回复@勇敢的仙人掌：感谢楼主分享 已经给楼主加了几波米了\n\n关于楼主说的“internal transfer → 做出 inference experience”\n\n请问楼主这里说的“做出 inference experience”可以举几个正例和反例么？\n\n另外楼主觉得广告推荐排序模型的inference experience可以用来转LLM inference么？",
+      "contentStatus": "full",
+      "id": "21158238",
+      "kind": "discussion",
+      "parentId": "21158163",
+      "publishedAt": "2026-09-07",
+      "source": {
+        "attribution": "认真的橙子",
+        "id": "S-20261210-003",
+        "platform": "一亩三分地",
+        "url": "https://www.1point3acres.com/home/thread/1188659"
+      }
+    },
+    {
+      "content": "回复@勇敢的仙人掌：楼主 如果公司内部没啥合适的，做开源应该也可以吧？",
+      "contentStatus": "full",
+      "id": "21158242",
+      "kind": "discussion",
+      "parentId": "21158163",
+      "publishedAt": "2026-09-07",
+      "source": {
+        "attribution": "早起的企鹅",
+        "id": "S-20261210-004",
+        "platform": "一亩三分地",
+        "url": "https://www.1point3acres.com/home/thread/1188659"
+      }
+    },
+    {
+      "content": "回复@认真的橙子：我觉得比较正向的例子是，你确实在优化 inference 本身。比如做过比较大的 optimization feature：disaggregated inference、prefix caching / KV cache offload、优化 TTFT/TPOT、自己写 kernel、onboard 一种新的 hardware，或者 enable / optimize 一个新的 model。这些都算比较直接的 inference experience。\n\n反过来说，如果目标是以后做比较 core 的 inference，我会尽量避免自己的工作长期停留在 inference 上层的 application。不是说 application 不好，而是这是两个不同的 track。比如你主要是在基于 LLM serving 做某个产品或者 application，但没有真正碰 serving engine、runtime、kernel、hardware utilization、performance optimization，那么这段经验拿去转 core inference，帮助可能没有想象中那么直接。",
+      "contentStatus": "full",
+      "id": "21158262",
+      "kind": "author",
+      "parentId": "21158238",
+      "publishedAt": "2026-09-07",
+      "source": {
+        "attribution": "勇敢的仙人掌",
+        "id": "S-20261210-005",
+        "platform": "一亩三分地",
+        "url": "https://www.1point3acres.com/home/thread/1188659"
+      }
+    },
+    {
+      "content": "回复@认真的橙子：推广搜inference方向我个人不是特别了解，所以只能说一下我的直观感受。我觉得肯定有 transferable 的部分，比如 serving、latency optimization、batching、resource utilization、distributed systems 等经验。\n\n但两边 workload 的差别也挺大。LLM inference 的 model size 大很多，所以很大一部分是怎么去做parallelism。而且 autoregressive decoding、KV cache、continuous batching、long context 等带来的问题都比较特殊。尤其现在 context 越来越长以后，memory、compute、communication 之间的 tradeoff 和传统推荐/排序 serving 可能会很不一样。",
+      "contentStatus": "full",
+      "id": "21158266",
+      "kind": "author",
+      "parentId": "21158238",
+      "publishedAt": "2026-09-07",
+      "source": {
+        "attribution": "勇敢的仙人掌",
+        "id": "S-20261210-006",
+        "platform": "一亩三分地",
+        "url": "https://www.1point3acres.com/home/thread/1188659"
+      }
+    },
+    {
+      "content": "回复@早起的企鹅：开源我觉得肯定是一个方向，但我个人感觉没有想象中那么容易。\n\n现在主流的 inference 开源项目其实已经越来越成熟了。对于一个刚进入这个领域的人来说，往往需要比较长时间contribute和build trust，才能真正参与到一些 core feature 的 design 和 implementation。\n\n如果很长时间主要是在做 bug fix、small change 或者比较 peripheral 的 feature，我觉得对简历肯定有帮助，但对于真正准备 inference 面试，帮助可能比较有限。因为面试的时候还是会往下问 technical depth：为什么这么设计、performance bottleneck 在哪里、有哪些 tradeoff、你具体解决了什么核心问题。\n\n但如果有比较熟悉这个项目的人愿意带你，一起做一个真正的 core feature，从 design、implementation 到 performance optimization 都参与进去，我觉得这个帮助会非常大。",
+      "contentStatus": "full",
+      "id": "21158269",
+      "kind": "author",
+      "parentId": "21158242",
+      "publishedAt": "2026-09-07",
+      "source": {
+        "attribution": "勇敢的仙人掌",
+        "id": "S-20261210-007",
+        "platform": "一亩三分地",
+        "url": "https://www.1point3acres.com/home/thread/1188659"
+      }
+    },
+    {
+      "content": "谢谢分享 没有这方面经验的人 比如做传统infra的人 要怎么才能进入呢",
+      "contentStatus": "full",
+      "id": "21158249",
+      "kind": "discussion",
+      "parentId": null,
+      "publishedAt": "2026-09-07",
+      "source": {
+        "attribution": "ohshout",
+        "id": "S-20261210-008",
+        "platform": "一亩三分地",
+        "url": "https://www.1point3acres.com/home/thread/1188659"
+      }
+    },
+    {
+      "content": "我觉得如果之前是传统 infra、没有直接做过 inference，还是尽量找机会先做一些相关的项目。公司内部有机会的话，internal transfer 可能是最直接的，先真正做进去，有一些 hands-on experience。\n\n如果内部没机会，开源当然也可以。不过我觉得最好还是想办法做一些比较 core 的 feature，别一直停留在 bug fix 或者很小的 change。能完整做过一个 feature，从 design、implementation 到 optimization，这种经验会有用很多。\n\n学习的话我很推荐 Stanford CS336，可以跟着听，然后配合 ChatGPT，不懂的地方就一直问到自己真的搞懂 。很多 ML foundation，比如 transformer、attention、parallelism 这些，其实不管是面试还是之后真的做 inference 都挺有用的。\n\n传统 infra 的很多 systems 经验本身就是 transferable 的，我觉得主要就是把 ML foundation + LLM workload + 一些真正的 hands-on experience 补起来。",
+      "contentStatus": "full",
+      "id": "21158275",
+      "kind": "author",
+      "parentId": "21158249",
+      "publishedAt": "2026-09-07",
+      "source": {
+        "attribution": "勇敢的仙人掌",
+        "id": "S-20261210-009",
+        "platform": "一亩三分地",
+        "url": "https://www.1point3acres.com/home/thread/1188659"
+      }
+    },
+    {
+      "content": "多谢lz分享 想问下lz是比较偏 research 还是 kernel 体感工作机会多吗",
+      "contentStatus": "full",
+      "id": "21158280",
+      "kind": "discussion",
+      "parentId": null,
+      "publishedAt": "2026-09-07",
+      "source": {
+        "attribution": "慢热的棉花糖",
+        "id": "S-20261210-010",
+        "platform": "一亩三分地",
+        "url": "https://www.1point3acres.com/home/thread/1188659"
+      }
+    },
+    {
+      "content": "一般LLM inference 粗略分成三层。\n最上面是 serving，主要做 orchestration、request routing、scheduling、capacity management 这些，可以参考一些现在的 llm.d AIBrix 项目。\n\n中间是 inference engine，就是跑在每个 compute node 上，负责真正把 model 高效地跑起来。像 batching、KV cache、prefill/decode、各种 memory / performance optimization 都会在这一层。\n\n再往下就是 compiler / kernel。这两个通常联系也比较紧，会更接近 hardware。\n\n我觉得这三层现在工作机会其实都很多，不是说 LLM inference 就主要偏 research 或者 kernel。看自己的背景和兴趣选就行。传统 distributed system / infra 背景可能比较容易从上面两层切进去；如果本身 compiler / GPU / hardware 背景比较强，那下面也有很多机会。",
+      "contentStatus": "full",
+      "id": "21158287",
+      "kind": "author",
+      "parentId": "21158280",
+      "publishedAt": "2026-09-07",
+      "source": {
+        "attribution": "勇敢的仙人掌",
+        "id": "S-20261210-011",
+        "platform": "一亩三分地",
+        "url": "https://www.1point3acres.com/home/thread/1188659"
+      }
+    },
+    {
+      "content": "回复@勇敢的仙人掌：多谢 lz，很好奇，第一层云厂已经提供了 serving platform，第二层 open source framework 也已经很成熟了，尤其是对 open source models，这两层的的目标客户是指自己做 model serving 的中小厂吗",
+      "contentStatus": "full",
+      "id": "21158758",
+      "kind": "discussion",
+      "parentId": "21158287",
+      "publishedAt": "2026-09-07",
+      "source": {
+        "attribution": "慢热的棉花糖",
+        "id": "S-20261210-012",
+        "platform": "一亩三分地",
+        "url": "https://www.1point3acres.com/home/thread/1188659"
+      }
+    },
+    {
+      "content": "有的用能跑起来，和做得好还是差别很大的。\n哪怕是Spark这种已经有十多年历史的项目，也有开源社区，各个云都有做Managed Spark，Databricks的优势依然是很大。更别说LLM Inference这种刚刚起步两三年大家还在赛跑的阶段了。\n你可以随便打开Artifical Analysis上面的Inference榜单，比如就看GLM 5.3或者K3，做的好的inference跟做的不好的，throughput能差出七八倍。而这都是真金白银的七八倍成本降低啊。",
+      "contentStatus": "full",
+      "id": "21158840",
+      "kind": "discussion",
+      "parentId": "21158280",
+      "publishedAt": "2026-09-07",
+      "source": {
+        "attribution": "小芒果",
+        "id": "S-20261210-013",
+        "platform": "一亩三分地",
+        "url": "https://www.1point3acres.com/home/thread/1188659"
+      }
+    },
+    {
+      "content": "目前是窗口期吗，楼主觉得这波招完之后后面是不是岗位很少了",
+      "contentStatus": "full",
+      "id": "21158343",
+      "kind": "discussion",
+      "parentId": null,
+      "publishedAt": "2026-09-07",
+      "source": {
+        "attribution": "Mr_jia",
+        "id": "S-20261210-014",
+        "platform": "一亩三分地",
+        "url": "https://www.1point3acres.com/home/thread/1188659"
+      }
+    },
+    {
+      "content": "我感觉这是趋势，有inference经验之后可以做的东西还很多，post training, agent/harness co optimization等等",
+      "contentStatus": "full",
+      "id": "21158373",
+      "kind": "author",
+      "parentId": "21158343",
+      "publishedAt": "2026-09-07",
+      "source": {
+        "attribution": "勇敢的仙人掌",
+        "id": "S-20261210-015",
+        "platform": "一亩三分地",
+        "url": "https://www.1point3acres.com/home/thread/1188659"
+      }
+    },
+    {
+      "content": "回复@勇敢的仙人掌：后面这些都是搞agent 的人方便做的吧。",
+      "contentStatus": "full",
+      "id": "21158392",
+      "kind": "discussion",
+      "parentId": "21158373",
+      "publishedAt": "2026-09-07",
+      "source": {
+        "attribution": "安静的兔子",
+        "id": "S-20261210-016",
+        "platform": "一亩三分地",
+        "url": "https://www.1point3acres.com/home/thread/1188659"
+      }
+    },
+    {
+      "content": "回复@安静的兔子：交叉的地方都可以做吧，像post training loop里inference要管整个RL rollout和precision alignment",
+      "contentStatus": "full",
+      "id": "21158418",
+      "kind": "author",
+      "parentId": "21158392",
+      "publishedAt": "2026-09-07",
+      "source": {
+        "attribution": "勇敢的仙人掌",
+        "id": "S-20261210-017",
+        "platform": "一亩三分地",
+        "url": "https://www.1point3acres.com/home/thread/1188659"
+      }
+    },
+    {
+      "content": "回复@勇敢的仙人掌：大一点的startup这方面分的蛮清的，inference就是纯serving，后训练是单独那部门",
+      "contentStatus": "full",
+      "id": "21158659",
+      "kind": "discussion",
+      "parentId": "21158373",
+      "publishedAt": "2026-09-07",
+      "source": {
+        "attribution": "阿威",
+        "id": "S-20261210-018",
+        "platform": "一亩三分地",
+        "url": "https://www.1point3acres.com/home/thread/1188659"
+      }
+    },
+    {
+      "content": "回复@阿威：是的，这种情况下有inference背景想要转过去也算有个敲门砖吧",
+      "contentStatus": "full",
+      "id": "21158701",
+      "kind": "author",
+      "parentId": "21158659",
+      "publishedAt": "2026-09-07",
+      "source": {
+        "attribution": "勇敢的仙人掌",
+        "id": "S-20261210-019",
+        "platform": "一亩三分地",
+        "url": "https://www.1point3acres.com/home/thread/1188659"
+      }
+    },
+    {
+      "content": "如果只有做ranking model的inference经验的话，去面llm inference会不会比较难啊",
+      "contentStatus": "full",
+      "id": "21158468",
+      "kind": "discussion",
+      "parentId": null,
+      "publishedAt": "2026-09-07",
+      "source": {
+        "attribution": "安静的橙子",
+        "id": "S-20261210-020",
+        "platform": "一亩三分地",
+        "url": "https://www.1point3acres.com/home/thread/1188659"
+      }
+    },
+    {
+      "content": "我做了很多年ranking model inference，最近也面了一些LLM inference的岗。\n\n我的感觉是，如果不是很senior的role，ranking model inference的经验是有很大帮助的。太senior的role，对面就会希望你有真的LLM inference的经验。\n\n我还面到过一些比较新的东西。这个时候CS336的内容就不太够了。\n\n实际内容的话，ranking model inference的复杂度还是要低很多。ranking model 就像是一个只有prefill没有decode的LLM系统，而且模型还没大到一张卡塞不下的程度。LLM inference里60%+的技巧，ranking是不需要的。所以资深岗位还是得有实际的LLM经验才行。",
+      "contentStatus": "full",
+      "id": "21158674",
+      "kind": "discussion",
+      "parentId": "21158468",
+      "publishedAt": "2026-09-07",
+      "source": {
+        "attribution": "开心的小熊",
+        "id": "S-20261210-021",
+        "platform": "一亩三分地",
+        "url": "https://www.1point3acres.com/home/thread/1188659"
+      }
+    },
+    {
+      "content": "感谢楼主分享干货! 想请教楼主，如果之前是做 LLM 跟ML产品层，熟悉到pytorch 搭model from scratch这一层，跟gpt一起自学完了CS336的相关课程，但没有更深ml sys背景和实操经验，转inference难度多大呢？从面试跟胜任实际工作来看。 现在有了ai agent帮写code和具体实现，是否理解原理这一层比写code更重要，以及楼主觉得哪些会有更长久的career发展，不会被ai取代。\n另外想问问楼主，您面过Meta相关岗位吗？感觉 infra在Meta属于干脏活累活，没有话语权，经常direction转向和reorg，MSL也工作强度巨大，看到好多内部说burn out以及非常多大牛跳去御两家，感觉已经senior的话从产品岗内部转过去也不算好的职业发展路径",
+      "contentStatus": "full",
+      "id": "21158513",
+      "kind": "discussion",
+      "parentId": null,
+      "publishedAt": "2026-09-07",
+      "source": {
+        "attribution": "懒洋洋的气球",
+        "id": "S-20261210-022",
+        "platform": "一亩三分地",
+        "url": "https://www.1point3acres.com/home/thread/1188659"
+      }
+    },
+    {
+      "content": "我觉得你这种情况其实基础已经挺够了。CS336也学过，也能自己从 PyTorch 这一层搭 model，我反而觉得不用一直等到“准备好了”再去面。\n\n可以直接找一两家 startup 的 inference role 试一下。真的面过之后，你会很快知道自己现在的 gap 到底在哪里。很多时候缺的可能不是知识，而是实际做 inference 的 hands-on experience。\n\n当然最好还是能找机会真正做一些项目，不管是公司内部转组，还是开源，能做进去肯定最好。但如果暂时没有这个机会，我觉得也不妨先去面一两家找找感觉。面试本身其实也是一个很好的 feedback，可能比自己再闷头准备几个月更容易知道下一步该补什么。\n\n至于 AI 写 code 这个，我觉得理解原理还是很重要的。AI 可以帮你写 implementation，但你至少得知道它写得对不对、为什么这么写、performance bottleneck 在哪，不然做 inference optimization 还是会比较难。\n\nMeta 这块我不太了解，就不乱评价了 😂",
+      "contentStatus": "full",
+      "id": "21158561",
+      "kind": "author",
+      "parentId": "21158513",
+      "publishedAt": "2026-09-07",
+      "source": {
+        "attribution": "勇敢的仙人掌",
+        "id": "S-20261210-023",
+        "platform": "一亩三分地",
+        "url": "https://www.1point3acres.com/home/thread/1188659"
+      }
+    },
+    {
+      "content": "感谢楼主分享，学到很多～\n\n我也在努力转llm inference/ai infra中，之前有试过internal transfer一些做llm inference 的组（senior/staff level），或者一些相关的组，感觉他们对相关背景有非常高的要求（也有可能是我的背景太不相关）。这样的话还有哪些曲线救国的方案呢？不知道手搓一个大概能跑的inference engine有多少加分？\n\n另外，我看楼主的帖子里分享的大概率是cloud/server这边的inference 经历，不知道端侧这边有没有经验可以分享呢？\n\n再次感谢楼主的分享！",
+      "contentStatus": "full",
+      "id": "21159002",
+      "kind": "discussion",
+      "parentId": null,
+      "publishedAt": "2026-09-07",
+      "source": {
+        "attribution": "雪地里的泡面",
+        "id": "S-20261210-024",
+        "platform": "一亩三分地",
+        "url": "https://www.1point3acres.com/home/thread/1188659"
+      }
+    },
+    {
+      "content": "如果真的感兴趣，暂时没有机会一蹴而就就一点点往过靠，比如你说的工作之余手搓一些项目，或者现在工作项目里能够尽量找机会能够钻深一些inference或者model internal的方向，事在人为。",
+      "contentStatus": "full",
+      "id": "21159771",
+      "kind": "author",
+      "parentId": "21159002",
+      "publishedAt": "2026-09-08",
+      "source": {
+        "attribution": "勇敢的仙人掌",
+        "id": "S-20261210-025",
+        "platform": "一亩三分地",
+        "url": "https://www.1point3acres.com/home/thread/1188659"
+      }
+    },
+    {
+      "content": "感谢LZ分享\n\n转型好难，有时候不用卡实操一下，没有production traffic，真正做过和自己学过一通还是有差距",
+      "contentStatus": "full",
+      "id": "21185848",
+      "kind": "discussion",
+      "parentId": null,
+      "publishedAt": "2026-09-24",
+      "source": {
+        "attribution": "yourdoraemon",
+        "id": "S-20261210-065",
+        "platform": "一亩三分地",
+        "url": "https://www.1point3acres.com/home/thread/1188659"
+      }
+    },
+    {
+      "content": "请问inference面试需要准备C++吗 谢谢🙏",
+      "contentStatus": "full",
+      "id": "21191019",
+      "kind": "discussion",
+      "parentId": null,
+      "publishedAt": "2026-09-28",
+      "source": {
+        "attribution": "勤快的马儿",
+        "id": "S-20261210-066",
+        "platform": "一亩三分地",
+        "url": "https://www.1point3acres.com/home/thread/1188659"
+      }
+    },
+    {
+      "content": "楼主怎么看inference那几家的inference fde类似的role？ 比如fireworks applied ml，baseten fde",
+      "contentStatus": "full",
+      "id": "21223893",
+      "kind": "discussion",
+      "parentId": null,
+      "publishedAt": "2026-10-17",
+      "source": {
+        "attribution": "早起的企鹅",
+        "id": "S-20261210-067",
+        "platform": "一亩三分地",
+        "url": "https://www.1point3acres.com/home/thread/1188659"
+      }
+    },
+    {
+      "content": "感谢楼主分享！之前是做distributed system的，主要做performance optimization 和 capacity相关的。读了各层留言，入门还得先看看CS336，准备先上了试试。",
+      "contentStatus": "full",
+      "id": "21229632",
+      "kind": "discussion",
+      "parentId": null,
+      "publishedAt": "2026-10-21",
+      "source": {
+        "attribution": "SunLove1989",
+        "id": "S-20261210-068",
+        "platform": "一亩三分地",
+        "url": "https://www.1point3acres.com/home/thread/1188659"
+      }
+    },
+    {
+      "content": "求问做linux kernel，HPC，kernel performance相关方向有没有朝inference方向transferrable skills？",
+      "contentStatus": "full",
+      "id": "21239030",
+      "kind": "discussion",
+      "parentId": null,
+      "publishedAt": "2026-10-26",
+      "source": {
+        "attribution": "小松果",
+        "id": "S-20261210-069",
+        "platform": "一亩三分地",
+        "url": "https://www.1point3acres.com/home/thread/1188659"
+      }
+    }
+  ],
   "company": "未明确",
-  "content": "serving framework、inference engine、kernel、distributed inference、KV cache、prefill/decode、performance optimization",
-  "contentStatus": "partial",
+  "content": "最近一段时间面了一些 LLM Inference / Serving / ML Systems 相关的岗位，从 very early-stage startup、late-stage startup 到大厂都有。不同公司的 interview loop 差别其实挺大，但面下来之后，也有一些比较明显的共性。\n\n想分享一些自己的观察，给想进入 LLM Inference 这个方向的人做个参考。\n\n1. 怎么拿到 LLM Inference 的面试机会？\n\n我觉得有三个比较现实的点。\n\n第一，最好有 referral。\n\nInference 现在虽然很热，但很多岗位其实不是那种特别 standardized 的 hiring，而是比较明显的 team-based hiring。具体哪个组有 HC、这个组现在最缺什么样的人、你的背景和他们正在做的事情是不是 match，都会直接影响拿面试的概率。\n\n所以如果有认识的人能够直接把 resume 给到对应的 team / hiring manager，通常会比单纯海投有效很多。\n\n第二，很多时候是“组招”，而不是单纯“公司招”。\n\n找 inference role 的时候，我觉得不要只看 company name，更重要的是看具体的 team。\n\n同一家公司里，不同 inference team 做的事情可能差别非常大：serving framework、inference engine、kernel、distributed inference、KV cache、prefill/decode、performance optimization……需要的背景也不完全一样。\n\n所以我会更建议先找到自己真正 match 的 team，再去想办法建立 connection。\n\n第三，Inference 对相关工作经验还是比较看重的。\n\n这是一个比较 specialized 的方向。尤其 senior 之后，很多 team 希望你进来之后能够比较快地产生 impact，所以 previous experience 很重要。\n\n如果现在完全没有 inference experience，但已经在一家有相关业务的大公司，我其实很推荐考虑：\n\ninternal transfer → 做出 inference experience → 再考虑 external opportunity\n\n很多时候，这条路会比直接从完全不同的方向 external hire 到 inference team 容易很多。\n\n⸻\n\n2. LLM Inference 面试一般考什么？\n\n不同公司的 loop 差别很大，但我遇到的基本可以归到下面几类。\n\nTraditional Coding\n\n很多公司还是会考 coding。\n\n但不一定都是纯 LeetCode style。有些公司会更偏 practical coding / scenario-based coding，不过本质上还是在看比较传统的 coding skill。\n\n而且很多公司会把这一轮放在 phone screen。\n\n对于比较 senior 的 role，我的感受是：\n\ncoding 可能不是一个特别大的加分项，但经常是一个 hard requirement。\n\n也就是说，你 coding 做得特别好，不一定因此拿到 senior offer；但如果这一轮过不了，可能连 onsite 的机会都没有。\n\n反过来，如果已经通过 coding screen，很多公司的 onsite 反而不会再安排一轮 traditional coding。\n\n所以这部分不一定值得投入最多时间，但一定不能完全不准备。\n\n⸻\n\nInference / Domain-Specific System Design\n\n我个人觉得这是整个 interview loop 里面非常重要的一轮。\n\n比如会围绕：\n\n* LLM serving architecture\n* continuous batching\n* KV cache\n* prefix caching\n* prefill / decode\n* disaggregated inference\n* distributed inference\n* scheduling\n* latency / throughput tradeoff\n* memory / compute / communication bottleneck\n\n等等展开。\n\n这一轮通常非常 open-ended。\n\n我反而觉得这是好事。\n\n因为到了 senior level，interviewer 不一定期待一个唯一的“标准答案”。你完全可以把 conversation 引导到自己最熟悉的领域，然后不断往下 drill down。\n\n如果某一个方向你真的做得很深，可以从 high-level architecture 一直讲到 implementation、performance bottleneck、tradeoff，甚至 hardware behavior。\n\n这是一个非常好的 impress interviewer 的机会。\n\n所以相比于背一个“标准 inference system design”，我觉得更重要的是：找到几个自己真正有深度的领域，然后确保 interviewer 往下追五层，你依然能继续讲。\n\n⸻\n\nML Coding\n\n一些公司，尤其是比较 frontier 的 AI company，会专门有 ML coding。\n\n形式可能包括：\n\n* implement an autoregressive generation loop\n* implement an attention module\n* implement part of a Transformer\n* debug a Transformer implementation\n* manually implement forward / backward propagation\n* tensor manipulation / PyTorch-style coding\n\n这一轮和传统 coding 的准备方式其实不太一样。\n\n它不一定考特别难的 algorithm，但会看你是不是真的理解 Transformer / inference，而不是只会调用 framework。\n\n如果目标是 frontier AI company，我觉得这部分值得单独准备。\n\n⸻\n\nProject Deep Dive\n\n有些公司会要求做一个 project deep dive。\n\n通常就是选一个自己最 proud 的项目，用 slides 把它完整讲清楚。\n\n这一轮我觉得最重要的是两个东西：\n\nDepth + Impact\n\n不只是讲“我做了什么”，而是要能够回答：\n\n为什么这个问题重要？\n原来的 bottleneck 是什么？\n为什么选择这个 architecture？\n还有哪些 alternative？\n最难的问题是什么？\n你 personally 做了什么？\n最后 performance / business impact 是多少？\n\n对于 senior / staff+ role，这一轮其实非常适合展示自己的 level。\n\n⸻\n\nBehavioral / BQ\n\nBQ 相对比较常规。\n\n准备好几个能够覆盖 leadership、conflict、failure、ambiguity、cross-team collaboration、technical influence、impact 的 story，基本就可以。\n\n越 senior，我觉得重点越不是“这个故事听起来多厉害”，而是 interviewer 能不能从里面看到你的 scope、ownership 和 influence。\n\n⸻\n\nTraditional Distributed Systems Design\n\n最后还有一种：\n\n传统 distributed system design。\n\n比如设计一个 storage system、messaging system、distributed service 之类。\n\n我遇到的情况是：考这个的 inference team 非常少。\n\n而且如果真的有这一轮，一般 recruiter 会提前告诉你。\n\n所以如果时间有限，我个人不会一开始就花大量时间准备传统 distributed system design。\n\n先把：\n\nCoding → Inference System Design → ML Coding → Project Deep Dive\n\n这几块准备好，ROI 会高很多。\n\n⸻\n\n最后\n\n如果让我总结整个 LLM Inference 求职过程，我觉得 senior level 最重要的不是“把所有面试题都刷一遍”，而是：\n\n先进入这个领域，然后建立自己的 technical depth。\n\nInference 是一个特别适合往深处走的领域。\n\n你可能从 batching 开始，最后一路走到 scheduler、KV cache、distributed communication、GPU/NPU memory hierarchy、kernel、networking，甚至整个 serving architecture。\n\n而面试的时候，真正能够区分 candidate 的，很多时候也正是这种 depth。\n\n所以如果你现在已经在一家有 LLM / ML Infra 业务的公司，但还没有直接做 inference，我会很推荐先 internal transfer，真正做进去。\n\n有了一两段扎实的 inference project experience 之后，再去看 external opportunities，整个市场会突然变得大很多。",
+  "contentStatus": "full",
   "grade": "A",
   "id": "I-20261209-037",
   "images": [],
@@ -16,10 +437,10 @@
     "未明确"
   ],
   "source": {
-    "attribution": "匿名用户-0AJHK",
+    "attribution": "勇敢的仙人掌（原帖匿名昵称）",
     "id": "S-20261209-083",
     "platform": "一亩三分地",
-    "url": "https://www.1point3acres.com/bbs/thread-1188659-1-1.html"
+    "url": "https://www.1point3acres.com/home/thread/1188659"
   },
   "title": "赛博土木LLM Inference Role面试总结"
 }

@@ -1,0 +1,29 @@
+{
+  "id": "I-20261209-012",
+  "sourceId": "S-20261209-025",
+  "title": "华为 线下二面+主管面",
+  "scope": "full",
+  "content": "二面：\n\n1. 讲之前的工作，聊有关模型训练的一些认知\n2. 做题：蚂蚁从0触发需要走到x，每次可以向右走a或者向左走b，不能走到负数、不能走到ban掉的位置，问最小步数\n3. 反问：进去之后做什么\n\n主管面：\n\n1. 自我介绍\n2. 聊之前的工作\n3. 聊对不同算力硬件的了解\n4. 反问：校招生参与哪些方向\n\n完全不懂ai infra也是面上ai infra了\n\n------------------\n\n过了，泡池子",
+  "images": [],
+  "comments": [
+    {
+      "id": "22973616",
+      "parentId": null,
+      "kind": "discussion",
+      "publishedAt": "2026-10-20T13:54:02+08:00",
+      "content": "完全不懂ai infra也能过，校招看的是思路不是存量。",
+      "sourceId": "S-20261209-061"
+    },
+    {
+      "id": "22974188",
+      "parentId": null,
+      "kind": "discussion",
+      "publishedAt": "2026-10-20T16:51:27+08:00",
+      "content": "佬 你面得那个部门",
+      "sourceId": "S-20261209-062"
+    }
+  ],
+  "collectedAt": "2026-12-09",
+  "updatedAt": "2026-12-09",
+  "archiveBasis": "牛客公开原页，仅限个人学习、研究和本机阅读，按著作权法第二十四条保留署名和出处，牛客转载规则见 https://www.nowcoder.com/html/disclaimer。未获得公开转载授权。"
+}

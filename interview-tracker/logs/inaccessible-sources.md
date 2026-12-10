@@ -1,5 +1,16 @@
 # 来源访问限制
 
+## 2026-12-10 回访
+
+- 牛客网的字节大模型部署、华为大模型部署优化和理想算子原帖，登录后仍提示购买或订阅才能读剩余 60%。
+- Chill Interview 的 NVIDIA 篇需要 5 点 Karma 或高级版。Baseten 篇只显示高级版解锁。
+- 一亩三分地的 NVIDIA On Site 帖明确要求积分高于 200。推理面试总结（1188659）主楼已读全。
+- Chrome 已能打开 PracHub 的 AMD 编辑摘要。[多伦多 AMD GPU Software Engineer 面经](https://www.1point3acres.com/bbs/thread-1189930-1-1.html) 登录后仍需积分高于 200 才能看正文，是否对应同一场面试待核验。
+- SSP Job 已可跳转本次回访的小红书原帖。寒武纪小红书整理帖与既有牛客记录内容重合，沿用现有 ID。
+- 美团参考 JD 已读到职位说明。页面标记职位下线，未建立面经对应关系。
+
+## 早期回访
+
 - 2026-12-09 · 牛客网 · 本次打开正文及评论只返回页面框架，无法确认是否有新评论。 [〖暑期实习〗蚂蚁 AI Infra 二面复盘](https://www.nowcoder.com/discuss/872459728264183808)
 - 2026-12-08 · 牛客网 · 付费墙，未访问后 60% [字节跳动——AI Infra / 大模型部署 校招一面](https://www.nowcoder.com/discuss/929137039063121920)
 - 2026-12-08 · 牛客网 · 原帖只返回页面框架 [滴滴AI Infra 算法岗一二面面经](https://www.nowcoder.com/feed/main/detail/8b715101d4e64dec8bb2ea742861fdbf)

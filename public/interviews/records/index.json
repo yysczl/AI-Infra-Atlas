@@ -1,5 +1,47 @@
 [
   {
+    "company": "太初元碁",
+    "contentStatus": "full",
+    "id": "I-20261210-004",
+    "interviewDate": null,
+    "publishedAt": "2026-12-06",
+    "recruitmentGroup": "未明确",
+    "recruitmentType": "未明确",
+    "role": "AI推理框架工程师",
+    "rounds": [
+      "未明确"
+    ],
+    "title": "太初元碁-AI推理框架工程师面经"
+  },
+  {
+    "company": "蚂蚁集团",
+    "contentStatus": "full",
+    "id": "I-20261210-003",
+    "interviewDate": null,
+    "publishedAt": "2026-12-05",
+    "recruitmentGroup": "校招",
+    "recruitmentType": "校园招聘",
+    "role": "AI Infra工程师",
+    "rounds": [
+      "未明确"
+    ],
+    "title": "蚂蚁-AI Infra工程师面经"
+  },
+  {
+    "company": "未明确",
+    "contentStatus": "full",
+    "id": "I-20261210-005",
+    "interviewDate": null,
+    "publishedAt": "2026-12-04",
+    "recruitmentGroup": "实习",
+    "recruitmentType": "实习（批次未明确）",
+    "role": "模型部署",
+    "rounds": [
+      "技术一面"
+    ],
+    "title": "模型部署面经"
+  },
+  {
     "company": "Baseten",
     "contentStatus": "partial",
     "id": "I-20261208-014",
@@ -12,6 +54,20 @@
       "其他"
     ],
     "title": "AI Research Scientist • Senior-Level"
+  },
+  {
+    "company": "MiniMax",
+    "contentStatus": "full",
+    "id": "I-20261210-001",
+    "interviewDate": "2026-11-30",
+    "publishedAt": "2026-11-30",
+    "recruitmentGroup": "未明确",
+    "recruitmentType": "未明确",
+    "role": "大模型算法",
+    "rounds": [
+      "技术三面"
+    ],
+    "title": "Minimax大模型算法三面11.30"
   },
   {
     "company": "字节跳动",
@@ -29,10 +85,10 @@
   },
   {
     "company": "MiniMax",
-    "contentStatus": "partial",
+    "contentStatus": "full",
     "id": "I-20261209-013",
     "interviewDate": "2026-11-27",
-    "publishedAt": "2026-11-28",
+    "publishedAt": "2026-11-27",
     "recruitmentGroup": "未明确",
     "recruitmentType": "未明确",
     "role": "大模型算法",
@@ -467,7 +523,7 @@
   },
   {
     "company": "未明确",
-    "contentStatus": "partial",
+    "contentStatus": "full",
     "id": "I-20261209-037",
     "interviewDate": null,
     "publishedAt": "2026-09-07",
@@ -849,7 +905,7 @@
   },
   {
     "company": "NVIDIA",
-    "contentStatus": "partial",
+    "contentStatus": "full",
     "id": "I-20261209-035",
     "interviewDate": null,
     "publishedAt": "2025-06-04",
@@ -1118,5 +1174,19 @@
       "未明确"
     ],
     "title": "My NVIDIA Onsite Interview Experience September 2026"
+  },
+  {
+    "company": "度小满",
+    "contentStatus": "full",
+    "id": "I-20261210-002",
+    "interviewDate": null,
+    "publishedAt": null,
+    "recruitmentGroup": "未明确",
+    "recruitmentType": "未明确",
+    "role": "AI Infra工程师",
+    "rounds": [
+      "未明确"
+    ],
+    "title": "度小满-AI Infra工程师面经"
   }
 ]
