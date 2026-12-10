@@ -1,0 +1,25 @@
+{
+  "comments": [],
+  "company": "三星",
+  "content": "继续来分享下最近的面经~欢迎友好讨论，信息共享  \n基础知识  \n1\\. 实习拷打  \n2\\. GEMM 的常见优化方法  \n3\\. AI 框架前端中算子注册的机制  \n4\\. 为什么通过添加宏定义即可完成算子注册  \n5\\. 模板函数的编译过程  \n6\\. STL 迭代器在遍历中删除元素的正确方式  \n7\\. 常用的 STL 基本容器有哪些\n\n数据结构与算法  \n8\\. 有向无环图（DAG）的实现方式  \n9\\. 拓扑排序的原理与实现  \n10\\. 二叉树的中序遍历  \n11\\. 满二叉树的定义与性质\n\n设计模式  \n12\\. 单例模式的实现方式",
+  "contentStatus": "full",
+  "grade": "A",
+  "id": "I-20261209-051",
+  "images": [],
+  "interviewDate": null,
+  "jobMatch": null,
+  "publishedAt": "2026-05-01",
+  "recruitmentGroup": "实习",
+  "recruitmentType": "实习（批次未明确）",
+  "role": "AI Infra 实习",
+  "rounds": [
+    "技术一面"
+  ],
+  "source": {
+    "attribution": "debug 日常不崩溃",
+    "id": "S-20261209-107",
+    "platform": "牛客网",
+    "url": "https://www.nowcoder.com/feed/main/detail/193d7e444bd84daea866a2cfc3e57b83?sourceSSR=search"
+  },
+  "title": "三星AI infra实习一面分享"
+}

@@ -1,0 +1,25 @@
+{
+  "comments": [],
+  "company": "摩尔线程",
+  "content": "[#秋招面试记录#](<https://api-cdn.nowcoder.com/creation/subject/14710425d5b74593b2ef7103d293606f>)[#发面经攒人品#](<https://api-cdn.nowcoder.com/creation/subject/c121d108a0d94e04b8821f14c3acadd5>)[#牛客AI配图神器#](<https://api-cdn.nowcoder.com/creation/subject/eb05ef0c3aad4981af85e1f84c8d3db3>)  \n形式：1 位面试官（另一位没来），含手撕  \n时长：一小时  \n环节：自我介绍 → 项目拷打（将近40分钟）→ 手撕→ 反问\n\n压力确实爆大，还好我够菜让面试官都觉得无聊了。\n\n一、开场  \n1\\. 先做一个自我介绍。\n\n二、CPU / AVX-512 与寄存器分块  \n2\\. 如果数据类型从 double 换成 float、FP16 甚至 FP8，最优的分块会是怎么样的？  \n3\\. 矩阵乘为什么一定要把 C 放到寄存器里面？有没有试过不把 C 放到寄存器里面？  \n4\\. （多核矩阵乘）多核的话，最后还要不要做一个最终的 reduce？还是各核各算 C 的一部分、核间不需要再合并？  \n5\\. （追问）能不能在一个核里把 C 的某一小块全部做完，直接存一个结果到内存里？  \n6\\. （追问）这样做会有什么问题？\n\n三、GPU 算子与经典实现  \n7\\. 你应该会知道经典的 GEMM 吧？它应该有哪些优化的点、优化的方法？  \n8\\. 你有去看过 CUTLASS 的代码或者相关教程吗？\n\n四、性能分析与工具  \n9\\. 你做向量化的访存优化时有没有看过编译后反编译出来的情况，有没有真的用到向量化访存的指令？  \n10\\. 你知道在（CUDA 和 HIP）这两个平台上怎么去看某一个内核的寄存器用量吗？  \n11\\. ncu 你用过、做过哪些事情？. 基于这些量，你有做过一些尝试的修正和调整吗？  \n12\\. 你有去开源的社区里面看过一些经典的优化算法吗？有没有学习过、或者看过一些关于（访存吞吐、峰值浮点计算利用率、occupancy）这些比较重要的量的分析，然后运用到算法里面来？\n\n六、手撕（⭐ 要求现场写 GPU kernel）  \n13\\. 共享屏幕、写一个 GPU kernel：二维均值滤波。  \n14\\. 没写出来后，面试官改题写一个 TopK。\n\n七、反问",
+  "contentStatus": "full",
+  "grade": "A",
+  "id": "I-20261209-021",
+  "images": [],
+  "interviewDate": "2026-10-15",
+  "jobMatch": null,
+  "publishedAt": "2026-10-15",
+  "recruitmentGroup": "校招",
+  "recruitmentType": "秋季招聘",
+  "role": "AI 算子库及高性能计算工程师",
+  "rounds": [
+    "技术一面"
+  ],
+  "source": {
+    "attribution": "镜子Miracoln",
+    "id": "S-20261209-067",
+    "platform": "牛客网",
+    "url": "https://www.nowcoder.com/feed/main/detail/8f03623a522e4c75a6391f9d3f721c7f"
+  },
+  "title": "1015 摩尔线程一面（AI 算子库及高性能计算工程师）"
+}

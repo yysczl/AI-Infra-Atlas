@@ -24,11 +24,11 @@ export function readMedia(directory, path) {
   return bytes;
 }
 
-export function buildSnapshot(details, directory, { isPublic = true } = {}) {
+export function buildSnapshot(details, directory) {
   const jobs = new Map(details.jobs.map(row => [row.id, row]));
   const records = details.records.map(row => row.jobMatch && (row.jobMatch.type !== 'matched' || !jobs.has(row.jobMatch.id))
     ? { ...row, jobMatch: null } : row);
-  validateDetails({ records, jobs: details.jobs }, isPublic);
+  validateDetails({ records, jobs: details.jobs });
 
   const files = new Map();
   const put = (path, data) => files.set(path, `${JSON.stringify(canonical(data), null, 2)}\n`);

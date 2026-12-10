@@ -1,0 +1,16 @@
+{
+  "company": "曦望",
+  "content": "### 职位描述\n\n你将参与曦望AI推理芯片及软硬件系统的核心研发工作，把底层技术能力推进到可验证、可交付、可规模化应用的真实场景。\n\n岗位职责\n- 参与Triton、TileLang 等 GPU 领域专用语言（DSL）的编译框架研发与优化。\n- 负责 Triton/TileLang DSL 语法扩展与解析，支持新增 DSL 语法特性。\n- 基于 MLIR/TVM/LLVM 构建 Triton/TileLang 专用 Dialect，开发优化 Pass。\n- 针对自研 GPU 芯片进行 Triton 及 TileLang 的编译性能优化。\n- 分析 Triton/TileLang 生成代码的性能瓶颈，通过编译层面的内存访问模式优化、指令流水线调度、自动向量化等提升代码性能。\n- 跟踪 Triton/TileLang 开源社区前沿技术，积极跟进业界新兴编程范式，探索 DSL 编译创新方向，参与开源社区贡献。\n- 围绕自研 GPU 编程生态和算子性能，推动 DSL、编译优化和硬件特性之间形成更高效的协同。\n\n### 任职要求\n\n任职要求\n- 2027届本科及以上在读，计算机、微电子等相关专业。\n- 参与过 Triton/TileLang/MLIR 等项目开发工作。\n- 熟悉 GPGPU 架构及异构编程模型，具备较强问题分析与定位能力。\n- 精通 C++，CUDA 及 Python，具备模块化代码设计及调优能力。\n- 良好的跨团队协作能力，能与 GPU 硬件架构工程师、算法工程师及框架工程师高效沟通协作。\n- 我们期待你对 DSL、MLIR/TVM/LLVM 和 GPU 架构有持续钻研意愿，能在编译优化、算子性能和硬件特性之间建立清晰的问题定位能力。\n\n加分项\n- 有GPU Triton/TileLang 编译器开发经验，有大模型核心算子开发及优化经验。\n\n加入曦望，你将获得什么\n- 难得的创造机会：参与 AI 推理 GPU 和算力基础设施从 0 到 1 到 N 的真实建设。\n- 真问题、真战场、大空间：解决成本、稳定性、规模化落地中的关键问题，在核心岗位承担真实责任。\n- 顶级人才共事：和行业优秀的工程、架构、产品与业务团队一起做复杂系统。\n- 简单坦诚的文化：被信任、讲事实、少内耗，专业高效地把事做成。\n- 长期回报与保障：有竞争力的薪酬激励、token 补贴、补充商保、员工及家人体检、晚餐与夜间出行支持等。",
+  "contentStatus": "full",
+  "id": "J-20261209-007",
+  "publishedAt": "2026-08-16",
+  "requirements": null,
+  "responsibilities": null,
+  "source": {
+    "attribution": "曦望",
+    "id": "S-20261209-019",
+    "platform": "Ivyea Jobs",
+    "url": "https://jobs.ivyea.com/jobs/11990"
+  },
+  "title": "27届秋招-AI 编译器开发工程师"
+}

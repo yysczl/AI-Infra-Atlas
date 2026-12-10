@@ -1,0 +1,230 @@
+{
+  "seed_roles": {
+    "inference": [
+      "AI Infra 工程师",
+      "AI 基础设施研发工程师",
+      "大模型推理工程师",
+      "大模型推理优化工程师",
+      "大模型推理加速工程师",
+      "大模型推理引擎研发工程师",
+      "推理框架研发工程师",
+      "AI 系统工程师",
+      "机器学习系统工程师",
+      "MLSys 工程师",
+      "LLM Inference Engineer",
+      "Machine Learning Systems Engineer"
+    ],
+    "gpu": [
+      "高性能计算工程师",
+      "HPC 工程师",
+      "GPU 软件工程师",
+      "GPU 性能优化工程师",
+      "GPU 算子开发工程师",
+      "CUDA 开发工程师",
+      "CUDA 算子优化工程师",
+      "AI 算子开发工程师",
+      "异构计算工程师",
+      "并行计算工程师",
+      "高性能算子研发工程师",
+      "深度学习性能优化工程师",
+      "GPU Kernel Engineer",
+      "GPU Performance Engineer"
+    ],
+    "compiler": [
+      "AI 编译器工程师",
+      "深度学习编译器工程师",
+      "AI 芯片软件工程师",
+      "AI 芯片工具链研发工程师",
+      "AI Runtime 研发工程师",
+      "AI 加速库开发工程师",
+      "算子库研发工程师",
+      "AI 芯片模型适配工程师",
+      "AI 芯片 SDK 开发工程师"
+    ],
+    "distributed": [
+      "大模型训练框架研发工程师",
+      "分布式训练工程师",
+      "分布式推理工程师",
+      "AI 集群调度工程师",
+      "智算系统研发工程师",
+      "AI 算力平台研发工程师",
+      "大模型部署优化工程师",
+      "深度学习框架研发工程师",
+      "AI 加速框架研发工程师"
+    ]
+  },
+  "seed_technologies": [
+    "vLLM",
+    "SGLang",
+    "TensorRT-LLM",
+    "PyTorch",
+    "CUDA",
+    "HIP",
+    "ROCm",
+    "OpenCL",
+    "Triton",
+    "CUTLASS",
+    "MLIR",
+    "LLVM",
+    "TVM",
+    "NCCL",
+    "RCCL",
+    "RDMA",
+    "KV Cache",
+    "PD 分离",
+    "投机解码",
+    "GPU Profiling",
+    "CUDA Graph",
+    "GPU/NPU/GPGPU",
+    "MoE",
+    "FP8",
+    "FP4"
+  ],
+  "source_platforms": [
+    "牛客网",
+    "小红书",
+    "百度贴吧",
+    "知乎",
+    "脉脉",
+    "微信公众号",
+    "Bilibili",
+    "V2EX",
+    "Reddit",
+    "Glassdoor",
+    "Blind",
+    "BOSS 直聘",
+    "猎聘",
+    "智联招聘",
+    "前程无忧",
+    "实习僧",
+    "LinkedIn",
+    "企业招聘官网",
+    "CSDN",
+    "掘金",
+    "博客园",
+    "GitHub",
+    "个人技术博客",
+    "Chill Interview",
+    "一亩三分地",
+    "Greenhouse",
+    "Ivyea Jobs",
+    "OpenNash",
+    "SSP Job",
+    "面栈",
+    "面灵AI",
+    "Ashby",
+    "RoleRadar",
+    "Recruit.net"
+  ],
+  "patterns": [
+    "公司 + 岗位原名 + 面经/interview experience",
+    "公司 + 部门 + 校招/社招/实习/提前批/补录",
+    "公司 + 技术 + 一面/二面",
+    "技术 + 面试问题 + 公司",
+    "站点限定 + 词义变体 + 日期窗口",
+    "本轮 JD 职位名或业务线 + 面经",
+    "原始岗位名称 + 招聘编号或部门 + 企业招聘官网"
+  ],
+  "discovered_technologies": [
+    {
+      "name": "Cache-aware 路由 + cache score/load score",
+      "interview_id": "I-20261208-004"
+    },
+    {
+      "name": "WGMMA / UMMA / TMA",
+      "interview_id": "I-20261208-004"
+    },
+    {
+      "name": "NanoVLLM Chunk Prefill + TTFT",
+      "interview_id": "I-20261208-005"
+    },
+    {
+      "name": "MegaKernel 融合 + CuTe Layout Algebra",
+      "job_id": "J-20261208-005"
+    },
+    {
+      "name": "推理数值回归 + Inference System Dynamics",
+      "job_id": "J-20261208-002"
+    },
+    {
+      "name": "RAPIDS + CPU-to-GPU speedup prediction",
+      "interview_id": "I-20261208-007"
+    },
+    {
+      "name": "分级模型路由 / Cost-Aware LLM Routing",
+      "interview_id": "I-20261208-014"
+    },
+    {
+      "name": "自研 GEMM 与 cuBLAS 对照 / Hopper FlashAttention 迁移",
+      "interview_id": "I-20261208-013"
+    },
+    {
+      "name": "PP 训练阶段 GPU 负载与显存组成",
+      "interview_id": "I-20261209-002"
+    },
+    {
+      "name": "SGLang RadixAttention 与 vLLM 前缀缓存对照",
+      "interview_id": "I-20261208-003"
+    },
+    {
+      "name": "A33818 / 推理引擎 + 集群调度",
+      "job_id": "J-20261209-001"
+    },
+    {
+      "name": "RoCEv2、NVSwitch IMEX 与集合通信定位",
+      "job_id": "J-20261209-002"
+    },
+    {
+      "name": "HPL / NCCL 集群交付验证与拓扑感知调度",
+      "job_id": "J-20261209-004"
+    },
+    {
+      "name": "TileLang Dialect、DSL Lowering 与自研 GPU Pass",
+      "job_id": "J-20261209-007"
+    },
+    {
+      "name": "UMD / KMD / FW 与 GPU 内存管理",
+      "job_id": "J-20261209-006"
+    },
+    {
+      "name": "跨 NUMA / OpenMP、GPU stall 与 CPU 提交瓶颈",
+      "interview_id": "I-20261209-005"
+    },
+    {
+      "name": "搜广推 Data Infra / GPU-CPU-SSD 分层与淘汰",
+      "interview_id": "I-20261209-009"
+    },
+    {
+      "name": "ZeRO-3 长序列回归 / Ring AllReduce 尾延迟",
+      "interview_id": "I-20261209-013"
+    },
+    {
+      "name": "机器人感知 Shared Runtime / 实机延迟精度回归",
+      "job_id": "J-20261209-008"
+    },
+    {
+      "name": "Inference Services Multicloud / 云间 GPU 容量和负载均衡",
+      "job_id": "J-20261209-009"
+    },
+    {
+      "name": "推理配置质量等价 / speculative acceptance",
+      "job_id": "J-20261209-010"
+    },
+    {
+      "name": "Post-Training / Forge / RL Rollout 长尾调度",
+      "job_id": "J-20261209-013"
+    },
+    {
+      "name": "A148170 / 跨机分布式推理与算子优化",
+      "job_id": "J-20261209-014"
+    }
+  ],
+  "discovered_role_policy": "优先复用事实表中保存的原岗位名、部门、招聘编号和已验证的搜索词。轮换面经平台与招聘来源，按来源覆盖日志安排补录。",
+  "collection_windows": {
+    "recent_days": [
+      7,
+      14
+    ],
+    "include_historical_originals": true
+  }
+}

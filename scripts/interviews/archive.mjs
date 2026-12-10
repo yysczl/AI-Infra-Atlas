@@ -3,7 +3,7 @@ import { existsSync, linkSync, mkdirSync, mkdtempSync, readFileSync, renameSync,
 import { join } from 'node:path';
 import { byId, hash, ID, requireThat } from './format.mjs';
 import { buildSnapshot, mediaExtension, readMedia } from './snapshot.mjs';
-import { loadTracker, localReading, readJson } from './source.mjs';
+import { loadTracker, readingData, readJson } from './source.mjs';
 import { isBody, timestamp } from './validate.mjs';
 
 const tables = { post: ['posts', 'records', 'post-originals'], job: ['descriptions', 'jobs', 'job-originals'] };
@@ -37,7 +37,7 @@ export function archiveOriginals(root, type, input) {
     if (type === 'post') {
       for (const row of rows) for (const image of row.images ?? []) readMedia(data, image.file);
     }
-    buildSnapshot(localReading(updated), data, { isPublic: false });
+    buildSnapshot(readingData(updated), data);
     if (!rows.some(row => originals.get(row.id) !== tracker[key].get(row.id))) return rows.length;
 
     for (const [id, previous] of revisions) {

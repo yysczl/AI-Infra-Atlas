@@ -1,0 +1,25 @@
+{
+  "comments": [],
+  "company": "拼多多",
+  "content": "介绍GPU的多层存储结构。\n\n在一个.cpp文件里写下#include \"xxx.h\"之后，编译工具链会做什么？\n\n头文件重复包含会出现什么问题？  \n例如a.h被b.h包含，而一个.cpp又同时包含a.h和b.h，会发生什么？\n\n如何用条件编译避免头文件重复包含？  \n[#ifndef、#](<https://www.nowcoder.com/creation/subject/da693f1210bb4f72b38120b8367bbf6e>)define这类头文件保护宏的原理是什么？\n\n给出一段创建vector的代码，容器包含1000个元素，初始值为1：  \n这段代码涉及多少次内存分配？  \n哪些内容在栈上，哪些内容在堆上？  \n需要区分vector对象本身与它管理的元素存储。\n\n什么样的对象在栈上，什么样的内存在堆上？\n\n对于下面这类代码：\n\nvoid\\* addr = malloc(4000);\n\n指针变量addr和申请到的4000字节分别在哪里？  \n返回的地址是虚拟地址还是物理地址？\n\n是否遇到过core dump？  \n常见原因有哪些？  \n如果出现core dump，会如何定位问题？\n\n是否遇到过内存泄漏？\n\n五、手撕：实现单线程内存分配器\n\n频繁调用系统malloc/free会有开销，也可能产生碎片。要求初始化时预分配一块连续内存，后续自己管理分配、切分和回收。\n\n接口：\n\nMyAllocator(int capacity)  \nvoid\\* allocate(int size)  \nvoid free(void\\* ptr)\n\n具体要求：\n\n1. 初始化时，整个\\[0, capacity)区间为空闲状态。\n\n2. allocate按Best-Fit策略选择空闲块：  \n找到大小大于等于size的最小空闲块；  \n如果多个空闲块大小相同，选择起始地址最小的；  \n分配后切出需要的空间，剩余部分保留为空闲块；  \n无法满足请求时返回nullptr。\n\n3. free释放指定块，并立即检查左右相邻空闲块，完成合并。\n\n4. 保证释放的指针由allocate返回，不会重复释放。\n\n5. 不需要考虑线程安全。\n\n6. allocate和free的复杂度尽量低于O(n)，n为当前内存块数量。\n\n[#如果不工作真的会快乐吗#](<https://www.nowcoder.com/creation/subject/e8c1b0d0346b4818a3f28ac110d23ffc>)",
+  "contentStatus": "full",
+  "grade": "A",
+  "id": "I-20261209-047",
+  "images": [],
+  "interviewDate": null,
+  "jobMatch": null,
+  "publishedAt": "2026-11-12",
+  "recruitmentGroup": "未明确",
+  "recruitmentType": "未明确",
+  "role": "AI Infra",
+  "rounds": [
+    "未明确"
+  ],
+  "source": {
+    "attribution": "examp",
+    "id": "S-20261209-103",
+    "platform": "牛客网",
+    "url": "https://www.nowcoder.com/feed/main/detail/05a39651ec5f497b973cc8ebd3e2431d?sourceSSR=search"
+  },
+  "title": "拼多多技术面面经 AI infra"
+}

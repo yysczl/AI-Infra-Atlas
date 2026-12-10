@@ -1,0 +1,26 @@
+{
+  "comments": [],
+  "company": "滴滴",
+  "content": "一面  \n1\\. 介绍你的个人经历与实习核心工作  \n2\\. 实习中做过哪些 Attention 架构优化？  \n3\\. 行业如何界定长序列？聚合阶段为什么不能做计算优化？  \n4\\. 你的 KV Cache 管理方案是什么？新架构如何适配？  \n5\\. MLA 与 SFA 的核心区别是什么？如何解释线性注意力？  \n6\\. 线性注意力系列方法相比 GQA，能降低多少 KV Cache 开销？  \n7\\. GQA 结构下，一次推理需要多大的 KV Cache 显存？  \n8\\. 流水线调度（Pipeline）具体做了哪些优化？还有什么优化空间？  \n9\\. 训练场景中你参与过哪些工作？DeepSpeed 使用细节？  \n10\\. DeepSpeed Zero2/Zero3 的通信开销来源、显存降幅分别是多少？  \n11\\. AdamW 优化器为什么会占用4倍模型参数量显存？  \n12\\. 手撕：CUDA 实现 RMSNorm、Softmax、Online Softmax、SwiGLU  \n\n二面  \n1\\. 流水线调度优化的动机、具体做法、解决的核心问题？  \n2\\. 延迟预测模型是小模型还是传统机器学习算法？  \n3\\. 是否改过调度层逻辑？多用户不等长序列如何统一处理？  \n4\\. 序列切割落在框架哪一层？分布式 Decode 阶段你做了哪些优化？  \n5\\. 你的调度方案相比原有方案，吞吐提升指标是多少？  \n6\\. 原生展平调度的缺陷是什么？MTP 方案相比你的方案优劣？  \n7\\. 你的 C++、CUDA 工程基础掌握情况如何？  \n8\\. PyTorch Dispatch 机制、Kernel 选择全过程？  \n9\\. Torch Compile、Dynamo、Inductor 底层原理是什么？  \n10\\. CUDA Graph 与 Torch 编译优化的关系？堆和栈的区别？  \n11\\. 手撕：实现 LRU Cache，并解释 O(1) 复杂度原理  \n12\\. NanoVLLM Chunk Prefill 原理、是否劣化 TTFT？Triton 精度异常如何 Debug",
+  "contentStatus": "full",
+  "grade": "A",
+  "id": "I-20261208-005",
+  "images": [],
+  "interviewDate": null,
+  "jobMatch": null,
+  "publishedAt": "2026-10-01",
+  "recruitmentGroup": "未明确",
+  "recruitmentType": "未明确",
+  "role": "AI Infra 算法岗",
+  "rounds": [
+    "技术一面",
+    "技术二面"
+  ],
+  "source": {
+    "attribution": "算法打工人阿旺",
+    "id": "S-20261208-012",
+    "platform": "牛客网",
+    "url": "https://www.nowcoder.com/feed/main/detail/8b715101d4e64dec8bb2ea742861fdbf"
+  },
+  "title": "滴滴AI Infra 算法岗一二面面经"
+}

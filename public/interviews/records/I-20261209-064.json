@@ -1,0 +1,27 @@
+{
+  "comments": [],
+  "company": "百融云创",
+  "content": "timeline:\n\n2月10日一面\n\n2月13日二面（leader面）\n\n2月14日三面\n\n2月24日四面（hr面）\n\n2月25日谈薪，口头offer（跟hr提了几天时间考虑要不要接）\n\n面试提问的一些大概问题（针对项目的问题略过。。。）：\n\n能说一下reduce类算子有哪些优化方案吗？\n\n对于reduce类算子，考虑shape为\\[M, N\\]，对于M非常大怎么优化？对于N非常大怎么优化？\n\n了解sglang和vllm吗？\n\nvllm采用了哪些优化方案？PageAttention的实现思路是怎样的？\n\nvllm你觉得哪些方面可以进一步优化？\n\n说说flashattention的原理\n\nopenMP外层循环开了四个线程，在内层循环可以开大于四个线程的循环吗？\n\n有哪些原子操作？锁的原理？\n\n说说CUDA的内存模型\n\nCUDA的cache是可配置的吗？\n\n手撕：实现LRU\n\n还有一些其他问题不大记得了。。",
+  "contentStatus": "full",
+  "grade": "A",
+  "id": "I-20261209-064",
+  "images": [],
+  "interviewDate": "2025-02-10",
+  "jobMatch": null,
+  "publishedAt": "2025-02-26",
+  "recruitmentGroup": "未明确",
+  "recruitmentType": "未明确",
+  "role": "AI Infra",
+  "rounds": [
+    "技术一面",
+    "技术二面",
+    "技术三面"
+  ],
+  "source": {
+    "attribution": "许愿ssp的咸鱼很不想泡池子",
+    "id": "S-20261209-091",
+    "platform": "牛客网",
+    "url": "https://www.nowcoder.com/discuss/724396208503947264"
+  },
+  "title": "百融云创ai infra面经（已口头offer）"
+}

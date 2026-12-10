@@ -1,0 +1,26 @@
+{
+  "comments": [],
+  "company": "拼多多",
+  "content": "我个人的技术栈是算子和推理引擎，擅长硬件特性、各种算子、推理引擎原理。  \n一面的时候面试官很好，着重问的是推理引擎相关的内容，编程题手撕GEMM，轻松撕完。  \n二面的时候不知道为什么，分给我一个分布式和训练引擎的面试官，直接把我问懵了，很多内容完全不会。编程要手撕一道力扣中等题，面试官说我的时间复杂度高了，然后快速结束面试。  \n二面内容大概如下：  \n1\\. 课题和项目  \n2\\. 分布式并行方法、特性。  \n3\\. 举例了一个PP的训练场景，然后提问如何提高串行的几个显卡的负载。  \n4\\. 训练时占用显存的数据有哪些。",
+  "contentStatus": "full",
+  "grade": "A",
+  "id": "I-20261209-002",
+  "images": [],
+  "interviewDate": null,
+  "jobMatch": null,
+  "publishedAt": "2026-10-13",
+  "recruitmentGroup": "未明确",
+  "recruitmentType": "未明确",
+  "role": "Infra",
+  "rounds": [
+    "技术一面",
+    "技术二面"
+  ],
+  "source": {
+    "attribution": "只想做一个普通的上班族",
+    "id": "S-20261209-005",
+    "platform": "牛客网",
+    "url": "https://www.nowcoder.com/feed/main/detail/7f133c2be3684c0ea0a3ca904cf81347?sourceSSR=post"
+  },
+  "title": "PDD Infra二面凉经"
+}

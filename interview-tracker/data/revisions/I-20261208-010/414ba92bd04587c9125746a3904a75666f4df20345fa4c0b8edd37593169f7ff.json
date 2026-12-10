@@ -1,0 +1,12 @@
+{
+  "id": "I-20261208-010",
+  "sourceId": "S-20261208-009",
+  "title": "字节跳动——AI Infra / 大模型部署 校招一面",
+  "scope": "partial",
+  "content": "1. ONNX转RKNN的过程中，通常会做哪些图优化？请列举至少三种。\n2. 如何判断一个算子是带宽瓶颈还是计算瓶颈？Roofline模型是什么？算术强度怎么算？\n3. CUDA Graph适合什么场景？动态输入下怎么用CUDA Graph？\n4. Transformer推理中，KV Cache的显存占用怎么估算？batch size从1增加到32，显存怎么变化？\n5. FlashAttention的原理是什么？它为什么能减少HBM访问？\n6. vLLM的PagedAttention是怎么实现的？和传统KV Cache管理方式有什么区别？\n7. GPU的SIMT架构有什么特点？遇到分支发散时会发生什么？\n8. CUDA编程中，一个Kernel在Launch时CPU都做了些什么？\n9. 你在做",
+  "images": [],
+  "comments": [],
+  "collectedAt": "2026-12-09",
+  "updatedAt": "2026-12-09",
+  "archiveBasis": "牛客公开原页，仅限个人学习、研究和本机阅读，按著作权法第二十四条保留署名和出处，牛客转载规则见 https://www.nowcoder.com/html/disclaimer。未获得公开转载授权。"
+}

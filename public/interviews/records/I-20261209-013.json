@@ -1,0 +1,24 @@
+{
+  "comments": [],
+  "company": "MiniMax",
+  "content": "1.64 卡 A100 训 70B：PP/TP/DP/ZeRO 如何选？什么量化信号应推翻初案而非继续调 micro-batch？ 2.ZeRO-3 长序列吞吐骤降：设计实验分离通信等待、显存碎片、重计算开销，并说明优先改哪层。 3.异构/慢节点下 Ring-AllReduce 尾延迟放大：算法层、调度层各做什么？何时…",
+  "contentStatus": "partial",
+  "grade": "C",
+  "id": "I-20261209-013",
+  "images": [],
+  "interviewDate": "2026-11-27",
+  "jobMatch": null,
+  "publishedAt": "2026-11-28",
+  "recruitmentGroup": "未明确",
+  "recruitmentType": "未明确",
+  "role": "大模型算法",
+  "rounds": [
+    "技术二面"
+  ],
+  "source": {
+    "id": "S-20261209-027",
+    "platform": "SSP Job",
+    "url": "https://sspjob.com/posts/p_5789459f2c84"
+  },
+  "title": "Minimax大模型算法二面11.27"
+}

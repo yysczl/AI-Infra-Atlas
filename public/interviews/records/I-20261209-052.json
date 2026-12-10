@@ -1,0 +1,25 @@
+{
+  "comments": [],
+  "company": "寒武纪",
+  "content": "发一下问题给大家参考，攒攒人品！  \n1.实习拷打  \n2.有没有做过多卡 / 分布式通信；  \n3.tp，tp通信原语  \n4.MoE / EP ，Continuous Batching，KV Cache 分配  \n5.单卡场景下 P 和 D 怎么衔接，pd解耦和pd分离区别  \n6.Prefix Caching，命中 Prefix Caching 之后，attention 阶段的传参与不命中相比具体有什么差别  \n7.手撕二分查找",
+  "contentStatus": "full",
+  "grade": "A",
+  "id": "I-20261209-052",
+  "images": [],
+  "interviewDate": null,
+  "jobMatch": null,
+  "publishedAt": "2026-05-02",
+  "recruitmentGroup": "实习",
+  "recruitmentType": "日常实习",
+  "role": "AI Infra 实习",
+  "rounds": [
+    "技术一面"
+  ],
+  "source": {
+    "attribution": "空镜粒子",
+    "id": "S-20261209-108",
+    "platform": "牛客网",
+    "url": "https://www.nowcoder.com/feed/main/detail/d3b57687f26342349ada9d4e3fc42770?sourceSSR=enterprise"
+  },
+  "title": "27日常实习寒武纪 AI infra一面"
+}

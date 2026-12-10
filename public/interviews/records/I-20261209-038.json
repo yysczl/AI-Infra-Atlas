@@ -1,0 +1,24 @@
+{
+  "comments": [],
+  "company": "阿里巴巴",
+  "content": "1. TP并行结合CUDA Graph场景下的稳定性、超时问题排查思路  \n2\\. 如何通过最小复现场景（TP=2）定位问题，对比TP=1、高TP规模的差异表现  \n3\\. CUDA Graph属于问题触发条件还是根本原因？  \n4\\. 多卡通信双方如何精准判断缓冲区状态  \n5\\. 常规通信路径无法复现故障、仅特定路径报错的底层原因  \n6\\. 确定性Router GEMM原理：Split-K策略为何会破坏计算确定性  \n7\\. 固定Persistent Kernel在小M维度shape下算力浪费的核心原因  \n8\\. 如何根据动态输入shape自适应选择最优计算路径，同时设计降级回退策略  \n9\\. Decode阶段CPU/GPU同步阻塞问题优化思路  \n10\\. 原有链路中哪些数据存在频繁CPU、GPU来回拷贝问题  \n11\\. 如何将轻量化计算完全托管在GPU执行，消除Decode空闲间隙、提升吞吐  \n12\\. NCCL中Ring AllReduce、Tree AllReduce的工作原理  \n13\\. 两种通信拓扑分别适配高吞吐、低延迟的场景差异  \n14\\. 多节点架构下Prefill与Decode分离部署的设计逻辑  \n15\\. Prefill节点产出的KV Cache如何高效同步至Decode节点",
+  "contentStatus": "full",
+  "grade": "C",
+  "id": "I-20261209-038",
+  "images": [],
+  "interviewDate": null,
+  "jobMatch": null,
+  "publishedAt": "2026-09-18",
+  "recruitmentGroup": "未明确",
+  "recruitmentType": "未明确",
+  "role": "AI Infra",
+  "rounds": [
+    "技术二面"
+  ],
+  "source": {
+    "id": "S-20261208-048",
+    "platform": "牛客网",
+    "url": "https://www.nowcoder.com/feed/main/detail/328e2dada5f246889e354707926f6da0"
+  },
+  "title": "阿里AI Infra 二面 面经"
+}

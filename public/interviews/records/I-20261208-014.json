@@ -1,0 +1,24 @@
+{
+  "comments": [],
+  "company": "Baseten",
+  "content": "### Interview Summary\n\nThe interview focused on designing an LLM routing system that balances model accuracy and inference cost. The problem started with a simple probability calculation involving two language models, then progressed into assumptions about model performance, ML-based routing, threshold optimization, and multi-turn conversation support.\n\n### Interview Details\n\n#### ML System Design: Cost-Aware LLM Routing\n\nThe interviewer presented a scenario involving two language models with different accuracy levels and inference costs. Suppose an application has access to two LLMs:\n\n| Model | Accuracy | Cost per Query |\n| --- | --- | --- |\n| Small Model | 80% | 1 unit |\n| Large Model | 95% | 10 units |\n\nThe small model is significantly cheaper but less accurate, while the large model provides higher accuracy at ten times the inference cost. The objective is to build a routing system that decides which model should process each incoming query. The system must satisfy two goals:\n\n- Achieve at least 90% overall accuracy.\n- Minimize the expected inference cost per query.\n\nThe interviewer introduced five questions that progressively extended this scenario.\n\n#### Question 1 — Random Router: Probability and Expected Cost\n\nThe first question assumed that the router makes decisions randomly. For every incoming query, the system independently selects either the small model or the large model according to a fixed probability. \"What probability should be assigned to the large model to achieve 90% overall accuracy?\" I needed to calculate the minimum probability of selecting the large model while meeting the target accuracy. The expected accuracy can be expressed as: `Expected Accuracy = p * 0.95 + (1 -",
+  "contentStatus": "partial",
+  "grade": "A",
+  "id": "I-20261208-014",
+  "images": [],
+  "interviewDate": "2026-12-02",
+  "jobMatch": null,
+  "publishedAt": null,
+  "recruitmentGroup": "社招",
+  "recruitmentType": "社会招聘",
+  "role": "AI Research Scientist • Senior-Level",
+  "rounds": [
+    "其他"
+  ],
+  "source": {
+    "id": "S-20261208-068",
+    "platform": "Chill Interview",
+    "url": "https://www.chillinterview.com/experiences/e193604c-07a1-4e2c-b46f-08a0d9e01a57"
+  },
+  "title": "AI Research Scientist • Senior-Level"
+}

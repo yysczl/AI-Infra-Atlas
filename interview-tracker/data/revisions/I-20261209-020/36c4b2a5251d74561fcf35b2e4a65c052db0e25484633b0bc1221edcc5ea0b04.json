@@ -1,0 +1,12 @@
+{
+  "id": "I-20261209-020",
+  "sourceId": "S-20261209-066",
+  "title": "华为——AI Infra / 大模型部署优化岗 社招一面",
+  "scope": "partial",
+  "content": "CUDA Graph 适合什么场景？——动态输入（如动态 batch、动态序列长度）下怎么用 CUDA Graph？",
+  "images": [],
+  "comments": [],
+  "collectedAt": "2026-12-09T21:39:31+08:00",
+  "updatedAt": "2026-12-09T21:39:31+08:00",
+  "archiveBasis": "访客可读的原页，保留少量逐字摘录与来源供本地个人学习。"
+}

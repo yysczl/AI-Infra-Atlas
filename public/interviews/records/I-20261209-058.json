@@ -1,0 +1,25 @@
+{
+  "comments": [],
+  "company": "字节跳动",
+  "content": "> 岗位：AI Agent研发工程师 - AI算力基础设施\n> \n> \n> \n> 方向：Agent Infra / Agent Runtime\n> \n> \n> \n> 届别：27秋招 2026.9.17\n\n整体面试偏**Agent Infra + 后端基础**，Agent 相关的问题问得比较系统，后面又集中考察了 MySQL，最后一道手撕 LRU。\n\n项目深挖部分涉及个人实习经历，这里就不展开了，主要整理一下比较通用的技术问题。\n\n### 一、Agent Infra / Agent Runtime\n\n1. 什么是 Agent Loop？\n2. 构造一个 Agent Loop 主要需要哪些模块？\n3. Agent Harness 最重要需要解决的问题是什么？\n4. 了解哪些 Agent 开发框架？\n5. LangChain 和 LangGraph 有什么区别和关联？\n6. 使用 LangChain 构建 Agent 时主要有哪些模块？\n7. Agent Memory 通常如何分类？\n8. 对 MCP 了解多少？\n9. MCP 主要解决什么问题？\n10. 是否了解 Skill？\n11. 对 E2B 了解多少？\n12. 是否使用过 E2B SDK 或类似的 Sandbox 方案？\n\n这部分基本是沿着 **Agent Runtime → Agent Loop → Harness → Framework → Memory → Tool/Protocol → Sandbox** 一路往下问。\n\n感觉面试官比较关注的不只是会不会用 Agent 框架，而是有没有真正理解一个 Agent Runtime 底层到底需要哪些基础设施能力。\n\n### 二、后端基础\n\n1. 平时主要使用 Golang 吗？\n2. 是否使用过 MySQL、Redis 等数据库？\n\n这一部分没有特别纠结 Go 语言八股，后面主要集中到了 MySQL。\n\n### 三、MySQL\n\n1. MySQL 有哪四种事务隔离级别？\n2. MySQL 从逻辑角度可以分为哪些索引类型？\n3. 除了主键索引，还使用过哪些索引？\n4. 唯一索引是否允许插入多个 NULL？\n5. 哪些场景会导致索引失效？\n6. 联合索引在哪些场景下会失效？\n\n**MySQL 问得比较连续**，尤其是 **索引、联合索引、索引失效**，建议准备的时候不要只背「最左匹配原则」这一句话，最好把范围查询、函数操作、隐式类型转换、LIKE、OR 等常见情况都过一遍。\n\n### 四、手撕算法\n\n1. 手撕 LRU Cache。\n2. 写完之后介绍一下整体解题思路。\n\n经典的 **HashMap + 双向链表**。\n\n除了写出来之外，需要能够解释：\n\n- 为什么要同时使用哈希表和双向链表；\n- get / put 为什么能够做到 O(1)；\n- 如何维护最近使用顺序；\n- 容量满了以后淘汰哪个节点；\n- 更新已有 key 时应该怎么处理。\n\n### 五、整体感受\n\n整体流程大概是：\n\n**自我介绍 → 项目经历 → Agent Infra / Runtime → 后端基础 → MySQL → 手撕算法 → 反问**\n\n个人感觉这一轮对 Agent 方向的考察还是比较成体系的，不是简单问「用没用过 LangChain」，而是会继续往下追：\n\n**Agent Loop 怎么跑 → Runtime 提供什么能力 → Harness 解决什么问题 → Memory 怎么设计 → MCP / Skill 怎么接入 → Sandbox 怎么提供执行环境。**\n\n如果准备类似的 **Agent Infra / Agent Runtime / AI 基础设施** 岗位，除了传统后端八股之外，建议把 Agent 的完整运行链路真正串起来理解一遍。\n\nMySQL 和算法也不能完全放掉，这轮后半段基本就是比较标准的后端基础考察。\n\n#字节跳动 #秋招 #27秋招 #面经 #AgentInfra #AgentRuntime #AIInfra #后端开发\n\n[#秋招面试记录#](<https://api-cdn.nowcoder.com/creation/subject/14710425d5b74593b2ef7103d293606f>)",
+  "contentStatus": "full",
+  "grade": "C",
+  "id": "I-20261209-058",
+  "images": [],
+  "interviewDate": null,
+  "jobMatch": null,
+  "publishedAt": "2026-09-17",
+  "recruitmentGroup": "校招",
+  "recruitmentType": "秋季招聘",
+  "role": "AI Agent 研发工程师",
+  "rounds": [
+    "未明确"
+  ],
+  "source": {
+    "attribution": "孤飞onefly",
+    "id": "S-20261209-114",
+    "platform": "牛客网",
+    "url": "https://www.nowcoder.com/discuss/930155293864914944?sourceSSR=dynamic"
+  },
+  "title": "字节跳动 AI Agent研发工程师｜AI算力基础设施 27秋招面经"
+}

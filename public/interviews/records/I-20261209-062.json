@@ -1,0 +1,25 @@
+{
+  "comments": [],
+  "company": "快手",
+  "content": "祝大家都能拿到满意的Offer！  \n1.实习介绍  \n2.对岗位的理解  \n3.Qwen模型占了多少内存，在上一段实习中如何部署的  \n4.介绍模型量化和Flash attention，实际优化效果如何  \n5.介绍Tensorrt，底层方面如何加速  \n6.是否了解vllm框架，追问PagedAttention  \n7.介绍实验室项目，模型参数量计算量怎么算的  \n8.Pytorch核心的基础功能是什么，有试过Pytorch对GPU进行管理吗  \n9.模型训练和推理在资源、消耗上的区别，是否了解模型训练过程中性能优化的手段  \n10.GPU和CUDA有了解吗，GPU基础的物理执行单元是什么  \n11.手撕力扣hot100：将有序数组转化为二叉搜索树",
+  "contentStatus": "full",
+  "grade": "A",
+  "id": "I-20261209-062",
+  "images": [],
+  "interviewDate": null,
+  "jobMatch": null,
+  "publishedAt": "2026-03-04",
+  "recruitmentGroup": "实习",
+  "recruitmentType": "实习（批次未明确）",
+  "role": "AI Infra 实习",
+  "rounds": [
+    "技术一面"
+  ],
+  "source": {
+    "attribution": "JulIus",
+    "id": "S-20261209-117",
+    "platform": "牛客网",
+    "url": "https://www.nowcoder.com/feed/main/detail/b77d789783d04541ab39972a59832bb2"
+  },
+  "title": "快手实习 Ai Infra一面面经"
+}

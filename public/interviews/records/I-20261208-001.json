@@ -1,13 +1,52 @@
 {
-  "comments": [],
+  "comments": [
+    {
+      "content": "lz拿到offer了吗",
+      "contentStatus": "full",
+      "id": "23005277",
+      "kind": "discussion",
+      "parentId": null,
+      "publishedAt": "2026-11-05T21:58:17+08:00",
+      "source": {
+        "attribution": "oreoru",
+        "id": "S-20261209-043",
+        "platform": "牛客网",
+        "url": "https://www.nowcoder.com/discuss/comment/23005277"
+      }
+    },
+    {
+      "content": "进二面了吗？",
+      "contentStatus": "full",
+      "id": "23000153",
+      "kind": "discussion",
+      "parentId": null,
+      "publishedAt": "2026-11-03T02:24:48+08:00",
+      "source": {
+        "attribution": "不不牛客",
+        "id": "S-20261209-044",
+        "platform": "牛客网",
+        "url": "https://www.nowcoder.com/discuss/comment/23000153"
+      }
+    }
+  ],
   "company": "思朗科技",
-  "content": null,
-  "contentStatus": "link",
+  "content": "节后回来终于有面试了  \n牛客上9月中旬投的，岗位是算子开发工程师，10.14一面  \n\n面试官太牛了，感觉不像面试，更像是在做学术交流，整场面了五十多分钟，无手撕，主要围绕简历和项目展开，中间穿插一些基础知识。简历挖得很细，做过的内容基本都要讲清楚。整理了一下主要问题：  \n\n  1、自我介绍，介绍项目背景和自己负责的部分。  \n  2、项目里的算子怎么实现？做过哪些优化，为什么选择这些方案？  \n  3、怎么定位性能瓶颈？如何判断问题出在计算、访存还是同步上？  \n  4、优化效果怎么测？测试的 Shape、数据类型、硬件环境和计时方式是什么？  \n  5、Nsight 怎么使用？关注哪些指标，怎样根据 Profiling 结果确定优化方向？  \n  6、GPU 的存储层次，寄存器、Shared Memory、Cache 和显存的区别。  \n  7、CUDA 中 Thread、Warp、Block 的关系，以及访存和线程同步相关的基础。  \n  8、结合项目追问 C++ 特性和内存管理，中间穿插了一点汇编相关内容。  \n  9、对 LLVM 和编译流程的理解  \n\n整体感受下来就是公司还是非常专业的，面试官也很nice！会认真听项目里的实现细节，再顺着回答往下讨论。比如聊性能优化，会继续问瓶颈判断的依据、测试条件，以及方案适用的范围。能感觉到对方很熟悉实际开发里会遇到的问题，追问也有明确的方向，聊着聊着就把项目里值得继续优化的地方找出来了；  \n\n而且当我卡住的时候，面试官也会补充条件，引导我结合自己的项目继续分析，所以虽然技术问题问得深入，交流起来还蛮舒服的。虽然自己还有很多不足吧，不过也是通过这场面试学习到了一些新的知识点和思考体系，回去我将狠狠优化我的面试话术！  \n\n朋友们，找工作还是得多面试啊，实践出真知！只有面试才能知道自己哪里不足，也能通过交流去感受当前的市场需要什么样的人才；如果你接下来也要面试思朗，建议都好好捋捋自己的简历吧；如果你没有面试思朗，那你赶紧投简历吧，真的可以来试试，面试是为数不多的可以和业内前沿优秀的大佬进行交流的机会了，就算没过，相信也会让你受益颇多！  \n牛客保佑，希望能被捞进二面🙏",
+  "contentStatus": "full",
   "grade": "A",
   "id": "I-20261208-001",
-  "images": [],
+  "images": [
+    {
+      "alt": "1792132302580.png",
+      "file": "media/44d22b3b80b8282c6529f279b2ebfb9042ddb90eb4aa1648d0a64b041444cc0a.png",
+      "inline": false,
+      "ocr": null
+    }
+  ],
   "interviewDate": "2026-10-14",
-  "jobMatch": null,
+  "jobMatch": {
+    "id": "J-20261209-015",
+    "type": "matched"
+  },
   "publishedAt": "2026-10-16",
   "recruitmentGroup": "校招",
   "recruitmentType": "秋季招聘",
@@ -16,6 +55,7 @@
     "技术一面"
   ],
   "source": {
+    "attribution": "走过那阵风",
     "id": "S-20261208-001",
     "platform": "牛客网",
     "url": "https://www.nowcoder.com/feed/main/detail/b394034bb17c4ded8e13ea0caaac1d64"

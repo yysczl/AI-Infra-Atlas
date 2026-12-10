@@ -18,26 +18,18 @@
 
 `#/interviews` 直接打开原帖列表。可按公司、岗位、招聘类型、时间和原帖关键词查找。详情依次显示原帖、有效评论与回复、对应 JD 和来源链接。
 
+面经源文件在 `interview-tracker/`，与网站代码一起提交到本仓库。开发服务和 Vercel 构建都会从这些文件生成 `public/interviews/`。在 `main` 推送代码和内容后，Vercel 会自动构建并更新网站。
+
 | 命令 | 用途 |
 | --- | --- |
-| `npm run dev` | 有本地原文库时，通过终端显示的 `127.0.0.1` 地址在站内阅读；首次检出可预览公开快照 |
-| `npm run interviews:local` | 显式启动私有阅读版，新增数据后重启服务 |
-| `npm run dev -- --mode interviews-public` | 预览已审核的公开快照 |
-| `npm run interviews:update` | 生成公开快照、复核审核投影并构建网站 |
-| `npm run interviews:status` | 查看完整、部分和未获取正文的数量，以及正文、评论和 JD 的待补队列 |
+| `npm run dev` | 在站内阅读面经，修改源数据后页面自动更新 |
+| `npm run interviews:status` | 查看完整、部分和缺失正文的数量，以及评论和 JD 的待补队列 |
 | `npm run interviews:archive -- <类型> <文件>` | 用 `post`、`job` 或 `media` 导入已核验的原帖、岗位描述或原图 |
-| `npm run test:interviews` | 验证原文、增量、撤回、快照校验和私有数据隔离 |
-| `npm run test:ui`、`npm run test:ui:interviews-local` | 浏览器验收公开版与私有版 |
+| `npm run interviews:update` | 生成面经文件、构建网站并对照源数据校验 |
+| `npm run test:interviews` | 验证正文、评论、配图、岗位关联及增删改 |
+| `npm run test:ui` | 构建站点并在 Chrome 中验收 |
 
-`interview-tracker/` 存放私有事实表、原帖、评论、JD、图片、历史与日志。缺正文的记录保存在待补队列中。公开站点把仅获准保留链接的记录放在「原帖索引」。`data/publication-reading.json` 控制公开范围。数据协议、采集规则、发布审核与定时任务分别见 tracker 中的 `DATA.md`、`WORKFLOW.md`、`PUBLISHING.md` 和 `DAILY_TASK.md`。
-
-公开检出副本可独立运行 `npm run check` 和 `npm run build`。生产构建只读取 `public/interviews/` 的公开数据。相同输入生成相同快照，生成失败时保留上一份有效数据。
-
-### Git 和部署
-
-Atlas 的 Git 忽略 `interview-tracker/`。迁移后的 tracker 保有本地独立 Git 历史，旧目录继续保留。后续采集状态需随 tracker 定期做私有备份。
-
-在 Atlas 中审核并提交的内容包括代码和通过审核的 `public/interviews/` 快照。Git 提交保存本地历史，推送只把提交同步到 GitHub。仓库内未登记生产主机与部署脚本，当前主分支提交也未查到推送触发的 GitHub Actions 运行。已确认的项目部署产物是 `npm run build` 输出的 `dist/`。经确认后，沿用现有生产渠道发布该目录；公网服务只需提供静态文件。采集、审核与构建命令均在本地运行。
+列表收录已归档的完整和部分原文。只有线索、还没有正文的记录留在待补队列。采集格式与维护步骤见 [数据协议](interview-tracker/DATA.md) 和 [工作流程](interview-tracker/WORKFLOW.md)。
 
 ## 本地启动
 
@@ -48,7 +40,7 @@ npm install
 npm run dev
 ```
 
-终端会显示本地预览地址。使用以下命令可在局域网预览公开版并指定端口。
+终端会显示本地预览地址。使用以下命令可在局域网预览网站并指定端口。
 
 ```bash
 npm run dev -- --host 0.0.0.0 --port 7100

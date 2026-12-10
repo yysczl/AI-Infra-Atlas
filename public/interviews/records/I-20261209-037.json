@@ -1,0 +1,25 @@
+{
+  "comments": [],
+  "company": "未明确",
+  "content": "serving framework、inference engine、kernel、distributed inference、KV cache、prefill/decode、performance optimization",
+  "contentStatus": "partial",
+  "grade": "A",
+  "id": "I-20261209-037",
+  "images": [],
+  "interviewDate": null,
+  "jobMatch": null,
+  "publishedAt": "2026-09-07",
+  "recruitmentGroup": "社招",
+  "recruitmentType": "社会招聘",
+  "role": "LLM Inference / Serving / ML Systems",
+  "rounds": [
+    "未明确"
+  ],
+  "source": {
+    "attribution": "匿名用户-0AJHK",
+    "id": "S-20261209-083",
+    "platform": "一亩三分地",
+    "url": "https://www.1point3acres.com/bbs/thread-1188659-1-1.html"
+  },
+  "title": "赛博土木LLM Inference Role面试总结"
+}

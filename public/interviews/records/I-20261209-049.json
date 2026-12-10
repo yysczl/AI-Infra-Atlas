@@ -1,0 +1,25 @@
+{
+  "comments": [],
+  "company": "网易",
+  "content": "1.请详细描述你在简历中提到的AI相关项目中，负责的主要模块和核心技术贡献。  \n2.在设计一个高吞吐、低延迟的模型推理服务时，你会重点考虑哪些架构层面和工程层面的问题?  \n3.请解释C++程序内存中栈(stack)、堆(heap)和静态/全局存储区的特点与主要区别。  \n4.在C++中，new/delete\\`与'malloc/free\\`的主要区别是什么?为什么在C++中通常推荐使用前者?  \n5.请解释深拷贝和浅拷贝的概念，并说明在什么情况下必须使用深拷贝。  \n6.请阐述C++中'std:unique\\_ptr、'std..shared\\_ptr和'std:weak\\_ptr的设计意图、使用场景及相互区别。  \n7.虚函数表(vtable)是如何实现运行时多态的?虚函数与纯虚函数(抽象类)在语义和用法上有何不同?  \n8.什么是内存对齐?编译器对结构体进行内存对齐的主要规则是什么?请计算一个给定结构体(包含不同类型成员)在特定平台下的sizeof大小。  \n9.请解释C++11中右值引用(&&)和移动语义(move semantics)的概念，并说明它们如何用于实现高效的数据转移(如std.:.vector的push\\_back)。110.简述CUDA的SlIMT(单指令多线程)编程模型，描述thread、block、grid的层次关系。  \n11.在CUDA内核中，一个线程的局部变量通常存储在何处?这与寄存器的分配有何关系?  \n12.在CUDA优化中，如何使用共享内存(Shared Memory)来减少对全局内存的重复访问?请举一个简单的例子(如矩阵乘法中的分块)。  \n13.什么是warp shuffle指令?它在warp内部的数据交换和规约操作中有什么优势?  \n14.解释在CUDA中使用float4或int4等向量化加载/存储指令进行合并访存的原理和性能收益。  \n15.什么是共享内存的bankconflict?它是如何产生的?请举例说明。  \n16.如何通过数据填充(padding)或其他内存布局调整技术来避免或减轻共享内存访问中的bankconflict?  \n17.解释CPU缓存的工作原理，包括时间局部性、空间局部性的概念，以及常见的缓存替换策略  \n18.编程题:实现一个算法，在一个包含大量整数的数据流中，实时找出出现频率最高的前K个元素。请描述你的思路(哈希表+最小堆)并分析时间复杂度。",
+  "contentStatus": "full",
+  "grade": "C",
+  "id": "I-20261209-049",
+  "images": [],
+  "interviewDate": null,
+  "jobMatch": null,
+  "publishedAt": "2026-03-01",
+  "recruitmentGroup": "校招",
+  "recruitmentType": "校园招聘",
+  "role": "AI Infra",
+  "rounds": [
+    "未明确"
+  ],
+  "source": {
+    "attribution": "DecIus",
+    "id": "S-20261209-105",
+    "platform": "牛客网",
+    "url": "https://www.nowcoder.com/feed/main/detail/653959a6f5ff4fe2b5620ac418652629?sourceSSR=search"
+  },
+  "title": "网易Ai infra 校招面经"
+}

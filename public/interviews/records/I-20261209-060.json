@@ -1,0 +1,25 @@
+{
+  "comments": [],
+  "company": "阿里巴巴",
+  "content": "**岗位：AI-Infra**\n\n**10.14下午一面-时长50m**\n\n因为我在阿里云实习过，所以面试官主要考察我对阿里云内部的平台的了解，实习期间做的项目（非常之深挖，所以大家一定要对自己的项目非常熟悉，包括项目背景、整体框架设计、整个链路的执行），ai诊断工具你具体是怎么做这个诊断的，怎么code review，有没有做测试，怎么做的，怎么保证ai写的代码的准确性。\n\n没有手撕，给了一端150行左右的代码，让我解释这个类的功能大概是什么。\n\n10.15约二面\n\n[#秋招面试记录#](<https://www.nowcoder.com/creation/subject/14710425d5b74593b2ef7103d293606f>)",
+  "contentStatus": "full",
+  "grade": "A",
+  "id": "I-20261209-060",
+  "images": [],
+  "interviewDate": "2026-10-14",
+  "jobMatch": null,
+  "publishedAt": "2026-10-16",
+  "recruitmentGroup": "未明确",
+  "recruitmentType": "未明确",
+  "role": "AI-Infra",
+  "rounds": [
+    "技术一面"
+  ],
+  "source": {
+    "attribution": "有没有星星",
+    "id": "S-20261209-116",
+    "platform": "牛客网",
+    "url": "https://www.nowcoder.com/discuss/940287366172782592?sourceSSR=enterprise"
+  },
+  "title": "阿里云面试"
+}

@@ -1,0 +1,25 @@
+{
+  "comments": [],
+  "company": "曦望",
+  "content": "1. 介绍项目，问项目细节\n2. 分布式集群各层通信链路的区别、带宽\n3. 量化原理\n4. MOE层负载均衡算法\n5. GPGPU和NPU区别\n6. triton\n7. 手撕Cache类+使用4个cache实例的高效的矩阵乘运算",
+  "contentStatus": "full",
+  "grade": "A",
+  "id": "I-20261209-043",
+  "images": [],
+  "interviewDate": null,
+  "jobMatch": null,
+  "publishedAt": "2025-08-03",
+  "recruitmentGroup": "未明确",
+  "recruitmentType": "未明确",
+  "role": "算子开发工程师",
+  "rounds": [
+    "未明确"
+  ],
+  "source": {
+    "attribution": "牛客435363382号",
+    "id": "S-20261209-100",
+    "platform": "牛客网",
+    "url": "https://www.nowcoder.com/discuss/781476035916328960?sourceSSR=search"
+  },
+  "title": "[面经】曦望 算子开发工程师"
+}

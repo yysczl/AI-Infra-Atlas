@@ -1,0 +1,12 @@
+{
+  "id": "I-20261209-025",
+  "sourceId": "S-20261209-071",
+  "title": "阿里云 AI Infer 一面",
+  "scope": "partial",
+  "content": "怎么构造的用户模拟器？如何避免模拟器数据的过拟合问题？  \n12\\. Verl中的AgentLoop的特点是什么？",
+  "images": [],
+  "comments": [],
+  "collectedAt": "2026-12-09T21:39:31+08:00",
+  "updatedAt": "2026-12-09T21:39:31+08:00",
+  "archiveBasis": "访客可读的原页，保留少量逐字摘录与来源供本地个人学习。"
+}

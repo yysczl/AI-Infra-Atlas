@@ -1,0 +1,1204 @@
+{
+  "I-20261208-001": {
+    "checkedAt": "2026-12-09",
+    "body": {
+      "status": "full",
+      "reason": "已核对并保存当前公开原帖。"
+    },
+    "comments": {
+      "status": "partial",
+      "reason": "原页公开载入 4 条顶层评论，页面统计 5 条，公开页面未返回剩余楼中楼。另抽查了访客界面，出现登录限制。已保留当中有效原文。"
+    },
+    "job": {
+      "status": "partial",
+      "reason": "已保存招聘页当前两栏的全部可见内容，岗位要求开头为残句。",
+      "jobId": "J-20261209-015"
+    }
+  },
+  "I-20261208-002": {
+    "checkedAt": "2026-12-09",
+    "body": {
+      "status": "full",
+      "reason": "已核对并保存当前公开原帖。"
+    },
+    "comments": {
+      "status": "none",
+      "reason": "当前公开评论列表没有有效评论。"
+    },
+    "job": {
+      "status": "missing",
+      "reason": "已用现有公司、岗位与招聘类型核对，未找到可确认对应的原始 JD。"
+    }
+  },
+  "I-20261208-003": {
+    "checkedAt": "2026-12-09",
+    "body": {
+      "status": "full",
+      "reason": "已核对并保存当前公开原帖。"
+    },
+    "comments": {
+      "status": "partial",
+      "reason": "原页公开载入 2 条顶层评论，页面统计 3 条，公开页面未返回剩余楼中楼。另抽查了访客界面，出现登录限制。已保留当中有效原文。"
+    },
+    "job": {
+      "status": "missing",
+      "reason": "已用现有公司、岗位与招聘类型核对，未找到可确认对应的原始 JD。"
+    }
+  },
+  "I-20261208-004": {
+    "checkedAt": "2026-12-09",
+    "body": {
+      "status": "full",
+      "reason": "已核对并保存当前公开原帖。"
+    },
+    "comments": {
+      "status": "none",
+      "reason": "当前公开评论列表没有有效评论。"
+    },
+    "job": {
+      "status": "missing",
+      "reason": "已用现有公司、岗位与招聘类型核对，未找到可确认对应的原始 JD。"
+    }
+  },
+  "I-20261208-005": {
+    "checkedAt": "2026-12-09",
+    "body": {
+      "status": "full",
+      "reason": "已核对并保存当前公开原帖。"
+    },
+    "comments": {
+      "status": "none",
+      "reason": "当前公开评论列表没有有效评论。"
+    },
+    "job": {
+      "status": "missing",
+      "reason": "已用现有公司、岗位与招聘类型核对，未找到可确认对应的原始 JD。"
+    }
+  },
+  "I-20261208-006": {
+    "checkedAt": "2026-12-09",
+    "body": {
+      "status": "full",
+      "reason": "已核对并保存当前公开原帖。"
+    },
+    "comments": {
+      "status": "partial",
+      "reason": "原页公开载入 3 条顶层评论，页面统计 6 条，公开页面未返回剩余楼中楼。另抽查了访客界面，出现登录限制。已保留当中有效原文。"
+    },
+    "job": {
+      "status": "full",
+      "reason": "官方标题及招聘镜像原文已核对。",
+      "jobId": "J-20261209-007"
+    }
+  },
+  "I-20261208-007": {
+    "checkedAt": "2026-12-09",
+    "body": {
+      "status": "partial",
+      "reason": "保存浏览器完整显示的报告概览与注册提示前的试读段落。其余段落需要注册。"
+    },
+    "comments": {
+      "status": "missing",
+      "reason": "未核实原帖的评论。"
+    },
+    "job": {
+      "status": "missing",
+      "reason": "已用现有公司、岗位与招聘类型核对，未找到可确认对应的原始 JD。"
+    }
+  },
+  "I-20261208-008": {
+    "checkedAt": "2026-12-09",
+    "body": {
+      "status": "full",
+      "reason": "已核对并保存当前公开原帖。保留整帖，面试场次继续沿用已有归属。"
+    },
+    "comments": {
+      "status": "partial",
+      "reason": "原页公开载入 9 条顶层评论，页面统计 17 条，公开页面未返回剩余楼中楼。另抽查了访客界面，出现登录限制。已保留当中有效原文。"
+    },
+    "job": {
+      "status": "missing",
+      "reason": "原帖未给出足以对应到具体雇主和招聘岗位的信息。"
+    }
+  },
+  "I-20261208-009": {
+    "checkedAt": "2026-12-09",
+    "body": {
+      "status": "full",
+      "reason": "已核对并保存当前公开原帖。保留整帖，面试场次继续沿用已有归属。"
+    },
+    "comments": {
+      "status": "partial",
+      "reason": "原页公开载入 9 条顶层评论，页面统计 17 条，公开页面未返回剩余楼中楼。另抽查了访客界面，出现登录限制。已保留当中有效原文。"
+    },
+    "job": {
+      "status": "missing",
+      "reason": "原帖未给出足以对应到具体雇主和招聘岗位的信息。"
+    }
+  },
+  "I-20261208-010": {
+    "checkedAt": "2026-12-09",
+    "body": {
+      "status": "partial",
+      "reason": "原页显示付费提示。已保存访客当前可见的全部正文。"
+    },
+    "comments": {
+      "status": "none",
+      "reason": "当前公开评论列表没有有效评论。"
+    },
+    "job": {
+      "status": "missing",
+      "reason": "已用现有公司、岗位与招聘类型核对，未找到可确认对应的原始 JD。"
+    }
+  },
+  "I-20261208-011": {
+    "checkedAt": "2026-12-09",
+    "body": {
+      "status": "full",
+      "reason": "已核对并保存当前公开原帖。"
+    },
+    "comments": {
+      "status": "none",
+      "reason": "当前公开评论列表没有有效评论。"
+    },
+    "job": {
+      "status": "missing",
+      "reason": "已用现有公司、岗位与招聘类型核对，未找到可确认对应的原始 JD。"
+    }
+  },
+  "I-20261208-012": {
+    "checkedAt": "2026-12-09",
+    "body": {
+      "status": "full",
+      "reason": "已核对并保存当前公开原帖。"
+    },
+    "comments": {
+      "status": "none",
+      "reason": "当前公开评论列表没有有效评论。"
+    },
+    "job": {
+      "status": "missing",
+      "reason": "已用现有公司、岗位与招聘类型核对，未找到可确认对应的原始 JD。"
+    }
+  },
+  "I-20261208-013": {
+    "checkedAt": "2026-12-09",
+    "body": {
+      "status": "full",
+      "reason": "已核对并保存当前公开原帖。"
+    },
+    "comments": {
+      "status": "none",
+      "reason": "当前公开评论列表没有有效评论。"
+    },
+    "job": {
+      "status": "missing",
+      "reason": "已用现有公司、岗位与招聘类型核对，未找到可确认对应的原始 JD。"
+    }
+  },
+  "I-20261208-014": {
+    "checkedAt": "2026-12-09",
+    "body": {
+      "status": "partial",
+      "reason": "保存浏览器完整显示的报告概览与注册提示前的试读段落。其余段落需要注册。"
+    },
+    "comments": {
+      "status": "missing",
+      "reason": "未核实原帖的评论。"
+    },
+    "job": {
+      "status": "missing",
+      "reason": "已用现有公司、岗位与招聘类型核对，未找到可确认对应的原始 JD。"
+    }
+  },
+  "I-20261208-015": {
+    "checkedAt": "2026-12-09",
+    "body": {
+      "status": "full",
+      "reason": "已核对并保存当前公开原帖。"
+    },
+    "comments": {
+      "status": "partial",
+      "reason": "原页公开载入 5 条顶层评论，页面统计 7 条，公开页面未返回剩余楼中楼。另抽查了访客界面，出现登录限制。已保留当中有效原文。"
+    },
+    "job": {
+      "status": "missing",
+      "reason": "已用现有公司、岗位与招聘类型核对，未找到可确认对应的原始 JD。"
+    }
+  },
+  "I-20261209-001": {
+    "checkedAt": "2026-12-09",
+    "body": {
+      "status": "full",
+      "reason": "已核对并保存当前公开原帖。"
+    },
+    "comments": {
+      "status": "partial",
+      "reason": "原页公开载入 1 条顶层评论，页面统计 4 条，公开页面未返回剩余楼中楼。另抽查了访客界面，出现登录限制。已保留当中有效原文。"
+    },
+    "job": {
+      "status": "missing",
+      "reason": "已用现有公司、岗位与招聘类型核对，未找到可确认对应的原始 JD。"
+    }
+  },
+  "I-20261209-002": {
+    "checkedAt": "2026-12-09",
+    "body": {
+      "status": "full",
+      "reason": "已核对并保存当前公开原帖。"
+    },
+    "comments": {
+      "status": "none",
+      "reason": "当前公开评论列表没有有效评论。"
+    },
+    "job": {
+      "status": "missing",
+      "reason": "已用现有公司、岗位与招聘类型核对，未找到可确认对应的原始 JD。"
+    }
+  },
+  "I-20261209-003": {
+    "checkedAt": "2026-12-09",
+    "body": {
+      "status": "full",
+      "reason": "已核对并保存当前公开原帖。"
+    },
+    "comments": {
+      "status": "partial",
+      "reason": "原页公开载入 3 条顶层评论，页面统计 7 条，公开页面未返回剩余楼中楼。另抽查了访客界面，出现登录限制。已保留当中有效原文。"
+    },
+    "job": {
+      "status": "missing",
+      "reason": "已用现有公司、岗位与招聘类型核对，未找到可确认对应的原始 JD。"
+    }
+  },
+  "I-20261209-004": {
+    "checkedAt": "2026-12-09",
+    "body": {
+      "status": "missing",
+      "reason": "PracHub 是二手整理，未找到可核验的候选人原帖。 PracHub 和 FastPrep 报告均有寄存器溢出、矩阵转置题，未能核验为可独立确认的候选人原帖。 本轮用本机浏览器回访，浏览器访问返回 HTTP 403。"
+    },
+    "comments": {
+      "status": "missing",
+      "reason": "原始候选人评论区未定位。"
+    },
+    "job": {
+      "status": "missing",
+      "reason": "已用现有公司、岗位与招聘类型核对，未找到可确认对应的原始 JD。"
+    }
+  },
+  "I-20261209-005": {
+    "checkedAt": "2026-12-09",
+    "body": {
+      "status": "full",
+      "reason": "已核对并保存当前公开原帖。"
+    },
+    "comments": {
+      "status": "partial",
+      "reason": "原页公开载入 3 条顶层评论，页面统计 8 条，公开页面未返回剩余楼中楼。另抽查了访客界面，出现登录限制。已保留当中有效原文。"
+    },
+    "job": {
+      "status": "missing",
+      "reason": "已用现有公司、岗位与招聘类型核对，未找到可确认对应的原始 JD。"
+    }
+  },
+  "I-20261209-006": {
+    "checkedAt": "2026-12-09",
+    "body": {
+      "status": "full",
+      "reason": "已核对并保存当前公开原帖。保留整帖，面试场次继续沿用已有归属。"
+    },
+    "comments": {
+      "status": "none",
+      "reason": "当前公开评论列表没有有效评论。"
+    },
+    "job": {
+      "status": "missing",
+      "reason": "已用现有公司、岗位与招聘类型核对，未找到可确认对应的原始 JD。"
+    }
+  },
+  "I-20261209-007": {
+    "checkedAt": "2026-12-09",
+    "body": {
+      "status": "full",
+      "reason": "已核对并保存当前公开原帖。保留整帖，面试场次继续沿用已有归属。"
+    },
+    "comments": {
+      "status": "none",
+      "reason": "当前公开评论列表没有有效评论。"
+    },
+    "job": {
+      "status": "missing",
+      "reason": "已用现有公司、岗位与招聘类型核对，未找到可确认对应的原始 JD。"
+    }
+  },
+  "I-20261209-008": {
+    "checkedAt": "2026-12-09",
+    "body": {
+      "status": "full",
+      "reason": "已核对并保存当前公开原帖。保留整帖，面试场次继续沿用已有归属。"
+    },
+    "comments": {
+      "status": "none",
+      "reason": "当前公开评论列表没有有效评论。"
+    },
+    "job": {
+      "status": "missing",
+      "reason": "已用现有公司、岗位与招聘类型核对，未找到可确认对应的原始 JD。"
+    }
+  },
+  "I-20261209-009": {
+    "checkedAt": "2026-12-09",
+    "body": {
+      "status": "full",
+      "reason": "已核对并保存当前公开原帖。保留整帖，面试场次继续沿用已有归属。"
+    },
+    "comments": {
+      "status": "none",
+      "reason": "当前公开评论列表没有有效评论。"
+    },
+    "job": {
+      "status": "missing",
+      "reason": "已用现有公司、岗位与招聘类型核对，未找到可确认对应的原始 JD。"
+    }
+  },
+  "I-20261209-010": {
+    "checkedAt": "2026-12-09",
+    "body": {
+      "status": "full",
+      "reason": "已核对并保存当前公开原帖。保留整帖，面试场次继续沿用已有归属。"
+    },
+    "comments": {
+      "status": "none",
+      "reason": "当前公开评论列表没有有效评论。"
+    },
+    "job": {
+      "status": "missing",
+      "reason": "已用现有公司、岗位与招聘类型核对，未找到可确认对应的原始 JD。"
+    }
+  },
+  "I-20261209-011": {
+    "checkedAt": "2026-12-09",
+    "body": {
+      "status": "full",
+      "reason": "已核对并保存当前公开原帖。"
+    },
+    "comments": {
+      "status": "partial",
+      "reason": "原页公开载入 2 条顶层评论，页面统计 4 条，公开页面未返回剩余楼中楼。另抽查了访客界面，出现登录限制。已保留当中有效原文。"
+    },
+    "job": {
+      "status": "missing",
+      "reason": "已用现有公司、岗位与招聘类型核对，未找到可确认对应的原始 JD。"
+    }
+  },
+  "I-20261209-012": {
+    "checkedAt": "2026-12-09",
+    "body": {
+      "status": "full",
+      "reason": "已核对并保存当前公开原帖。"
+    },
+    "comments": {
+      "status": "partial",
+      "reason": "原页公开载入 3 条顶层评论，页面统计 4 条，公开页面未返回剩余楼中楼。另抽查了访客界面，出现登录限制。已保留当中有效原文。"
+    },
+    "job": {
+      "status": "missing",
+      "reason": "已用现有公司、岗位与招聘类型核对，未找到可确认对应的原始 JD。"
+    }
+  },
+  "I-20261209-013": {
+    "checkedAt": "2026-12-09",
+    "body": {
+      "status": "partial",
+      "reason": "公开预览来自 SSP Job 转载页。小红书原帖地址与全文需登录后查看。"
+    },
+    "comments": {
+      "status": "missing",
+      "reason": "评论区需登录。"
+    },
+    "job": {
+      "status": "missing",
+      "reason": "已用现有公司、岗位与招聘类型核对，未找到可确认对应的原始 JD。"
+    }
+  },
+  "I-20261209-014": {
+    "checkedAt": "2026-12-09",
+    "body": {
+      "status": "full",
+      "reason": "已核对并保存当前公开原帖。保留整帖，面试场次继续沿用已有归属。"
+    },
+    "comments": {
+      "status": "partial",
+      "reason": "原页公开载入 2 条顶层评论，页面统计 5 条，公开页面未返回剩余楼中楼。另抽查了访客界面，出现登录限制。已保留当中有效原文。"
+    },
+    "job": {
+      "status": "missing",
+      "reason": "原帖未给出足以对应到具体雇主和招聘岗位的信息。"
+    }
+  },
+  "I-20261209-015": {
+    "checkedAt": "2026-12-09",
+    "body": {
+      "status": "full",
+      "reason": "使用本机浏览器访客页面显示的完整正文。已保留段落、题目顺序、链接和可见配图。"
+    },
+    "comments": {
+      "status": "partial",
+      "reason": "仅核对访客可见页面，评论分页和楼中楼待回访。"
+    },
+    "job": {
+      "status": "missing",
+      "reason": "原帖未提供岗位编号。待按公司、岗位原名、招聘批次及已知部门核对原始 JD。"
+    }
+  },
+  "I-20261209-016": {
+    "checkedAt": "2026-12-09",
+    "body": {
+      "status": "full",
+      "reason": "使用本机浏览器访客页面显示的完整正文。已保留段落、题目顺序、链接和可见配图。"
+    },
+    "comments": {
+      "status": "partial",
+      "reason": "仅核对访客可见页面，评论分页和楼中楼待回访。"
+    },
+    "job": {
+      "status": "missing",
+      "reason": "原帖未提供岗位编号。待按公司、岗位原名、招聘批次及已知部门核对原始 JD。"
+    }
+  },
+  "I-20261209-017": {
+    "checkedAt": "2026-12-09",
+    "body": {
+      "status": "full",
+      "reason": "使用本机浏览器访客页面显示的完整正文。已保留段落、题目顺序、链接和可见配图。"
+    },
+    "comments": {
+      "status": "partial",
+      "reason": "仅核对访客可见页面，评论分页和楼中楼待回访。"
+    },
+    "job": {
+      "status": "missing",
+      "reason": "原帖未提供岗位编号。待按公司、岗位原名、招聘批次及已知部门核对原始 JD。"
+    }
+  },
+  "I-20261209-018": {
+    "checkedAt": "2026-12-09",
+    "body": {
+      "status": "full",
+      "reason": "使用本机浏览器访客页面显示的完整正文。已保留段落、题目顺序、链接和可见配图。"
+    },
+    "comments": {
+      "status": "partial",
+      "reason": "仅核对访客可见页面，评论分页和楼中楼待回访。"
+    },
+    "job": {
+      "status": "missing",
+      "reason": "原帖未提供岗位编号。待按公司、岗位原名、招聘批次及已知部门核对原始 JD。"
+    }
+  },
+  "I-20261209-019": {
+    "checkedAt": "2026-12-09",
+    "body": {
+      "status": "full",
+      "reason": "使用本机浏览器访客页面显示的完整正文。已保留段落、题目顺序、链接和可见配图。"
+    },
+    "comments": {
+      "status": "partial",
+      "reason": "仅核对访客可见页面，评论分页和楼中楼待回访。"
+    },
+    "job": {
+      "status": "missing",
+      "reason": "原帖未提供岗位编号。待按公司、岗位原名、招聘批次及已知部门核对原始 JD。"
+    }
+  },
+  "I-20261209-020": {
+    "checkedAt": "2026-12-09",
+    "body": {
+      "status": "partial",
+      "reason": "原页显示付费提示。已保存访客当前可见的全部正文。"
+    },
+    "comments": {
+      "status": "none",
+      "reason": "公开评论仅见平台 AI 回复。"
+    },
+    "job": {
+      "status": "missing",
+      "reason": "原帖未提供岗位编号。待按公司、岗位原名、招聘批次及已知部门核对原始 JD。"
+    }
+  },
+  "I-20261209-021": {
+    "checkedAt": "2026-12-09",
+    "body": {
+      "status": "full",
+      "reason": "使用本机浏览器访客页面显示的完整正文。已保留段落、题目顺序、链接和可见配图。"
+    },
+    "comments": {
+      "status": "partial",
+      "reason": "一条公开同岗位自述仅描述面试官人数与面试时长，未给出独立题目。"
+    },
+    "job": {
+      "status": "missing",
+      "reason": "找到 2027 届同名职位 J10965；面经未给部门和职位号，暂未确认对应。"
+    }
+  },
+  "I-20261209-022": {
+    "checkedAt": "2026-12-09",
+    "body": {
+      "status": "full",
+      "reason": "使用本机浏览器访客页面显示的完整正文。已保留段落、题目顺序、链接和可见配图。"
+    },
+    "comments": {
+      "status": "partial",
+      "reason": "仅核对访客可见页面，评论分页和楼中楼待回访。"
+    },
+    "job": {
+      "status": "missing",
+      "reason": "只找到 2027 届 GPU 芯片软件研发同方向镜像，部门与编号尚不能对应。"
+    }
+  },
+  "I-20261209-023": {
+    "checkedAt": "2026-12-09",
+    "body": {
+      "status": "full",
+      "reason": "使用本机浏览器访客页面显示的完整正文。已保留段落、题目顺序、链接和可见配图。"
+    },
+    "comments": {
+      "status": "partial",
+      "reason": "公开顶层评论为学历和 offer 询问，其中一条带未展开回复。"
+    },
+    "job": {
+      "status": "missing",
+      "reason": "原帖未提供岗位编号。待按公司、岗位原名、招聘批次及已知部门核对原始 JD。"
+    }
+  },
+  "I-20261209-024": {
+    "checkedAt": "2026-12-09",
+    "body": {
+      "status": "full",
+      "reason": "使用本机浏览器访客页面显示的完整正文。已保留段落、题目顺序、链接和可见配图。"
+    },
+    "comments": {
+      "status": "partial",
+      "reason": "公开评论有部门和考察范围询问，未见作者补充题目。"
+    },
+    "job": {
+      "status": "missing",
+      "reason": "原帖未提供岗位编号。待按公司、岗位原名、招聘批次及已知部门核对原始 JD。"
+    }
+  },
+  "I-20261209-025": {
+    "checkedAt": "2026-12-09",
+    "body": {
+      "status": "full",
+      "reason": "使用本机浏览器访客页面显示的完整正文。已保留段落、题目顺序、链接和可见配图。"
+    },
+    "comments": {
+      "status": "partial",
+      "reason": "公开评论有笔试时间询问，回复未展开。"
+    },
+    "job": {
+      "status": "missing",
+      "reason": "原帖未提供岗位编号。待按公司、岗位原名、招聘批次及已知部门核对原始 JD。"
+    }
+  },
+  "I-20261209-026": {
+    "checkedAt": "2026-12-09",
+    "body": {
+      "status": "full",
+      "reason": "使用本机浏览器访客页面显示的完整正文。已保留段落、题目顺序、链接和可见配图。"
+    },
+    "comments": {
+      "status": "none",
+      "reason": "公开原帖未显示评论。"
+    },
+    "job": {
+      "status": "missing",
+      "reason": "原帖未提供岗位编号。待按公司、岗位原名、招聘批次及已知部门核对原始 JD。"
+    }
+  },
+  "I-20261209-027": {
+    "checkedAt": "2026-12-09",
+    "body": {
+      "status": "full",
+      "reason": "使用本机浏览器访客页面显示的完整正文。已保留段落、题目顺序、链接和可见配图。"
+    },
+    "comments": {
+      "status": "partial",
+      "reason": "公开顶层评论未补充面试题。"
+    },
+    "job": {
+      "status": "missing",
+      "reason": "原帖未提供岗位编号。待按公司、岗位原名、招聘批次及已知部门核对原始 JD。"
+    }
+  },
+  "I-20261209-028": {
+    "checkedAt": "2026-12-09",
+    "body": {
+      "status": "full",
+      "reason": "使用本机浏览器访客页面显示的完整正文。已保留段落、题目顺序、链接和可见配图。"
+    },
+    "comments": {
+      "status": "partial",
+      "reason": "公开评论未补充面试题。"
+    },
+    "job": {
+      "status": "missing",
+      "reason": "原帖未提供岗位编号。待按公司、岗位原名、招聘批次及已知部门核对原始 JD。"
+    }
+  },
+  "I-20261209-029": {
+    "checkedAt": "2026-12-09",
+    "body": {
+      "status": "full",
+      "reason": "使用本机浏览器访客页面显示的完整正文。已保留段落、题目顺序、链接和可见配图。"
+    },
+    "comments": {
+      "status": "none",
+      "reason": "公开原帖未显示评论。"
+    },
+    "job": {
+      "status": "missing",
+      "reason": "原帖未提供岗位编号。待按公司、岗位原名、招聘批次及已知部门核对原始 JD。"
+    }
+  },
+  "I-20261209-030": {
+    "checkedAt": "2026-12-09",
+    "body": {
+      "status": "full",
+      "reason": "使用本机浏览器访客页面显示的完整正文。已保留段落、题目顺序、链接和可见配图。"
+    },
+    "comments": {
+      "status": "partial",
+      "reason": "仅核对访客可见页面，评论分页和楼中楼待回访。"
+    },
+    "job": {
+      "status": "missing",
+      "reason": "原帖未提供岗位编号。待按公司、岗位原名、招聘批次及已知部门核对原始 JD。"
+    }
+  },
+  "I-20261209-031": {
+    "checkedAt": "2026-12-09",
+    "body": {
+      "status": "full",
+      "reason": "使用本机浏览器访客页面显示的完整正文。已保留段落、题目顺序、链接和可见配图。"
+    },
+    "comments": {
+      "status": "none",
+      "reason": "公开原帖未显示评论。"
+    },
+    "job": {
+      "status": "missing",
+      "reason": "原帖未提供岗位编号。待按公司、岗位原名、招聘批次及已知部门核对原始 JD。"
+    }
+  },
+  "I-20261209-032": {
+    "checkedAt": "2026-12-09",
+    "body": {
+      "status": "full",
+      "reason": "使用本机浏览器访客页面显示的完整正文。已保留段落、题目顺序、链接和可见配图。"
+    },
+    "comments": {
+      "status": "partial",
+      "reason": "仅核对访客可见页面，评论分页和楼中楼待回访。"
+    },
+    "job": {
+      "status": "missing",
+      "reason": "京东官方 AI Infra 研发部岗位 223112 发布于 2026-08-21，晚于 3 月春招，待核对旧批次。"
+    }
+  },
+  "I-20261209-033": {
+    "checkedAt": "2026-12-09",
+    "body": {
+      "status": "full",
+      "reason": "使用本机浏览器访客页面显示的完整正文。已保留段落、题目顺序、链接和可见配图。"
+    },
+    "comments": {
+      "status": "partial",
+      "reason": "仅核对访客可见页面，评论分页和楼中楼待回访。"
+    },
+    "job": {
+      "status": "missing",
+      "reason": "原帖未提供岗位编号。待按公司、岗位原名、招聘批次及已知部门核对原始 JD。"
+    }
+  },
+  "I-20261209-034": {
+    "checkedAt": "2026-12-09",
+    "body": {
+      "status": "full",
+      "reason": "使用本机浏览器访客页面显示的完整正文。已保留段落、题目顺序、链接和可见配图。"
+    },
+    "comments": {
+      "status": "partial",
+      "reason": "仅核对访客可见页面，评论分页和楼中楼待回访。"
+    },
+    "job": {
+      "status": "missing",
+      "reason": "公开社区帖未给岗位编号，2025 年同周期原始 JD 待核对。"
+    }
+  },
+  "I-20261209-035": {
+    "checkedAt": "2026-12-09",
+    "body": {
+      "status": "partial",
+      "reason": "已核对公开原页并录入少量原文，全文归档范围待核实。 本轮用本机浏览器回访，浏览器访问返回 HTTP 403。"
+    },
+    "comments": {
+      "status": "partial",
+      "reason": "仅核对访客可见页面，评论分页和楼中楼待回访。"
+    },
+    "job": {
+      "status": "missing",
+      "reason": "原帖未提供岗位编号。待按公司、岗位原名、招聘批次及已知部门核对原始 JD。"
+    }
+  },
+  "I-20261209-036": {
+    "checkedAt": "2026-12-09",
+    "body": {
+      "status": "full",
+      "reason": "已核对 Reddit 作者原页，从正文首段保存至作者结语。作者署名和链接随详情显示。"
+    },
+    "comments": {
+      "status": "partial",
+      "reason": "公开评论询问具体岗位，未见回复。"
+    },
+    "job": {
+      "status": "missing",
+      "reason": "原帖未提供岗位编号。待按公司、岗位原名、招聘批次及已知部门核对原始 JD。"
+    }
+  },
+  "I-20261209-037": {
+    "checkedAt": "2026-12-09",
+    "body": {
+      "status": "partial",
+      "reason": "已核对公开原页并录入少量原文，全文归档范围待核实。 本轮用本机浏览器回访，浏览器访问返回 HTTP 403。"
+    },
+    "comments": {
+      "status": "partial",
+      "reason": "仅核对访客可见页面，评论分页和楼中楼待回访。"
+    },
+    "job": {
+      "status": "missing",
+      "reason": "原帖未提供岗位编号。待按公司、岗位原名、招聘批次及已知部门核对原始 JD。"
+    }
+  },
+  "I-20261209-038": {
+    "checkedAt": "2026-12-09",
+    "body": {
+      "status": "full",
+      "reason": "使用本机浏览器访客页面显示的完整正文。已保留段落、题目顺序、链接和可见配图。"
+    },
+    "comments": {
+      "status": "partial",
+      "reason": "公开顶层评论询问是否手撕。"
+    },
+    "job": {
+      "status": "missing",
+      "reason": "原帖未提供岗位编号。待按公司、岗位原名、招聘批次及已知部门核对原始 JD。"
+    }
+  },
+  "I-20261209-039": {
+    "checkedAt": "2026-12-09",
+    "body": {
+      "status": "full",
+      "reason": "本机浏览器访问公开原页，保存当前完整正文与可见配图。"
+    },
+    "comments": {
+      "status": "partial",
+      "reason": "回源已核对正文，评论分页、楼中楼和作者补充待回访。"
+    },
+    "job": {
+      "status": "missing",
+      "reason": "原帖未明确招聘编号，按公司、岗位和招聘批次继续反查。"
+    }
+  },
+  "I-20261209-040": {
+    "checkedAt": "2026-12-09",
+    "body": {
+      "status": "full",
+      "reason": "本机浏览器访问公开原页，保存当前完整正文与可见配图。"
+    },
+    "comments": {
+      "status": "partial",
+      "reason": "回源已核对正文，评论分页、楼中楼和作者补充待回访。"
+    },
+    "job": {
+      "status": "missing",
+      "reason": "原帖未明确招聘编号，按公司、岗位和招聘批次继续反查。"
+    }
+  },
+  "I-20261209-041": {
+    "checkedAt": "2026-12-09",
+    "body": {
+      "status": "full",
+      "reason": "本机浏览器访问公开原页，保存当前完整正文与可见配图。"
+    },
+    "comments": {
+      "status": "partial",
+      "reason": "回源已核对正文，评论分页、楼中楼和作者补充待回访。"
+    },
+    "job": {
+      "status": "missing",
+      "reason": "原帖未明确招聘编号，按公司、岗位和招聘批次继续反查。"
+    }
+  },
+  "I-20261209-042": {
+    "checkedAt": "2026-12-09",
+    "body": {
+      "status": "full",
+      "reason": "本机浏览器访问公开原页，保存当前完整正文与可见配图。"
+    },
+    "comments": {
+      "status": "partial",
+      "reason": "回源已核对正文，评论分页、楼中楼和作者补充待回访。"
+    },
+    "job": {
+      "status": "missing",
+      "reason": "原帖未明确招聘编号，按公司、岗位和招聘批次继续反查。"
+    }
+  },
+  "I-20261209-043": {
+    "checkedAt": "2026-12-09",
+    "body": {
+      "status": "full",
+      "reason": "本机浏览器访问公开原页，保存当前完整正文与可见配图。"
+    },
+    "comments": {
+      "status": "partial",
+      "reason": "回源已核对正文，评论分页、楼中楼和作者补充待回访。"
+    },
+    "job": {
+      "status": "missing",
+      "reason": "原帖未明确招聘编号，按公司、岗位和招聘批次继续反查。"
+    }
+  },
+  "I-20261209-044": {
+    "checkedAt": "2026-12-09",
+    "body": {
+      "status": "full",
+      "reason": "本机浏览器访问公开原页，保存当前完整正文与可见配图。"
+    },
+    "comments": {
+      "status": "partial",
+      "reason": "回源已核对正文，评论分页、楼中楼和作者补充待回访。"
+    },
+    "job": {
+      "status": "missing",
+      "reason": "原帖未明确招聘编号，按公司、岗位和招聘批次继续反查。"
+    }
+  },
+  "I-20261209-045": {
+    "checkedAt": "2026-12-09",
+    "body": {
+      "status": "full",
+      "reason": "本机浏览器访问公开原页，保存当前完整正文与可见配图。"
+    },
+    "comments": {
+      "status": "partial",
+      "reason": "回源已核对正文，评论分页、楼中楼和作者补充待回访。"
+    },
+    "job": {
+      "status": "missing",
+      "reason": "原帖未明确招聘编号，按公司、岗位和招聘批次继续反查。"
+    }
+  },
+  "I-20261209-046": {
+    "checkedAt": "2026-12-09",
+    "body": {
+      "status": "full",
+      "reason": "本机浏览器访问公开原页，保存当前完整正文与可见配图。"
+    },
+    "comments": {
+      "status": "partial",
+      "reason": "回源已核对正文，评论分页、楼中楼和作者补充待回访。"
+    },
+    "job": {
+      "status": "missing",
+      "reason": "原帖未明确招聘编号，按公司、岗位和招聘批次继续反查。"
+    }
+  },
+  "I-20261209-047": {
+    "checkedAt": "2026-12-09",
+    "body": {
+      "status": "full",
+      "reason": "本机浏览器访问公开原页，保存当前完整正文与可见配图。"
+    },
+    "comments": {
+      "status": "partial",
+      "reason": "回源已核对正文，评论分页、楼中楼和作者补充待回访。"
+    },
+    "job": {
+      "status": "missing",
+      "reason": "原帖未明确招聘编号，按公司、岗位和招聘批次继续反查。"
+    }
+  },
+  "I-20261209-048": {
+    "checkedAt": "2026-12-09",
+    "body": {
+      "status": "full",
+      "reason": "本机浏览器访问公开原页，保存当前完整正文与可见配图。"
+    },
+    "comments": {
+      "status": "partial",
+      "reason": "回源已核对正文，评论分页、楼中楼和作者补充待回访。"
+    },
+    "job": {
+      "status": "missing",
+      "reason": "原帖未明确招聘编号，按公司、岗位和招聘批次继续反查。"
+    }
+  },
+  "I-20261209-049": {
+    "checkedAt": "2026-12-09",
+    "body": {
+      "status": "full",
+      "reason": "本机浏览器访问公开原页，保存当前完整正文与可见配图。"
+    },
+    "comments": {
+      "status": "partial",
+      "reason": "回源已核对正文，评论分页、楼中楼和作者补充待回访。"
+    },
+    "job": {
+      "status": "missing",
+      "reason": "原帖未明确招聘编号，按公司、岗位和招聘批次继续反查。"
+    }
+  },
+  "I-20261209-050": {
+    "checkedAt": "2026-12-09",
+    "body": {
+      "status": "full",
+      "reason": "本机浏览器访问公开原页，保存当前完整正文与可见配图。"
+    },
+    "comments": {
+      "status": "partial",
+      "reason": "回源已核对正文，评论分页、楼中楼和作者补充待回访。"
+    },
+    "job": {
+      "status": "missing",
+      "reason": "原帖未明确招聘编号，按公司、岗位和招聘批次继续反查。"
+    }
+  },
+  "I-20261209-051": {
+    "checkedAt": "2026-12-09",
+    "body": {
+      "status": "full",
+      "reason": "本机浏览器访问公开原页，保存当前完整正文与可见配图。"
+    },
+    "comments": {
+      "status": "partial",
+      "reason": "回源已核对正文，评论分页、楼中楼和作者补充待回访。"
+    },
+    "job": {
+      "status": "missing",
+      "reason": "原帖未明确招聘编号，按公司、岗位和招聘批次继续反查。"
+    }
+  },
+  "I-20261209-052": {
+    "checkedAt": "2026-12-09",
+    "body": {
+      "status": "full",
+      "reason": "本机浏览器访问公开原页，保存当前完整正文与可见配图。"
+    },
+    "comments": {
+      "status": "partial",
+      "reason": "回源已核对正文，评论分页、楼中楼和作者补充待回访。"
+    },
+    "job": {
+      "status": "missing",
+      "reason": "原帖未明确招聘编号，按公司、岗位和招聘批次继续反查。"
+    }
+  },
+  "I-20261209-053": {
+    "checkedAt": "2026-12-09",
+    "body": {
+      "status": "full",
+      "reason": "本机浏览器访问公开原页，保存当前完整正文与可见配图。"
+    },
+    "comments": {
+      "status": "partial",
+      "reason": "回源已核对正文，评论分页、楼中楼和作者补充待回访。"
+    },
+    "job": {
+      "status": "missing",
+      "reason": "原帖未明确招聘编号，按公司、岗位和招聘批次继续反查。"
+    }
+  },
+  "I-20261209-054": {
+    "checkedAt": "2026-12-09",
+    "body": {
+      "status": "full",
+      "reason": "本机浏览器访问公开原页，保存当前完整正文与可见配图。"
+    },
+    "comments": {
+      "status": "partial",
+      "reason": "回源已核对正文，评论分页、楼中楼和作者补充待回访。"
+    },
+    "job": {
+      "status": "missing",
+      "reason": "原帖未明确招聘编号，按公司、岗位和招聘批次继续反查。"
+    }
+  },
+  "I-20261209-055": {
+    "checkedAt": "2026-12-09",
+    "body": {
+      "status": "full",
+      "reason": "本机浏览器访问公开原页，保存当前完整正文与可见配图。"
+    },
+    "comments": {
+      "status": "partial",
+      "reason": "回源已核对正文，评论分页、楼中楼和作者补充待回访。"
+    },
+    "job": {
+      "status": "missing",
+      "reason": "原帖未明确招聘编号，按公司、岗位和招聘批次继续反查。"
+    }
+  },
+  "I-20261209-056": {
+    "checkedAt": "2026-12-09",
+    "body": {
+      "status": "partial",
+      "reason": "本机浏览器访问公开原页，已保存付费提示前可见的正文。"
+    },
+    "comments": {
+      "status": "partial",
+      "reason": "回源已核对正文，评论分页、楼中楼和作者补充待回访。"
+    },
+    "job": {
+      "status": "missing",
+      "reason": "原帖未明确招聘编号，按公司、岗位和招聘批次继续反查。"
+    }
+  },
+  "I-20261209-057": {
+    "checkedAt": "2026-12-09",
+    "body": {
+      "status": "full",
+      "reason": "本机浏览器访问公开原页，保存当前完整正文与可见配图。"
+    },
+    "comments": {
+      "status": "partial",
+      "reason": "回源已核对正文，评论分页、楼中楼和作者补充待回访。"
+    },
+    "job": {
+      "status": "missing",
+      "reason": "原帖未明确招聘编号，按公司、岗位和招聘批次继续反查。"
+    }
+  },
+  "I-20261209-058": {
+    "checkedAt": "2026-12-09",
+    "body": {
+      "status": "full",
+      "reason": "本机浏览器访问公开原页，保存当前完整正文与可见配图。"
+    },
+    "comments": {
+      "status": "partial",
+      "reason": "回源已核对正文，评论分页、楼中楼和作者补充待回访。"
+    },
+    "job": {
+      "status": "missing",
+      "reason": "原帖未明确招聘编号，按公司、岗位和招聘批次继续反查。"
+    }
+  },
+  "I-20261209-059": {
+    "checkedAt": "2026-12-09",
+    "body": {
+      "status": "full",
+      "reason": "本机浏览器访问公开原页，保存当前完整正文与可见配图。"
+    },
+    "comments": {
+      "status": "partial",
+      "reason": "回源已核对正文，评论分页、楼中楼和作者补充待回访。"
+    },
+    "job": {
+      "status": "missing",
+      "reason": "原帖未明确招聘编号，按公司、岗位和招聘批次继续反查。"
+    }
+  },
+  "I-20261209-060": {
+    "checkedAt": "2026-12-09",
+    "body": {
+      "status": "full",
+      "reason": "本机浏览器访问公开原页，保存当前完整正文与可见配图。"
+    },
+    "comments": {
+      "status": "partial",
+      "reason": "回源已核对正文，评论分页、楼中楼和作者补充待回访。"
+    },
+    "job": {
+      "status": "missing",
+      "reason": "原帖未明确招聘编号，按公司、岗位和招聘批次继续反查。"
+    }
+  },
+  "I-20261209-061": {
+    "checkedAt": "2026-12-09",
+    "body": {
+      "status": "full",
+      "reason": "本机浏览器访问公开原页，保存当前完整正文与可见配图。"
+    },
+    "comments": {
+      "status": "partial",
+      "reason": "回源已核对正文，评论分页、楼中楼和作者补充待回访。"
+    },
+    "job": {
+      "status": "missing",
+      "reason": "原帖未明确招聘编号，按公司、岗位和招聘批次继续反查。"
+    }
+  },
+  "I-20261209-062": {
+    "checkedAt": "2026-12-09",
+    "body": {
+      "status": "full",
+      "reason": "本机浏览器访问公开原页，保存当前完整正文与可见配图。"
+    },
+    "comments": {
+      "status": "partial",
+      "reason": "回源已核对正文，评论分页、楼中楼和作者补充待回访。"
+    },
+    "job": {
+      "status": "missing",
+      "reason": "原帖未明确招聘编号，按公司、岗位和招聘批次继续反查。"
+    }
+  },
+  "I-20261209-063": {
+    "checkedAt": "2026-12-09",
+    "body": {
+      "status": "full",
+      "reason": "本机浏览器访问公开原页，保存当前完整正文与可见配图。"
+    },
+    "comments": {
+      "status": "partial",
+      "reason": "回源已核对正文，评论分页、楼中楼和作者补充待回访。"
+    },
+    "job": {
+      "status": "missing",
+      "reason": "原帖未明确招聘编号，按公司、岗位和招聘批次继续反查。"
+    }
+  },
+  "I-20261209-064": {
+    "checkedAt": "2026-12-09",
+    "body": {
+      "status": "full",
+      "reason": "本机浏览器访问公开原页，保存当前完整正文与可见配图。"
+    },
+    "comments": {
+      "status": "partial",
+      "reason": "回源已核对正文，评论分页、楼中楼和作者补充待回访。"
+    },
+    "job": {
+      "status": "missing",
+      "reason": "原帖未明确招聘编号，按公司、岗位和招聘批次继续反查。"
+    }
+  },
+  "I-20261209-065": {
+    "checkedAt": "2026-12-09",
+    "body": {
+      "status": "full",
+      "reason": "本机浏览器访问公开原页，保存当前完整正文与可见配图。"
+    },
+    "comments": {
+      "status": "partial",
+      "reason": "回源已核对正文，评论分页、楼中楼和作者补充待回访。"
+    },
+    "job": {
+      "status": "missing",
+      "reason": "原帖未明确招聘编号，按公司、岗位和招聘批次继续反查。"
+    }
+  }
+}

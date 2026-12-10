@@ -1,0 +1,25 @@
+{
+  "comments": [],
+  "company": "滴滴",
+  "content": "社招 大模型推理岗\n\n自我介绍。  \n提问简历上的内容。\n\n面试官拷打：  \n1\\. 模型量化之后发现精度损失比较大，怎么发现问题并解决。  \n2\\. 用cuda实现一个元素级乘法时有什么优化手段。  \n3\\. GPU的架构是什么样的。介绍下GPU的存储架构。  \n4\\. 还了解过其他什么量化的优化手段。\n\n手撕代码  \n给你一个矩阵，要求你找到数值为0的元素，将它同行和同列的元素均置为0，要求空间复杂度O(1)\n\n反问环节。  \n模型部署在什么平台，现在团队多少人，base哪里，面试有多少轮。",
+  "contentStatus": "full",
+  "grade": "A",
+  "id": "I-20261209-024",
+  "images": [],
+  "interviewDate": null,
+  "jobMatch": null,
+  "publishedAt": "2025-12-23",
+  "recruitmentGroup": "社招",
+  "recruitmentType": "社会招聘",
+  "role": "大模型推理岗",
+  "rounds": [
+    "未明确"
+  ],
+  "source": {
+    "attribution": "唐不苦12138",
+    "id": "S-20261209-070",
+    "platform": "牛客网",
+    "url": "https://www.nowcoder.com/feed/main/detail/6702aa70119b4250bafd59f112f1fbfd"
+  },
+  "title": "滴滴面经"
+}

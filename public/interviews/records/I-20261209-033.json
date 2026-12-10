@@ -1,0 +1,25 @@
+{
+  "comments": [],
+  "company": "网易",
+  "content": "1️⃣一面  \n时间：9.12 时长：1h  \ncode：统计岛屿数量、最大岛屿面积，DFS方法解了然后介绍实习项目，面试官非常耐心地听，没有打断  \n八股  \n1.bert和gpt的区别？（从模型架构、训练方式、使用场景方面回答的）  \n2.训练/微调一个LLM的流程？  \n3.实习时用的 megatron 框架吗，对分布式训练框架了解多少？（回答了deepspeed和megatron区别，以及几种并行方式，以及deepspeed的三种zero）  \n4.了解强化学习吗，跟SFT有什么区别？  \n5.反问：业务，对岗位的期望  \n💣评价：有点紧张，算法题有一个小失误没注意到  \n2️⃣二面  \n时间：9.14 时长：1h  \n八股  \n1.写一下 attention 公式（代码实现了下）  \n2.训练时为什么要mask，推理时也需要吗？两处有什么区别？推理时的sequence length和训练时一样吗  \n3.transformer和传统seq2seq模型有什么区别？  \n4.计算attention时为什么要除以d\\_k，这个d\\_k的含义是？  \n5.attention计算时还有哪些scale处理？  \n6.attention中softmax函数作用、公式、为什么有减去最大值的处理？换个函数还能这样处理吗？  \n7.解释数值上溢、下溢问题  \n8.讲一下prompt书写的经验，如何判断prompt是否达标，如何改进prompt  \n9.讲一下SFT，会对哪部分计算loss？为什么？  \n10.讲一下deepspeed  \n11.训练用一个7b模型要占用多少显存？不同zero阶段能够节省多少显存？  \n12.训练模型时用了几张卡，有遇到什么异常中断问题吗？  \n反问： 在乎候选人什么能力？对面试表现有哪些改进意见？  \n💣评价： 基础不够扎实，网上有的知识都能回答上来，在同龄人里算比较优秀，欠缺一些多机多卡实践经验。  \n[#大模型面经#](<https://www.nowcoder.com/creation/subject/8603768d1f224b6bbaa48c6b32880a1a>) [#大模型#](<https://www.nowcoder.com/creation/subject/44e9bd2ee1e24b4baea176694f43d7e4>)",
+  "contentStatus": "full",
+  "grade": "A",
+  "id": "I-20261209-033",
+  "images": [],
+  "interviewDate": null,
+  "jobMatch": null,
+  "publishedAt": "2025-05-28",
+  "recruitmentGroup": "未明确",
+  "recruitmentType": "未明确",
+  "role": "大模型算法岗",
+  "rounds": [
+    "技术一面"
+  ],
+  "source": {
+    "attribution": "算法打工人阿旺",
+    "id": "S-20261209-079",
+    "platform": "牛客网",
+    "url": "https://www.nowcoder.com/feed/main/detail/0549ef23db0845dfb86d48bb6a7c239c"
+  },
+  "title": "强度拉满:网易大模型算法岗"
+}

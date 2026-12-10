@@ -1,0 +1,25 @@
+{
+  "comments": [],
+  "company": "MiniMax",
+  "content": "发一下问题给大家参考，攒攒人品！有面试过同岗的朋友欢迎评论区交流  \n项目深挖  \n1\\. 请介绍你的实习项目和研究工作\n\n理论基础  \n2\\. SFT 和 RLHF 的训练目标在本质上有何不同？为什么大多数模型做完 SFT 之后还要再经过 RLHF 阶段？  \n3\\. MoE 模型中路由模块是怎样决定将 token 分配给哪些专家的？什么原因会导致专家之间的负载出现严重不均？  \n4\\. 当部分专家的利用率明显偏低时，可以通过哪些手段改进路由策略来提高利用率？  \n5\\. 请介绍你比较熟悉的大模型架构，并从注意力计算、训练方法和推理效率等维度分析它们之间的主要差异  \n6\\. PPO 在 RLHF 框架中优化的核心目标是什么？请写出其目标函数并对其中每一项进行解释  \n7\\. MoE 架构在模型参数量不断增长的背景下，为何仍能维持相对较高的训练效率？\n\n现场编程  \n8\\. 给定 K 个已排序的数组，求它们合并后的中位数",
+  "contentStatus": "full",
+  "grade": "A",
+  "id": "I-20261209-026",
+  "images": [],
+  "interviewDate": null,
+  "jobMatch": null,
+  "publishedAt": "2026-05-02",
+  "recruitmentGroup": "实习",
+  "recruitmentType": "实习（批次未明确）",
+  "role": "AI Infra 实习",
+  "rounds": [
+    "技术一面"
+  ],
+  "source": {
+    "attribution": "面试从容应对",
+    "id": "S-20261209-072",
+    "platform": "牛客网",
+    "url": "https://www.nowcoder.com/feed/main/detail/ff084c02ff334a15bffa1be34d78123e"
+  },
+  "title": "MiniMax AI Infra实习一面"
+}

@@ -1,0 +1,25 @@
+{
+  "comments": [],
+  "company": "华为",
+  "content": "底层原理追到底。面试官是算子优化专家，问你用的技术但更关心\"为什么\"，答出来一个点立刻往下挖一层。\n\n#### 模型部署与推理优化\n\n1. ONNX 转 RKNN 的过程中，通常会做哪些图优化？——请列举至少三种具体的图优化类型。你说的\"算子融合\"具体是哪几种算子的融合？融合前后的计算量变化是多少？\n2. 如何判断一个算子是带宽瓶颈还是计算瓶颈？——Roofline 模型是什么？算术强度怎么算？如果一个算子的算术强度是 0.5 FLOP/Byte，它属于什么瓶颈？\n3. CUDA Graph 适合什么场景？——动态输入（如动态 batch、动态序列长度）下怎么用 CUDA Graph？如果输入形状变化频繁，用了 CUDA Graph 反而会更慢吗？为什么？\n4. Transformer 推理中，KV Cache 的显存占用怎么估算？——如果 batch size 从 1 增加到 32，序列长度从 512 增加到 2048，KV Cache 显存会怎么变化？瓶颈在哪里？\n5. FlashAttention 的原理是什么？——它为什么能减少 HBM 访问？FlashAttention-2 相比 FlashAttention 做了哪些改进？FlashAttention-3 呢？\n6. vLLM 的 PagedAttention 是怎么实现的？——它和传统的 KV Cache 管理方式有什么区别？如果遇到内存泄漏，你怎么定位？从哪些方向排查？\n\n#### GPU 体系结构与并行计算\n\n7. GPU",
+  "contentStatus": "partial",
+  "grade": "A",
+  "id": "I-20261209-020",
+  "images": [],
+  "interviewDate": null,
+  "jobMatch": null,
+  "publishedAt": "2026-09-08",
+  "recruitmentGroup": "社招",
+  "recruitmentType": "社会招聘",
+  "role": "AI Infra / 大模型部署优化岗",
+  "rounds": [
+    "技术一面"
+  ],
+  "source": {
+    "attribution": "AIGC小白入门记",
+    "id": "S-20261209-066",
+    "platform": "牛客网",
+    "url": "https://www.nowcoder.com/discuss/926970667176587264"
+  },
+  "title": "华为——AI Infra / 大模型部署优化岗 社招一面"
+}

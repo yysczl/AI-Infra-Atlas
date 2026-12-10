@@ -1,0 +1,25 @@
+{
+  "comments": [],
+  "company": "腾讯",
+  "content": "攒攒人品！有面试过同岗的朋友欢迎评论区交流  \n1\\. 聊项目  \n2\\. 聊一下chunk prefill，他是为了解决什么问题而提出的  \n3\\. 说一下reduce-scatter和all-to-all通信  \n4\\. 怎么减少launch kernel overhead  \n5\\. cuda编程中bank conflict是什么，怎么解决？  \n6\\. 场景题：一个大集群中有节点内有nvlink，节点间部分机器有rdma，怎么去设计你的分布式推理方案  \n代码题：k个一组翻转链表",
+  "contentStatus": "full",
+  "grade": "A",
+  "id": "I-20261209-023",
+  "images": [],
+  "interviewDate": null,
+  "jobMatch": null,
+  "publishedAt": "2026-03-15",
+  "recruitmentGroup": "实习",
+  "recruitmentType": "实习（批次未明确）",
+  "role": "AI Infra",
+  "rounds": [
+    "技术一面"
+  ],
+  "source": {
+    "attribution": "DecIus",
+    "id": "S-20261209-069",
+    "platform": "牛客网",
+    "url": "https://www.nowcoder.com/feed/main/detail/79f0a345a13a466a831a9ae5104f0c03"
+  },
+  "title": "鹅厂实习一面 Ai infra"
+}

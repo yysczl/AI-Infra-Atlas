@@ -1,0 +1,12 @@
+{
+  "id": "I-20261209-036",
+  "sourceId": "S-20261209-082",
+  "title": "My NVIDIA Onsite Interview Experience September 2026",
+  "scope": "partial",
+  "content": "> We clarified the requirements first and then worked through the design, with a big part of the discussion ending up around consistency vs. availability and why I'd choose one trade-off over another. It actually became pretty interesting once I stopped rushing.\n\n> We then got into GPU architecture, parallel computing, and some hardware-software interaction. I was comfortable with most of the higher-level discussion, but a couple of follow-ups went into areas I honestly hadn't touched in a while. For one of them, I just didn't know the answer. I knew the big concepts, just underestimated how deep they'd drill once you say you understand them.",
+  "images": [],
+  "comments": [],
+  "collectedAt": "2026-12-09T21:39:31+08:00",
+  "updatedAt": "2026-12-09T21:39:31+08:00",
+  "archiveBasis": "可公开浏览的自述，摘取关于系统设计与 GPU 的选段供本地学习，保留署名及链接。"
+}

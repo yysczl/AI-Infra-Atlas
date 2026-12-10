@@ -1,0 +1,25 @@
+{
+  "comments": [],
+  "company": "文远知行",
+  "content": "攒攒人品！有面试过同岗的朋友欢迎评论区交流  \n1、手撕  \n算法：买糖果（每种糖果的价格随购买数量在两个数切换，有 n 种糖果，求 m 元最多能买多少颗）  \ncuda：softmax  \n2、八股：  \n1.项目中的算子改写详情  \n2.c++：内存管理的方法有哪些：只想到 malloc、new  \n3.malloc 和 new 的区别：省略一个构造函数  \n4.pinned memory  \n5.cuda 优化方法",
+  "contentStatus": "full",
+  "grade": "A",
+  "id": "I-20261209-061",
+  "images": [],
+  "interviewDate": null,
+  "jobMatch": null,
+  "publishedAt": "2026-05-01",
+  "recruitmentGroup": "实习",
+  "recruitmentType": "暑期实习",
+  "role": "AI Infra",
+  "rounds": [
+    "技术一面"
+  ],
+  "source": {
+    "attribution": "冰薄荷狂想",
+    "id": "S-20261209-088",
+    "platform": "牛客网",
+    "url": "https://www.nowcoder.com/feed/main/detail/cc35269c89d645c3a510c22504355ce0"
+  },
+  "title": "文远知行暑期-AI infra 一面分享"
+}

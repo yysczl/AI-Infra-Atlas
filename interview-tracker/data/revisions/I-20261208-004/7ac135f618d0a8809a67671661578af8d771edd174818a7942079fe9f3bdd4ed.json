@@ -1,0 +1,11 @@
+{
+  "id": "I-20261208-004",
+  "sourceId": "S-20261208-004",
+  "title": "腾讯混元AI Infra二面",
+  "scope": "partial",
+  "content": "4. 讲解Cache-aware推理路由方案，针对线上热点实例负载不均问题，说明cache score、load score双维度评估策略的设计思路。",
+  "images": [],
+  "comments": [],
+  "collectedAt": "2026-12-09",
+  "updatedAt": "2026-12-09"
+}

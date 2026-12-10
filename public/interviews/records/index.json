@@ -1,7 +1,275 @@
 [
   {
+    "company": "Baseten",
+    "contentStatus": "partial",
+    "id": "I-20261208-014",
+    "interviewDate": "2026-12-02",
+    "publishedAt": null,
+    "recruitmentGroup": "社招",
+    "recruitmentType": "社会招聘",
+    "role": "AI Research Scientist • Senior-Level",
+    "rounds": [
+      "其他"
+    ],
+    "title": "AI Research Scientist • Senior-Level"
+  },
+  {
+    "company": "字节跳动",
+    "contentStatus": "full",
+    "id": "I-20261209-001",
+    "interviewDate": null,
+    "publishedAt": "2026-11-27",
+    "recruitmentGroup": "校招",
+    "recruitmentType": "秋季招聘",
+    "role": "后端（AI 算力 Infra）",
+    "rounds": [
+      "技术一面"
+    ],
+    "title": "秋招-字节ai算力infra-后端-一面2026.9"
+  },
+  {
+    "company": "MiniMax",
+    "contentStatus": "partial",
+    "id": "I-20261209-013",
+    "interviewDate": "2026-11-27",
+    "publishedAt": "2026-11-28",
+    "recruitmentGroup": "未明确",
+    "recruitmentType": "未明确",
+    "role": "大模型算法",
+    "rounds": [
+      "技术二面"
+    ],
+    "title": "Minimax大模型算法二面11.27"
+  },
+  {
+    "company": "阿里巴巴",
+    "contentStatus": "full",
+    "id": "I-20261209-030",
+    "interviewDate": null,
+    "publishedAt": "2026-11-27",
+    "recruitmentGroup": "校招",
+    "recruitmentType": "秋季招聘",
+    "role": "后端开发/agent开发",
+    "rounds": [
+      "技术一面"
+    ],
+    "title": "秋招 阿里集团 后端开发/agent开发 一面 面经"
+  },
+  {
+    "company": "未明确",
+    "contentStatus": "full",
+    "id": "I-20261209-063",
+    "interviewDate": null,
+    "publishedAt": "2026-11-25",
+    "recruitmentGroup": "校招",
+    "recruitmentType": "秋季招聘",
+    "role": "AI Infra 秋招复盘",
+    "rounds": [
+      "未明确"
+    ],
+    "title": "我的秋招：AI Infra 碎碎念"
+  },
+  {
+    "company": "NVIDIA",
+    "contentStatus": "partial",
+    "id": "I-20261208-007",
+    "interviewDate": "2026-11-24",
+    "publishedAt": null,
+    "recruitmentGroup": "社招",
+    "recruitmentType": "社会招聘",
+    "role": "Machine Learning Engineer • Senior-Level",
+    "rounds": [
+      "主管面",
+      "其他"
+    ],
+    "title": "Machine Learning Engineer • Senior-Level"
+  },
+  {
+    "company": "海光信息",
+    "contentStatus": "full",
+    "id": "I-20261209-022",
+    "interviewDate": null,
+    "publishedAt": "2026-11-22",
+    "recruitmentGroup": "校招",
+    "recruitmentType": "秋季招聘",
+    "role": "GPU 软件研发工程师",
+    "rounds": [
+      "技术一面"
+    ],
+    "title": "（海光信息）双非硕秋招实录！目前斩获 6份嵌入式开发 offer，面经连载中"
+  },
+  {
+    "company": "科大讯飞",
+    "contentStatus": "full",
+    "id": "I-20261208-013",
+    "interviewDate": "2026-11-19",
+    "publishedAt": "2026-11-19",
+    "recruitmentGroup": "校招",
+    "recruitmentType": "秋季招聘",
+    "role": "算子（原帖标题用语）",
+    "rounds": [
+      "技术一面"
+    ],
+    "title": "1119 科大讯飞一面（算子）"
+  },
+  {
+    "company": "MiniMax",
+    "contentStatus": "full",
+    "id": "I-20261209-039",
+    "interviewDate": null,
+    "publishedAt": "2026-11-18",
+    "recruitmentGroup": "实习",
+    "recruitmentType": "实习（批次未明确）",
+    "role": "AI Infra 平台研发",
+    "rounds": [
+      "技术二面"
+    ],
+    "title": "minimax ai infra平台研发二面"
+  },
+  {
+    "company": "MiniMax",
+    "contentStatus": "full",
+    "id": "I-20261209-044",
+    "interviewDate": null,
+    "publishedAt": "2026-11-18",
+    "recruitmentGroup": "实习",
+    "recruitmentType": "实习（批次未明确）",
+    "role": "AI Infra 平台研发",
+    "rounds": [
+      "技术一面"
+    ],
+    "title": "minimax ai infra平台研发 一面"
+  },
+  {
+    "company": "拼多多",
+    "contentStatus": "full",
+    "id": "I-20261209-047",
+    "interviewDate": null,
+    "publishedAt": "2026-11-12",
+    "recruitmentGroup": "未明确",
+    "recruitmentType": "未明确",
+    "role": "AI Infra",
+    "rounds": [
+      "未明确"
+    ],
+    "title": "拼多多技术面面经 AI infra"
+  },
+  {
+    "company": "快手",
+    "contentStatus": "full",
+    "id": "I-20261209-053",
+    "interviewDate": null,
+    "publishedAt": "2026-11-11",
+    "recruitmentGroup": "实习",
+    "recruitmentType": "实习（批次未明确）",
+    "role": "AI Infra",
+    "rounds": [
+      "技术一面"
+    ],
+    "title": "四非28也是能面上大厂ai infra了？？"
+  },
+  {
     "company": "腾讯",
-    "contentStatus": "link",
+    "contentStatus": "full",
+    "id": "I-20261209-046",
+    "interviewDate": null,
+    "publishedAt": "2026-11-09",
+    "recruitmentGroup": "未明确",
+    "recruitmentType": "未明确",
+    "role": "AI Infra",
+    "rounds": [
+      "技术一面"
+    ],
+    "title": "腾讯混元AI Infra部门一面面经"
+  },
+  {
+    "company": "小鹏汽车",
+    "contentStatus": "full",
+    "id": "I-20261209-055",
+    "interviewDate": null,
+    "publishedAt": "2026-10-30",
+    "recruitmentGroup": "校招",
+    "recruitmentType": "校园招聘",
+    "role": "深度学习平台研发工程师",
+    "rounds": [
+      "未明确"
+    ],
+    "title": "27届校招面经：小鹏集团 - 深度学习平台研发工程师（含Coding）"
+  },
+  {
+    "company": "拼多多",
+    "contentStatus": "full",
+    "id": "I-20261209-040",
+    "interviewDate": null,
+    "publishedAt": "2026-10-28",
+    "recruitmentGroup": "校招",
+    "recruitmentType": "提前批",
+    "role": "AI Infra",
+    "rounds": [
+      "技术一面"
+    ],
+    "title": "pdd 提前批 AI Infra一面 凉经（一个月前）"
+  },
+  {
+    "company": "未明确",
+    "contentStatus": "full",
+    "id": "I-20261209-041",
+    "interviewDate": null,
+    "publishedAt": "2026-10-28",
+    "recruitmentGroup": "未明确",
+    "recruitmentType": "未明确",
+    "role": "AI Infra",
+    "rounds": [
+      "技术一面"
+    ],
+    "title": "ai infra一面"
+  },
+  {
+    "company": "科大讯飞",
+    "contentStatus": "full",
+    "id": "I-20261208-003",
+    "interviewDate": "2026-10-26",
+    "publishedAt": "2026-10-26",
+    "recruitmentGroup": "校招",
+    "recruitmentType": "秋季招聘",
+    "role": "AI研究算法工程师 - 大模型推理 Infra 方向",
+    "rounds": [
+      "技术一面"
+    ],
+    "title": "10.26 科大讯飞 推理工程部 AI Infra 一面"
+  },
+  {
+    "company": "理想汽车",
+    "contentStatus": "partial",
+    "id": "I-20261209-056",
+    "interviewDate": null,
+    "publishedAt": "2026-10-24",
+    "recruitmentGroup": "未明确",
+    "recruitmentType": "未明确",
+    "role": "算子",
+    "rounds": [
+      "技术一面"
+    ],
+    "title": "理想 算子 一面复盘"
+  },
+  {
+    "company": "华为",
+    "contentStatus": "full",
+    "id": "I-20261209-012",
+    "interviewDate": null,
+    "publishedAt": "2026-10-19",
+    "recruitmentGroup": "校招",
+    "recruitmentType": "秋季招聘",
+    "role": "AI Infra",
+    "rounds": [
+      "技术二面",
+      "主管面"
+    ],
+    "title": "华为 线下二面+主管面"
+  },
+  {
+    "company": "腾讯",
+    "contentStatus": "full",
     "id": "I-20261208-004",
     "interviewDate": null,
     "publishedAt": "2026-10-15",
@@ -14,8 +282,22 @@
     "title": "腾讯混元AI Infra二面"
   },
   {
+    "company": "摩尔线程",
+    "contentStatus": "full",
+    "id": "I-20261209-021",
+    "interviewDate": "2026-10-15",
+    "publishedAt": "2026-10-15",
+    "recruitmentGroup": "校招",
+    "recruitmentType": "秋季招聘",
+    "role": "AI 算子库及高性能计算工程师",
+    "rounds": [
+      "技术一面"
+    ],
+    "title": "1015 摩尔线程一面（AI 算子库及高性能计算工程师）"
+  },
+  {
     "company": "思朗科技",
-    "contentStatus": "link",
+    "contentStatus": "full",
     "id": "I-20261208-001",
     "interviewDate": "2026-10-14",
     "publishedAt": "2026-10-16",
@@ -28,8 +310,363 @@
     "title": "10月第一面|思朗科技"
   },
   {
+    "company": "阿里巴巴",
+    "contentStatus": "full",
+    "id": "I-20261209-060",
+    "interviewDate": "2026-10-14",
+    "publishedAt": "2026-10-16",
+    "recruitmentGroup": "未明确",
+    "recruitmentType": "未明确",
+    "role": "AI-Infra",
+    "rounds": [
+      "技术一面"
+    ],
+    "title": "阿里云面试"
+  },
+  {
+    "company": "拼多多",
+    "contentStatus": "full",
+    "id": "I-20261209-002",
+    "interviewDate": null,
+    "publishedAt": "2026-10-13",
+    "recruitmentGroup": "未明确",
+    "recruitmentType": "未明确",
+    "role": "Infra",
+    "rounds": [
+      "技术一面",
+      "技术二面"
+    ],
+    "title": "PDD Infra二面凉经"
+  },
+  {
+    "company": "苏州睿芯",
+    "contentStatus": "full",
+    "id": "I-20261209-065",
+    "interviewDate": "2026-10-09",
+    "publishedAt": "2026-10-09",
+    "recruitmentGroup": "校招",
+    "recruitmentType": "秋季招聘",
+    "role": "算子开发工程师",
+    "rounds": [
+      "技术一面"
+    ],
+    "title": "1009 苏州睿芯一面（算子开发）"
+  },
+  {
+    "company": "滴滴",
+    "contentStatus": "full",
+    "id": "I-20261208-005",
+    "interviewDate": null,
+    "publishedAt": "2026-10-01",
+    "recruitmentGroup": "未明确",
+    "recruitmentType": "未明确",
+    "role": "AI Infra 算法岗",
+    "rounds": [
+      "技术一面",
+      "技术二面"
+    ],
+    "title": "滴滴AI Infra 算法岗一二面面经"
+  },
+  {
+    "company": "中兴",
+    "contentStatus": "full",
+    "id": "I-20261208-012",
+    "interviewDate": "2026-09-25",
+    "publishedAt": "2026-11-05",
+    "recruitmentGroup": "校招",
+    "recruitmentType": "秋季招聘",
+    "role": "GPU算子开发",
+    "rounds": [
+      "其他"
+    ],
+    "title": "中兴GPU算子开发 面经"
+  },
+  {
+    "company": "阿里巴巴",
+    "contentStatus": "full",
+    "id": "I-20261209-038",
+    "interviewDate": null,
+    "publishedAt": "2026-09-18",
+    "recruitmentGroup": "未明确",
+    "recruitmentType": "未明确",
+    "role": "AI Infra",
+    "rounds": [
+      "技术二面"
+    ],
+    "title": "阿里AI Infra 二面 面经"
+  },
+  {
+    "company": "字节跳动",
+    "contentStatus": "full",
+    "id": "I-20261209-058",
+    "interviewDate": null,
+    "publishedAt": "2026-09-17",
+    "recruitmentGroup": "校招",
+    "recruitmentType": "秋季招聘",
+    "role": "AI Agent 研发工程师",
+    "rounds": [
+      "未明确"
+    ],
+    "title": "字节跳动 AI Agent研发工程师｜AI算力基础设施 27秋招面经"
+  },
+  {
+    "company": "字节跳动",
+    "contentStatus": "partial",
+    "id": "I-20261208-010",
+    "interviewDate": null,
+    "publishedAt": "2026-09-14",
+    "recruitmentGroup": "校招",
+    "recruitmentType": "校园招聘",
+    "role": "AI Infra / 大模型部署",
+    "rounds": [
+      "技术一面"
+    ],
+    "title": "字节跳动——AI Infra / 大模型部署 校招一面"
+  },
+  {
+    "company": "阿里巴巴",
+    "contentStatus": "full",
+    "id": "I-20261209-027",
+    "interviewDate": "2026-09-14",
+    "publishedAt": "2026-09-14",
+    "recruitmentGroup": "校招",
+    "recruitmentType": "秋季招聘",
+    "role": "AI 大模型推理性能优化与加速",
+    "rounds": [
+      "技术一面"
+    ],
+    "title": "0914 阿里云一面（AI Infra）"
+  },
+  {
+    "company": "字节跳动",
+    "contentStatus": "full",
+    "id": "I-20261209-042",
+    "interviewDate": "2026-09-14",
+    "publishedAt": "2026-09-14",
+    "recruitmentGroup": "校招",
+    "recruitmentType": "秋季招聘",
+    "role": "后端工程师（AI Infra）",
+    "rounds": [
+      "技术一面"
+    ],
+    "title": "0914 字节跳动一面 （AI Infra）"
+  },
+  {
+    "company": "华为",
+    "contentStatus": "partial",
+    "id": "I-20261209-020",
+    "interviewDate": null,
+    "publishedAt": "2026-09-08",
+    "recruitmentGroup": "社招",
+    "recruitmentType": "社会招聘",
+    "role": "AI Infra / 大模型部署优化岗",
+    "rounds": [
+      "技术一面"
+    ],
+    "title": "华为——AI Infra / 大模型部署优化岗 社招一面"
+  },
+  {
+    "company": "未明确",
+    "contentStatus": "partial",
+    "id": "I-20261209-037",
+    "interviewDate": null,
+    "publishedAt": "2026-09-07",
+    "recruitmentGroup": "社招",
+    "recruitmentType": "社会招聘",
+    "role": "LLM Inference / Serving / ML Systems",
+    "rounds": [
+      "未明确"
+    ],
+    "title": "赛博土木LLM Inference Role面试总结"
+  },
+  {
+    "company": "曦望",
+    "contentStatus": "full",
+    "id": "I-20261208-006",
+    "interviewDate": "2026-09-02",
+    "publishedAt": "2026-10-12",
+    "recruitmentGroup": "校招",
+    "recruitmentType": "秋季招聘",
+    "role": "AI 编译器开发工程师",
+    "rounds": [
+      "技术一面"
+    ],
+    "title": "曦望 AI 编译器开发工程师"
+  },
+  {
+    "company": "沐曦",
+    "contentStatus": "full",
+    "id": "I-20261209-005",
+    "interviewDate": "2026-09-02",
+    "publishedAt": "2026-09-02",
+    "recruitmentGroup": "校招",
+    "recruitmentType": "秋季招聘",
+    "role": "AI 工程师",
+    "rounds": [
+      "笔试",
+      "技术一面",
+      "技术二面"
+    ],
+    "title": "沐曦 AI 工程师笔试 + 一面"
+  },
+  {
     "company": "寒武纪",
-    "contentStatus": "link",
+    "contentStatus": "full",
+    "id": "I-20261209-054",
+    "interviewDate": "2026-08-24",
+    "publishedAt": "2026-09-12",
+    "recruitmentGroup": "校招",
+    "recruitmentType": "秋季招聘",
+    "role": "AI应用开发",
+    "rounds": [
+      "技术一面",
+      "技术二面"
+    ],
+    "title": "寒武纪AI应用开发一面&二面"
+  },
+  {
+    "company": "阿里巴巴",
+    "contentStatus": "full",
+    "id": "I-20261209-025",
+    "interviewDate": "2026-08-23",
+    "publishedAt": "2026-08-23",
+    "recruitmentGroup": "校招",
+    "recruitmentType": "秋季招聘",
+    "role": "AI Infra，政企业务，偏工程",
+    "rounds": [
+      "技术一面"
+    ],
+    "title": "阿里云 AI Infer 一面"
+  },
+  {
+    "company": "百度",
+    "contentStatus": "full",
+    "id": "I-20261209-045",
+    "interviewDate": "2026-08-12",
+    "publishedAt": "2026-08-13",
+    "recruitmentGroup": "校招",
+    "recruitmentType": "提前批",
+    "role": "AI Infra",
+    "rounds": [
+      "技术一面"
+    ],
+    "title": "百度AI Infra提前批一面面经"
+  },
+  {
+    "company": "华为",
+    "contentStatus": "full",
+    "id": "I-20261209-003",
+    "interviewDate": null,
+    "publishedAt": "2026-06-25",
+    "recruitmentGroup": "实习",
+    "recruitmentType": "暑期实习",
+    "role": "AI 算子开发",
+    "rounds": [
+      "技术一面"
+    ],
+    "title": "华为海思-图灵业务部 ai-infra"
+  },
+  {
+    "company": "MiniMax",
+    "contentStatus": "full",
+    "id": "I-20261209-031",
+    "interviewDate": null,
+    "publishedAt": "2026-05-06",
+    "recruitmentGroup": "未明确",
+    "recruitmentType": "未明确",
+    "role": "大模型算法",
+    "rounds": [
+      "未明确"
+    ],
+    "title": "Minimax大模型算法面经分享-攒人品"
+  },
+  {
+    "company": "寒武纪",
+    "contentStatus": "full",
+    "id": "I-20261208-011",
+    "interviewDate": null,
+    "publishedAt": "2026-05-02",
+    "recruitmentGroup": "实习",
+    "recruitmentType": "日常实习",
+    "role": "AI infra 日常实习",
+    "rounds": [
+      "未明确"
+    ],
+    "title": "寒武纪AI infra 日常实习面经分享"
+  },
+  {
+    "company": "MiniMax",
+    "contentStatus": "full",
+    "id": "I-20261209-026",
+    "interviewDate": null,
+    "publishedAt": "2026-05-02",
+    "recruitmentGroup": "实习",
+    "recruitmentType": "实习（批次未明确）",
+    "role": "AI Infra 实习",
+    "rounds": [
+      "技术一面"
+    ],
+    "title": "MiniMax AI Infra实习一面"
+  },
+  {
+    "company": "寒武纪",
+    "contentStatus": "full",
+    "id": "I-20261209-052",
+    "interviewDate": null,
+    "publishedAt": "2026-05-02",
+    "recruitmentGroup": "实习",
+    "recruitmentType": "日常实习",
+    "role": "AI Infra 实习",
+    "rounds": [
+      "技术一面"
+    ],
+    "title": "27日常实习寒武纪 AI infra一面"
+  },
+  {
+    "company": "三星",
+    "contentStatus": "full",
+    "id": "I-20261209-051",
+    "interviewDate": null,
+    "publishedAt": "2026-05-01",
+    "recruitmentGroup": "实习",
+    "recruitmentType": "实习（批次未明确）",
+    "role": "AI Infra 实习",
+    "rounds": [
+      "技术一面"
+    ],
+    "title": "三星AI infra实习一面分享"
+  },
+  {
+    "company": "燧原科技",
+    "contentStatus": "full",
+    "id": "I-20261209-059",
+    "interviewDate": null,
+    "publishedAt": "2026-05-01",
+    "recruitmentGroup": "实习",
+    "recruitmentType": "实习（批次未明确）",
+    "role": "AI Infra 实习",
+    "rounds": [
+      "技术一面"
+    ],
+    "title": "遂原科技 AI Infra 27实习一面"
+  },
+  {
+    "company": "文远知行",
+    "contentStatus": "full",
+    "id": "I-20261209-061",
+    "interviewDate": null,
+    "publishedAt": "2026-05-01",
+    "recruitmentGroup": "实习",
+    "recruitmentType": "暑期实习",
+    "role": "AI Infra",
+    "rounds": [
+      "技术一面"
+    ],
+    "title": "文远知行暑期-AI infra 一面分享"
+  },
+  {
+    "company": "寒武纪",
+    "contentStatus": "full",
     "id": "I-20261208-015",
     "interviewDate": null,
     "publishedAt": "2026-04-16",
@@ -43,8 +680,308 @@
     "title": "26届春招 寒武纪 AIGC推理框架研发工程师"
   },
   {
+    "company": "蚂蚁集团",
+    "contentStatus": "full",
+    "id": "I-20261208-002",
+    "interviewDate": null,
+    "publishedAt": "2026-04-11",
+    "recruitmentGroup": "实习",
+    "recruitmentType": "暑期实习",
+    "role": "AI Infra",
+    "rounds": [
+      "技术二面"
+    ],
+    "title": "【暑期实习】蚂蚁 AI Infra 二面复盘"
+  },
+  {
+    "company": "阿里巴巴",
+    "contentStatus": "full",
+    "id": "I-20261209-057",
+    "interviewDate": null,
+    "publishedAt": "2026-04-11",
+    "recruitmentGroup": "实习",
+    "recruitmentType": "暑期实习",
+    "role": "AI Infra",
+    "rounds": [
+      "技术二面"
+    ],
+    "title": "【暑期实习】阿里云 AI Infra 二面复盘"
+  },
+  {
+    "company": "快手",
+    "contentStatus": "full",
+    "id": "I-20261209-050",
+    "interviewDate": null,
+    "publishedAt": "2026-03-25",
+    "recruitmentGroup": "实习",
+    "recruitmentType": "暑期实习",
+    "role": "AI Infra（偏推理）",
+    "rounds": [
+      "技术一面"
+    ],
+    "title": "快手AI infra(偏推理)暑期留用实习，一面"
+  },
+  {
+    "company": "京东",
+    "contentStatus": "full",
+    "id": "I-20261209-032",
+    "interviewDate": "2026-03-23",
+    "publishedAt": "2026-03-25",
+    "recruitmentGroup": "校招",
+    "recruitmentType": "春季招聘",
+    "role": "AI Infra",
+    "rounds": [
+      "技术一面"
+    ],
+    "title": "AI infra应届春招"
+  },
+  {
+    "company": "腾讯",
+    "contentStatus": "full",
+    "id": "I-20261209-023",
+    "interviewDate": null,
+    "publishedAt": "2026-03-15",
+    "recruitmentGroup": "实习",
+    "recruitmentType": "实习（批次未明确）",
+    "role": "AI Infra",
+    "rounds": [
+      "技术一面"
+    ],
+    "title": "鹅厂实习一面 Ai infra"
+  },
+  {
     "company": "摩尔线程",
-    "contentStatus": "link",
+    "contentStatus": "full",
+    "id": "I-20261209-048",
+    "interviewDate": null,
+    "publishedAt": "2026-03-09",
+    "recruitmentGroup": "实习",
+    "recruitmentType": "实习（批次未明确）",
+    "role": "AI Infra 实习",
+    "rounds": [
+      "技术二面"
+    ],
+    "title": "摩尔线程AI infra二面实习面经"
+  },
+  {
+    "company": "快手",
+    "contentStatus": "full",
+    "id": "I-20261209-062",
+    "interviewDate": null,
+    "publishedAt": "2026-03-04",
+    "recruitmentGroup": "实习",
+    "recruitmentType": "实习（批次未明确）",
+    "role": "AI Infra 实习",
+    "rounds": [
+      "技术一面"
+    ],
+    "title": "快手实习 Ai Infra一面面经"
+  },
+  {
+    "company": "网易",
+    "contentStatus": "full",
+    "id": "I-20261209-049",
+    "interviewDate": null,
+    "publishedAt": "2026-03-01",
+    "recruitmentGroup": "校招",
+    "recruitmentType": "校园招聘",
+    "role": "AI Infra",
+    "rounds": [
+      "未明确"
+    ],
+    "title": "网易Ai infra 校招面经"
+  },
+  {
+    "company": "滴滴",
+    "contentStatus": "full",
+    "id": "I-20261209-024",
+    "interviewDate": null,
+    "publishedAt": "2025-12-23",
+    "recruitmentGroup": "社招",
+    "recruitmentType": "社会招聘",
+    "role": "大模型推理岗",
+    "rounds": [
+      "未明确"
+    ],
+    "title": "滴滴面经"
+  },
+  {
+    "company": "中兴",
+    "contentStatus": "full",
+    "id": "I-20261209-029",
+    "interviewDate": null,
+    "publishedAt": "2025-09-24",
+    "recruitmentGroup": "校招",
+    "recruitmentType": "秋季招聘",
+    "role": "大模型算法",
+    "rounds": [
+      "技术一面"
+    ],
+    "title": "中兴领军一面"
+  },
+  {
+    "company": "快手",
+    "contentStatus": "full",
+    "id": "I-20261209-028",
+    "interviewDate": null,
+    "publishedAt": "2025-09-10",
+    "recruitmentGroup": "校招",
+    "recruitmentType": "秋季招聘",
+    "role": "基础软件 + AI Infra 方向",
+    "rounds": [
+      "技术一面"
+    ],
+    "title": "快手一面"
+  },
+  {
+    "company": "曦望",
+    "contentStatus": "full",
+    "id": "I-20261209-043",
+    "interviewDate": null,
+    "publishedAt": "2025-08-03",
+    "recruitmentGroup": "未明确",
+    "recruitmentType": "未明确",
+    "role": "算子开发工程师",
+    "rounds": [
+      "未明确"
+    ],
+    "title": "[面经】曦望 算子开发工程师"
+  },
+  {
+    "company": "NVIDIA",
+    "contentStatus": "partial",
+    "id": "I-20261209-035",
+    "interviewDate": null,
+    "publishedAt": "2025-06-04",
+    "recruitmentGroup": "未明确",
+    "recruitmentType": "未明确",
+    "role": "Deep Learning Software Engineer – Inference",
+    "rounds": [
+      "技术一面"
+    ],
+    "title": "NVIDIA interview experience(rejection)"
+  },
+  {
+    "company": "网易",
+    "contentStatus": "full",
+    "id": "I-20261209-033",
+    "interviewDate": null,
+    "publishedAt": "2025-05-28",
+    "recruitmentGroup": "未明确",
+    "recruitmentType": "未明确",
+    "role": "大模型算法岗",
+    "rounds": [
+      "技术一面"
+    ],
+    "title": "强度拉满:网易大模型算法岗"
+  },
+  {
+    "company": "阿里巴巴",
+    "contentStatus": "full",
+    "id": "I-20261209-017",
+    "interviewDate": "2025-04-11",
+    "publishedAt": "2025-04-17",
+    "recruitmentGroup": "实习",
+    "recruitmentType": "实习（批次未明确）",
+    "role": "大模型平台研发工程师-AI Business",
+    "rounds": [
+      "技术一面",
+      "技术二面"
+    ],
+    "title": "2025春招实习面经汇总（已接阿里offer）"
+  },
+  {
+    "company": "字节跳动",
+    "contentStatus": "full",
+    "id": "I-20261209-019",
+    "interviewDate": "2025-04-08",
+    "publishedAt": "2025-04-17",
+    "recruitmentGroup": "实习",
+    "recruitmentType": "实习（批次未明确）",
+    "role": "机器学习系统研发实习生",
+    "rounds": [
+      "技术一面"
+    ],
+    "title": "2025春招实习面经汇总（已接阿里offer）"
+  },
+  {
+    "company": "美团",
+    "contentStatus": "full",
+    "id": "I-20261209-015",
+    "interviewDate": "2025-03-20",
+    "publishedAt": "2025-04-17",
+    "recruitmentGroup": "实习",
+    "recruitmentType": "实习（批次未明确）",
+    "role": "大模型推理引擎研发工程师",
+    "rounds": [
+      "技术一面",
+      "技术二面"
+    ],
+    "title": "2025春招实习面经汇总（已接阿里offer）"
+  },
+  {
+    "company": "蚂蚁集团",
+    "contentStatus": "full",
+    "id": "I-20261209-016",
+    "interviewDate": "2025-03-14",
+    "publishedAt": "2025-04-17",
+    "recruitmentGroup": "实习",
+    "recruitmentType": "实习（批次未明确）",
+    "role": "大模型系统工程师",
+    "rounds": [
+      "技术一面",
+      "技术二面"
+    ],
+    "title": "2025春招实习面经汇总（已接阿里offer）"
+  },
+  {
+    "company": "快手",
+    "contentStatus": "full",
+    "id": "I-20261209-018",
+    "interviewDate": "2025-02-24",
+    "publishedAt": "2025-04-17",
+    "recruitmentGroup": "实习",
+    "recruitmentType": "实习（批次未明确）",
+    "role": "容器云 AI infra 实习生",
+    "rounds": [
+      "技术一面",
+      "技术二面"
+    ],
+    "title": "2025春招实习面经汇总（已接阿里offer）"
+  },
+  {
+    "company": "百融云创",
+    "contentStatus": "full",
+    "id": "I-20261209-064",
+    "interviewDate": "2025-02-10",
+    "publishedAt": "2025-02-26",
+    "recruitmentGroup": "未明确",
+    "recruitmentType": "未明确",
+    "role": "AI Infra",
+    "rounds": [
+      "技术一面",
+      "技术二面",
+      "技术三面"
+    ],
+    "title": "百融云创ai infra面经（已口头offer）"
+  },
+  {
+    "company": "昆仑芯",
+    "contentStatus": "full",
+    "id": "I-20261209-034",
+    "interviewDate": null,
+    "publishedAt": "2025-01-25",
+    "recruitmentGroup": "未明确",
+    "recruitmentType": "未明确",
+    "role": "AI推理框架岗位",
+    "rounds": [
+      "技术一面"
+    ],
+    "title": "25届 AI INFRA方向 offer"
+  },
+  {
+    "company": "摩尔线程",
+    "contentStatus": "full",
     "id": "I-20261209-011",
     "interviewDate": null,
     "publishedAt": "2024-11-15",
@@ -55,5 +992,131 @@
       "技术一面"
     ],
     "title": "摩尔线程 深度学习平台开发 一面"
+  },
+  {
+    "company": "未明确",
+    "contentStatus": "full",
+    "id": "I-20261208-008",
+    "interviewDate": null,
+    "publishedAt": "2024-03-18",
+    "recruitmentGroup": "社招",
+    "recruitmentType": "社会招聘",
+    "role": "模型部署/推理优化/高性能计算",
+    "rounds": [
+      "未明确"
+    ],
+    "title": "模型部署/推理优化/高性能计算方向社招面经总结"
+  },
+  {
+    "company": "未明确",
+    "contentStatus": "full",
+    "id": "I-20261208-009",
+    "interviewDate": null,
+    "publishedAt": "2024-03-18",
+    "recruitmentGroup": "社招",
+    "recruitmentType": "社会招聘",
+    "role": "模型部署/推理优化/高性能计算",
+    "rounds": [
+      "未明确"
+    ],
+    "title": "模型部署/推理优化/高性能计算方向社招面经总结"
+  },
+  {
+    "company": "后摩智能",
+    "contentStatus": "full",
+    "id": "I-20261209-006",
+    "interviewDate": null,
+    "publishedAt": null,
+    "recruitmentGroup": "未明确",
+    "recruitmentType": "未明确",
+    "role": "大模型量化",
+    "rounds": [
+      "未明确"
+    ],
+    "title": "10月面试退展"
+  },
+  {
+    "company": "腾讯",
+    "contentStatus": "full",
+    "id": "I-20261209-007",
+    "interviewDate": null,
+    "publishedAt": null,
+    "recruitmentGroup": "未明确",
+    "recruitmentType": "未明确",
+    "role": "推理",
+    "rounds": [
+      "未明确"
+    ],
+    "title": "10月面试退展"
+  },
+  {
+    "company": "地平线",
+    "contentStatus": "full",
+    "id": "I-20261209-008",
+    "interviewDate": null,
+    "publishedAt": null,
+    "recruitmentGroup": "未明确",
+    "recruitmentType": "未明确",
+    "role": "编译器",
+    "rounds": [
+      "技术一面"
+    ],
+    "title": "10月面试退展"
+  },
+  {
+    "company": "字节跳动",
+    "contentStatus": "full",
+    "id": "I-20261209-009",
+    "interviewDate": null,
+    "publishedAt": null,
+    "recruitmentGroup": "未明确",
+    "recruitmentType": "未明确",
+    "role": "搜广推 Infra",
+    "rounds": [
+      "技术一面"
+    ],
+    "title": "10月面试退展"
+  },
+  {
+    "company": "阿里巴巴",
+    "contentStatus": "full",
+    "id": "I-20261209-010",
+    "interviewDate": null,
+    "publishedAt": null,
+    "recruitmentGroup": "未明确",
+    "recruitmentType": "未明确",
+    "role": "推理",
+    "rounds": [
+      "未明确"
+    ],
+    "title": "10月面试退展"
+  },
+  {
+    "company": "未明确",
+    "contentStatus": "full",
+    "id": "I-20261209-014",
+    "interviewDate": null,
+    "publishedAt": null,
+    "recruitmentGroup": "校招",
+    "recruitmentType": "秋季招聘",
+    "role": "算子岗",
+    "rounds": [
+      "HR 面"
+    ],
+    "title": "秋招HR面问题分享总结"
+  },
+  {
+    "company": "NVIDIA",
+    "contentStatus": "full",
+    "id": "I-20261209-036",
+    "interviewDate": null,
+    "publishedAt": null,
+    "recruitmentGroup": "未明确",
+    "recruitmentType": "未明确",
+    "role": "工程岗位（原帖未给正式岗位名）",
+    "rounds": [
+      "未明确"
+    ],
+    "title": "My NVIDIA Onsite Interview Experience September 2026"
   }
 ]

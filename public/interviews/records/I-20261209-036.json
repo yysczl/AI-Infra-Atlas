@@ -1,0 +1,25 @@
+{
+  "comments": [],
+  "company": "NVIDIA",
+  "content": "> Just finished an onsite loop for an intermediate-level engineering role at NVIDIA, and I'm still processing it a bit. Overall, it was more technical than I expected. The loop covered behavioral questions, system design, a technical deep dive, and coding. Nothing felt completely out of left field\n> The first round started with the classic \"walk me through your resume and the projects you've worked on.\" I definitely talked too much about my first project and got pretty deep into the weeds before the interviewer moved me on to another one. I knew I was rambling while I was doing it, I just couldn't find a natural way to wrap it up. They also asked about a difficult situation I'd dealt with on a team or project. I tried to keep the answer structured around situation to action to result, which helped\n> System design was probably my weakest round. The prompt was to design a distributed system for a large-scale infrastructure use case, and my first instinct was to jump straight into components and architecture. That was a mistake. I hadn't spent enough time clarifying the requirements, and the interviewer basically had to pull me back with a question. Once I slowed down, things got much better.\n> We clarified the requirements first and then worked through the design, with a big part of the discussion ending up around consistency vs. availability and why I'd choose one trade-off over another. It actually became pretty interesting once I stopped rushing.\n> We then got into GPU architecture, parallel computing, and some hardware-software interaction. I was comfortable with most of the higher-level discussion, but a couple of follow-ups went into areas I honestly hadn't touched in a while. For one of them, I just didn't know the answer. I knew the big concepts, just underestimated how deep they'd drill once you say you understand them.\n> Coding. I found the brute-force solution pretty quickly, but the optimized version was messier. I knew roughly where I wanted to go, but explaining the optimization while implementing it was harder than I expected. But the interviewers seemed fine with the direction.\n>\n> Overall, I don't think there was one round where I completely bombed. It was more like a bunch of small moments where I knew I could've been sharper Still waiting to hear how it turns out.",
+  "contentStatus": "full",
+  "grade": "A",
+  "id": "I-20261209-036",
+  "images": [],
+  "interviewDate": null,
+  "jobMatch": null,
+  "publishedAt": null,
+  "recruitmentGroup": "未明确",
+  "recruitmentType": "未明确",
+  "role": "工程岗位（原帖未给正式岗位名）",
+  "rounds": [
+    "未明确"
+  ],
+  "source": {
+    "attribution": "u/Unusual_Reality2369",
+    "id": "S-20261209-082",
+    "platform": "Reddit",
+    "url": "https://www.reddit.com/user/Unusual_Reality2369/comments/1wj5nrl/my_nvidia_onsite_interview_experience_september/"
+  },
+  "title": "My NVIDIA Onsite Interview Experience September 2026"
+}

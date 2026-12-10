@@ -1,0 +1,25 @@
+{
+  "comments": [],
+  "company": "昆仑芯",
+  "content": "模型推理加速/算子开发方向，捡漏速通了藤子TEG数平和百度昆仑芯，想咨询一下在这两个地方实习过的uu们。 1. TEG数平 技术研究-机器学习岗位 组里做混元和一些多模态/diffusion模型的训练/部署，管理GPU集群。面试时听面试官说组里都是算法bg，需要有一些既懂算法同时工程能力较强的同学做一些和业务强相关的优化工作（特殊算子/框架二次开发），比较担心这种模式会不会被组里边缘化或者背绩效。 2. 百度昆仑芯 AI推理框架岗位 （一面狂暴手撕CUDA KERNEL40 分钟爽飞了😇） 为昆仑芯做算子开发和对开源框架的适配。 两家面评都很好，不过TEG只能在北京/深圳。百度昆仑芯在上海",
+  "contentStatus": "full",
+  "grade": "A",
+  "id": "I-20261209-034",
+  "images": [],
+  "interviewDate": null,
+  "jobMatch": null,
+  "publishedAt": "2025-01-25",
+  "recruitmentGroup": "未明确",
+  "recruitmentType": "未明确",
+  "role": "AI推理框架岗位",
+  "rounds": [
+    "技术一面"
+  ],
+  "source": {
+    "attribution": "Yehorivka",
+    "id": "S-20261209-080",
+    "platform": "脉脉",
+    "url": "https://maimai.cn/article/detail"
+  },
+  "title": "25届 AI INFRA方向 offer"
+}

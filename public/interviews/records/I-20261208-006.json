@@ -1,0 +1,57 @@
+{
+  "comments": [
+    {
+      "content": "佬过了吗，曦望技术面几轮啊",
+      "contentStatus": "full",
+      "id": "22957320",
+      "kind": "discussion",
+      "parentId": null,
+      "publishedAt": "2026-10-13T17:17:26+08:00",
+      "source": {
+        "attribution": "痴心的六边形战士在对齐目标",
+        "id": "S-20261209-046",
+        "platform": "牛客网",
+        "url": "https://www.nowcoder.com/discuss/comment/22957320"
+      }
+    },
+    {
+      "content": "比较好奇这个岗位的笔试最后有一个vibe coding，博主最后得分了吗？vibe coding没过最后笔试没过，很好奇啊",
+      "contentStatus": "full",
+      "id": "22994035",
+      "kind": "discussion",
+      "parentId": null,
+      "publishedAt": "2026-10-29T23:00:46+08:00",
+      "source": {
+        "attribution": "牛客927066237号",
+        "id": "S-20261209-047",
+        "platform": "牛客网",
+        "url": "https://www.nowcoder.com/discuss/comment/22994035"
+      }
+    }
+  ],
+  "company": "曦望",
+  "content": "一面 9.2（47min）  \n1\\. 哪些排序算法印象较深？  \n2\\. 快速排序的基本思想是什么？  \n3\\. 把递归快速排序改成循环需要注意什么？  \n4\\. 如何理解 C++ 多态？  \n5\\. 函数重载与运行期多态有什么区别？  \n6\\. 不同模板实参实例化出的函数/类是什么关系？  \n7\\. 两个模板实例中的相同逻辑如何复用？  \n8\\. 模板父类如何调用子类成员？  \n9\\. CRTP 静态多态与虚函数动态多态如何选择？  \n10\\. 快手实习主要做网络、服务还是客户端？  \n11\\. AEC 如何区分回声、人声和噪声？  \n12\\. 毕业后想从事什么方向？  \n13\\. 做过哪些 AI 项目？  \n14\\. RAG 的相关性如何计算？  \n15\\. 关键词相关性如何计算？  \n16\\. 最终相关性分数的值域是什么？  \n17\\. 你知道自己投的岗位是什么吗？  \n18\\. AI 编译器岗位大致做什么？  \n19\\. CPU 与 GPU 架构的主要区别是什么？  \n20\\. GPU 有哪些缓存和存储层级？  \n21\\. 对 LLVM、MLIR 有什么了解？  \n22\\. 了解哪些 AI/GPU DSL？  \n23\\. 对 Triton、TileLang 的编程抽象有什么理解？  \n24\\. 公司和团队当前主要业务是什么？  \n25\\. DSL 适配自研硬件的挑战或瓶颈是什么？  \n26\\. 算子、编译器 Pass 和硬件特性之间如何划分优化职责？  \n27\\. 面试官对本场表现有什么建议？",
+  "contentStatus": "full",
+  "grade": "A",
+  "id": "I-20261208-006",
+  "images": [],
+  "interviewDate": "2026-09-02",
+  "jobMatch": {
+    "id": "J-20261209-007",
+    "type": "matched"
+  },
+  "publishedAt": "2026-10-12",
+  "recruitmentGroup": "校招",
+  "recruitmentType": "秋季招聘",
+  "role": "AI 编译器开发工程师",
+  "rounds": [
+    "技术一面"
+  ],
+  "source": {
+    "attribution": "toM14",
+    "id": "S-20261209-001",
+    "platform": "牛客网",
+    "url": "https://www.nowcoder.com/feed/main/detail/2984321b67ca4e3e876f5fcd2d1de123?sourceSSR=post"
+  },
+  "title": "曦望 AI 编译器开发工程师"
+}

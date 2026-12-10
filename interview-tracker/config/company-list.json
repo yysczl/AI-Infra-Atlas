@@ -1,0 +1,157 @@
+{
+  "watch_groups": {
+    "互联网与大模型": [
+      "字节跳动",
+      "腾讯",
+      "阿里巴巴",
+      "百度",
+      "华为",
+      "美团",
+      "京东",
+      "快手",
+      "小红书",
+      "蚂蚁集团",
+      "DeepSeek",
+      "月之暗面",
+      "智谱 AI",
+      "MiniMax",
+      "阶跃星辰",
+      "商汤科技",
+      "科大讯飞",
+      "滴滴",
+      "百川智能",
+      "拼多多"
+    ],
+    "GPU与芯片": [
+      "NVIDIA",
+      "AMD",
+      "Intel",
+      "华为海思",
+      "寒武纪",
+      "海光信息",
+      "沐曦",
+      "摩尔线程",
+      "壁仞科技",
+      "燧原科技",
+      "芯动科技",
+      "天数智芯",
+      "昆仑芯",
+      "清微智能",
+      "瀚博半导体",
+      "思朗科技",
+      "曦望",
+      "Tenstorrent",
+      "中兴",
+      "后摩智能",
+      "苏州睿芯"
+    ],
+    "HPC与算力基础设施": [
+      "中科曙光",
+      "曙光智算",
+      "浪潮信息",
+      "新华三",
+      "联想",
+      "OpenAI",
+      "Thinking Machines Lab",
+      "NexGen Cloud"
+    ],
+    "其他": [
+      "上海人工智能实验室",
+      "潞晨科技",
+      "Anthropic",
+      "River AI",
+      "地平线",
+      "Baseten",
+      "Path Robotics",
+      "DRW",
+      "蔚来"
+    ]
+  },
+  "aliases": {
+    "腾讯": [
+      "腾讯混元",
+      "TEG",
+      "WXG"
+    ],
+    "科大讯飞": [
+      "资源星火公司",
+      "星火推理工程部"
+    ],
+    "上海人工智能实验室": [
+      "上海 AI 实验室",
+      "系统平台中心",
+      "OpenMMLab"
+    ],
+    "曦望": [
+      "曦望科技",
+      "曦望电子"
+    ],
+    "思朗科技": [
+      "上海思朗科技",
+      "MaPU"
+    ],
+    "NVIDIA": [
+      "英伟达",
+      "DevTech",
+      "RAPIDS",
+      "TensorRT-LLM"
+    ],
+    "潞晨科技": [
+      "Colossal-AI"
+    ],
+    "Anthropic": [
+      "Inference System Dynamics"
+    ],
+    "拼多多": [
+      "PDD"
+    ],
+    "商汤科技": [
+      "SenseTime",
+      "A33818",
+      "A141577"
+    ],
+    "OpenAI": [
+      "Compute Infrastructure",
+      "Fleet / Orchestration",
+      "Inference Services Multicloud"
+    ],
+    "NexGen Cloud": [
+      "Hyperstack"
+    ],
+    "Thinking Machines Lab": [
+      "Core Engineering",
+      "Supercomputing"
+    ],
+    "华为": [
+      "华为海思",
+      "图灵业务部",
+      "华为云算法创新Lab"
+    ],
+    "字节跳动": [
+      "Data",
+      "搜广推 Infra"
+    ],
+    "阿里巴巴": [
+      "千问事业部",
+      "Qwen"
+    ],
+    "MiniMax": [
+      "Post-Training",
+      "Forge",
+      "RL Rollout"
+    ],
+    "摩尔线程": [
+      "深度学习平台开发",
+      "Torch-MUSA",
+      "MCCL"
+    ],
+    "沐曦": [
+      "DCU",
+      "客户自定义算子"
+    ],
+    "蔚来": [
+      "NIO",
+      "A148170"
+    ]
+  }
+}

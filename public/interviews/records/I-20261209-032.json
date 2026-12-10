@@ -1,0 +1,25 @@
+{
+  "comments": [],
+  "company": "京东",
+  "content": "📍面试公司：京东infra一面（更新2026/03/25已挂）  \n🕐面试时间：2026/03/23  \n💻面试岗位：ai infra  \n❓面试问题：\n\n零、查户口，问我啥时候毕业，哪里人，哪个专业，手头上有没有offer，面过其他什么公司？（简历上有但是会问）  \n一、项目拷打（十分钟）  \n二、八股（二十五分钟）  \n 1、讲一下大模型推理优化有些方法？ ——（这个问的很宽泛，可以从各方面回答）  \n 2、你刚刚说到有pageattention，这个具体是什么？ ——（上个问题的追问）  \n 3、Flashattention为什么能加速，计算过程是什么？   \n 4、你有讲到PD分离机制，那么如何实现调度队列？  \n 5、PD分离的时候chunk prefill是指同一个请求的PD插入吗？ ——（这里回答说A的prefill chunk过程中插入B的  \n decoder，而不是A的decoder）  \n 6、C++的多态如何实现？  \n 7、你刚刚说的虚函数是怎么实现多态的，请具体说说看？  \n 8、你说了虚函数表，那么虚函数表里面的函数顺序是怎么样的？是按照声明顺序吗？ ——（这个问题我没答好）\n\n三、手撕（快排）（十五分钟）  \n 没写出来😭，其他排序都会写，就这个忘了，我又炸了。。。。。。/(ㄒoㄒ)/~~\n\n四、反问  \n 1、公式一问（我今天表现怎么样？对我有什么建议吗？）   \n 答：整体表现还可以，快排写不出来很不应该，我们这边很重视这个代码能力。（意思是寄/(ㄒoㄒ)/~~）  \n 2、他都这么说了，我也不好意思再问下去了。\n\n🙌面试感想：  \n大概是寄了，就当积攒经验了，还有26届的同学还在找工作吗，可以交流交流看看。\n\n[#发面经攒人品#](<https://www.nowcoder.com/creation/subject/c121d108a0d94e04b8821f14c3acadd5>)",
+  "contentStatus": "full",
+  "grade": "A",
+  "id": "I-20261209-032",
+  "images": [],
+  "interviewDate": "2026-03-23",
+  "jobMatch": null,
+  "publishedAt": "2026-03-25",
+  "recruitmentGroup": "校招",
+  "recruitmentType": "春季招聘",
+  "role": "AI Infra",
+  "rounds": [
+    "技术一面"
+  ],
+  "source": {
+    "attribution": "求个付费上班岗位",
+    "id": "S-20261209-078",
+    "platform": "牛客网",
+    "url": "https://www.nowcoder.com/feed/main/detail/5e217371048d4c35b033f13ab277dd45"
+  },
+  "title": "AI infra应届春招"
+}

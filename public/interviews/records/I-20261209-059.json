@@ -1,0 +1,25 @@
+{
+  "comments": [],
+  "company": "燧原科技",
+  "content": "发点面经攒攒人品～  \n项目经历  \n1\\. 实习拷打  \n2\\. 项目拷打\n\n量化相关  \n3\\. 量化策略的选择依据：为何选用 INT8 量化，A100 与 H100 对不同量化精度的支持情况  \n4\\. 量化对象是模型权重还是 KV-Cache，scale 参数如何确定  \n5\\. 量化后是否进行过精度损失的评测\n\n算子开发  \n6\\. Triton 算子的实现逻辑，包括分块等策略  \n7\\. 对比所用的官方 baseline 选择及数据类型  \n8\\. 性能提升数据的来源，动态分块策略与算子配置  \n9\\. 是否考虑过使用 CUDA 替代 Triton 进行算子开发，选择 Triton 的原因  \n10\\. 是否做过 profiling，内存吞吐等性能指标表现如何，后续有何优化思路\n\n推理优化  \n11\\. Attention 模块在整个系统端到端延迟中所占比例  \n12\\. Decode 阶段属于 compute bound 还是 memory bound，KV-Cache 量化提升的是哪方面性能  \n13\\. A100 的理论显存带宽上限",
+  "contentStatus": "full",
+  "grade": "A",
+  "id": "I-20261209-059",
+  "images": [],
+  "interviewDate": null,
+  "jobMatch": null,
+  "publishedAt": "2026-05-01",
+  "recruitmentGroup": "实习",
+  "recruitmentType": "实习（批次未明确）",
+  "role": "AI Infra 实习",
+  "rounds": [
+    "技术一面"
+  ],
+  "source": {
+    "attribution": "传奇新牛马",
+    "id": "S-20261209-115",
+    "platform": "牛客网",
+    "url": "https://www.nowcoder.com/feed/main/detail/25140a56c4f04cb983f90aeed9f93d15?sourceSSR=search"
+  },
+  "title": "遂原科技 AI Infra 27实习一面"
+}

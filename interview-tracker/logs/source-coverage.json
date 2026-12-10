@@ -1,0 +1,1272 @@
+{
+  "as_of": "2026-12-09",
+  "search_window": [
+    "2026-11-26",
+    "2026-12-09"
+  ],
+  "priority_window": [
+    "2025-12-09",
+    "2026-12-09"
+  ],
+  "backfill_window": [
+    "2023-12-09",
+    "2026-11-25"
+  ],
+  "platforms": {
+    "AI Infra Field Notes": {
+      "observed_sources_by_access": {
+        "页面索引": 1
+      },
+      "search_ids": [
+        "SEARCH-20261208-02"
+      ]
+    },
+    "AMD 官网": {
+      "observed_sources_by_access": {
+        "检索摘要": 1
+      },
+      "search_ids": []
+    },
+    "Ashby": {
+      "observed_sources_by_access": {
+        "仅页面框架": 1
+      },
+      "search_ids": [
+        "SEARCH-20261209-05",
+        "SEARCH-20261209-09"
+      ]
+    },
+    "BOSS 直聘": {
+      "observed_sources_by_access": {
+        "招聘结果列表": 1
+      },
+      "search_ids": [
+        "SEARCH-20261209-05"
+      ]
+    },
+    "Bilibili": {
+      "observed_sources_by_access": {
+        "检索摘要": 1,
+        "回访线索": 1
+      },
+      "search_ids": [
+        "SEARCH-20261208-02",
+        "SEARCH-20261208-05",
+        "SEARCH-20261208-07",
+        "SEARCH-20261209-06",
+        "SEARCH-20261209-07",
+        "SEARCH-20261209-15",
+        "SEARCH-20261209-16"
+      ]
+    },
+    "Bilibili 招聘": {
+      "observed_sources_by_access": {
+        "检索摘要": 1
+      },
+      "search_ids": []
+    },
+    "Blind": {
+      "observed_sources_by_access": {},
+      "search_ids": [
+        "SEARCH-20261208-05",
+        "SEARCH-20261209-15"
+      ]
+    },
+    "CSDN": {
+      "observed_sources_by_access": {},
+      "search_ids": [
+        "SEARCH-20261208-07",
+        "SEARCH-20261209-15"
+      ]
+    },
+    "Chill Interview": {
+      "observed_sources_by_access": {
+        "公开报告概览及试读，后续需注册": 2
+      },
+      "search_ids": [
+        "SEARCH-20261208-06",
+        "SEARCH-20261208-08",
+        "SEARCH-20261209-13",
+        "SEARCH-20261209-14",
+        "SEARCH-20261209-17",
+        "SEARCH-20261209-18"
+      ]
+    },
+    "CodeCV": {
+      "observed_sources_by_access": {
+        "转载正文": 1
+      },
+      "search_ids": []
+    },
+    "FastPrep": {
+      "observed_sources_by_access": {},
+      "search_ids": [
+        "SEARCH-20261209-14"
+      ]
+    },
+    "GitHub": {
+      "observed_sources_by_access": {
+        "页面索引": 1
+      },
+      "search_ids": [
+        "SEARCH-20261208-01"
+      ]
+    },
+    "GitHub Pages": {
+      "observed_sources_by_access": {
+        "检索摘要": 1
+      },
+      "search_ids": []
+    },
+    "Glassdoor": {
+      "observed_sources_by_access": {
+        "候选人题目列表": 1
+      },
+      "search_ids": [
+        "SEARCH-20261208-05",
+        "SEARCH-20261209-03",
+        "SEARCH-20261209-15"
+      ]
+    },
+    "Greenhouse": {
+      "observed_sources_by_access": {
+        "JD 正文": 6
+      },
+      "search_ids": [
+        "SEARCH-20261208-03",
+        "SEARCH-20261208-06",
+        "SEARCH-20261209-03",
+        "SEARCH-20261209-05",
+        "SEARCH-20261209-09"
+      ]
+    },
+    "Ivyea Jobs": {
+      "observed_sources_by_access": {
+        "JD 正文": 1,
+        "招聘镜像 JD 正文": 1
+      },
+      "search_ids": [
+        "SEARCH-20261209-05",
+        "SEARCH-20261209-13"
+      ]
+    },
+    "LeetCode": {
+      "observed_sources_by_access": {
+        "公开原页，存少量原文": 1
+      },
+      "search_ids": [
+        "SEARCH-20261209-15",
+        "SEARCH-20261209-17",
+        "SEARCH-20261209-18",
+        "SEARCH-20261209-19"
+      ]
+    },
+    "LinkedIn": {
+      "observed_sources_by_access": {
+        "JD 正文": 1
+      },
+      "search_ids": [
+        "SEARCH-20261208-07",
+        "SEARCH-20261209-03"
+      ]
+    },
+    "Medium": {
+      "observed_sources_by_access": {},
+      "search_ids": [
+        "SEARCH-20261209-15"
+      ]
+    },
+    "MiniMax 招聘官网": {
+      "observed_sources_by_access": {
+        "检索摘要": 1,
+        "招聘官网检索索引可见职责": 2
+      },
+      "search_ids": [
+        "SEARCH-20261209-09"
+      ]
+    },
+    "NVIDIA 官网": {
+      "observed_sources_by_access": {
+        "检索摘要": 1
+      },
+      "search_ids": []
+    },
+    "OpenAI 招聘官网": {
+      "observed_sources_by_access": {
+        "JD 正文": 2
+      },
+      "search_ids": [
+        "SEARCH-20261209-09"
+      ]
+    },
+    "OpenNash": {
+      "observed_sources_by_access": {
+        "JD 正文": 1
+      },
+      "search_ids": [
+        "SEARCH-20261208-06"
+      ]
+    },
+    "PracHub": {
+      "observed_sources_by_access": {
+        "二手正文摘要": 1
+      },
+      "search_ids": [
+        "SEARCH-20261209-04",
+        "SEARCH-20261209-13",
+        "SEARCH-20261209-14",
+        "SEARCH-20261209-17",
+        "SEARCH-20261209-18"
+      ]
+    },
+    "Recruit.net": {
+      "observed_sources_by_access": {
+        "招聘镜像 JD 正文": 1
+      },
+      "search_ids": [
+        "SEARCH-20261209-09"
+      ]
+    },
+    "Reddit": {
+      "observed_sources_by_access": {
+        "公开正文节选": 1,
+        "原帖下架": 1,
+        "公开转载正文": 1,
+        "公开正文": 1,
+        "公开原页，完整正文": 1
+      },
+      "search_ids": [
+        "SEARCH-20261208-02",
+        "SEARCH-20261208-05",
+        "SEARCH-20261208-06",
+        "SEARCH-20261208-08",
+        "SEARCH-20261209-01",
+        "SEARCH-20261209-03",
+        "SEARCH-20261209-04",
+        "SEARCH-20261209-07",
+        "SEARCH-20261209-09",
+        "SEARCH-20261209-13",
+        "SEARCH-20261209-14",
+        "SEARCH-20261209-15",
+        "SEARCH-20261209-17",
+        "SEARCH-20261209-19"
+      ]
+    },
+    "RoleRadar": {
+      "observed_sources_by_access": {
+        "招聘索引": 1
+      },
+      "search_ids": [
+        "SEARCH-20261209-09"
+      ]
+    },
+    "SSP Job": {
+      "observed_sources_by_access": {
+        "公开转载节选": 2,
+        "转载节选，原帖入口需登录": 5
+      },
+      "search_ids": [
+        "SEARCH-20261208-08",
+        "SEARCH-20261209-01",
+        "SEARCH-20261209-02",
+        "SEARCH-20261209-05",
+        "SEARCH-20261209-06",
+        "SEARCH-20261209-07",
+        "SEARCH-20261209-10",
+        "SEARCH-20261209-13",
+        "SEARCH-20261209-14",
+        "SEARCH-20261209-15",
+        "SEARCH-20261209-16",
+        "SEARCH-20261209-17",
+        "SEARCH-20261209-18",
+        "SEARCH-20261209-19"
+      ]
+    },
+    "Thinking Machines Lab 招聘官网": {
+      "observed_sources_by_access": {
+        "JD 正文": 1
+      },
+      "search_ids": []
+    },
+    "V2EX": {
+      "observed_sources_by_access": {
+        "招聘正文和当前可见评论": 1
+      },
+      "search_ids": [
+        "SEARCH-20261209-06",
+        "SEARCH-20261209-15"
+      ]
+    },
+    "Workday": {
+      "observed_sources_by_access": {},
+      "search_ids": [
+        "SEARCH-20261208-03"
+      ]
+    },
+    "一亩三分地": {
+      "observed_sources_by_access": {
+        "页面索引": 1,
+        "公开原页，存少量原文": 1,
+        "回访线索": 1
+      },
+      "search_ids": [
+        "SEARCH-20261208-02",
+        "SEARCH-20261208-08",
+        "SEARCH-20261209-04",
+        "SEARCH-20261209-15",
+        "SEARCH-20261209-16",
+        "SEARCH-20261209-17",
+        "SEARCH-20261209-18",
+        "SEARCH-20261209-19"
+      ]
+    },
+    "上海人工智能实验室官网": {
+      "observed_sources_by_access": {
+        "JD 正文": 2
+      },
+      "search_ids": []
+    },
+    "个人技术博客": {
+      "observed_sources_by_access": {
+        "公开索引": 1,
+        "候选来源索引": 1
+      },
+      "search_ids": []
+    },
+    "京东招聘官网": {
+      "observed_sources_by_access": {
+        "回访线索": 1
+      },
+      "search_ids": [
+        "SEARCH-20261209-15"
+      ]
+    },
+    "企业招聘官网": {
+      "observed_sources_by_access": {},
+      "search_ids": [
+        "SEARCH-20261208-03",
+        "SEARCH-20261208-06",
+        "SEARCH-20261209-03",
+        "SEARCH-20261209-05",
+        "SEARCH-20261209-06",
+        "SEARCH-20261209-09",
+        "SEARCH-20261209-13"
+      ]
+    },
+    "前程无忧": {
+      "observed_sources_by_access": {},
+      "search_ids": [
+        "SEARCH-20261208-07"
+      ]
+    },
+    "华为云招聘官网": {
+      "observed_sources_by_access": {
+        "JD 正文": 1
+      },
+      "search_ids": []
+    },
+    "博客园": {
+      "observed_sources_by_access": {},
+      "search_ids": [
+        "SEARCH-20261208-07",
+        "SEARCH-20261209-15"
+      ]
+    },
+    "商汤科技招聘官网": {
+      "observed_sources_by_access": {
+        "招聘官网检索索引可见职责": 1
+      },
+      "search_ids": []
+    },
+    "实习僧": {
+      "observed_sources_by_access": {
+        "JD 正文": 2
+      },
+      "search_ids": [
+        "SEARCH-20261208-03"
+      ]
+    },
+    "小红书": {
+      "observed_sources_by_access": {
+        "未读": 3
+      },
+      "search_ids": [
+        "SEARCH-20261208-02",
+        "SEARCH-20261208-08",
+        "SEARCH-20261209-06",
+        "SEARCH-20261209-07",
+        "SEARCH-20261209-10",
+        "SEARCH-20261209-14",
+        "SEARCH-20261209-15",
+        "SEARCH-20261209-16"
+      ]
+    },
+    "微信公众号": {
+      "observed_sources_by_access": {},
+      "search_ids": [
+        "SEARCH-20261208-05",
+        "SEARCH-20261208-07",
+        "SEARCH-20261209-15"
+      ]
+    },
+    "思朗科技招聘官网": {
+      "observed_sources_by_access": {},
+      "search_ids": [
+        "SEARCH-20261209-11",
+        "SEARCH-20261209-12"
+      ]
+    },
+    "招聘聚合站": {
+      "observed_sources_by_access": {},
+      "search_ids": [
+        "SEARCH-20261208-03"
+      ]
+    },
+    "掘金": {
+      "observed_sources_by_access": {},
+      "search_ids": [
+        "SEARCH-20261208-07",
+        "SEARCH-20261209-15"
+      ]
+    },
+    "摩尔线程招聘官网": {
+      "observed_sources_by_access": {
+        "仅页面框架": 1
+      },
+      "search_ids": []
+    },
+    "智联招聘": {
+      "observed_sources_by_access": {
+        "公开 JD 节选": 1
+      },
+      "search_ids": [
+        "SEARCH-20261208-07"
+      ]
+    },
+    "牛客网": {
+      "observed_sources_by_access": {
+        "正文和当前可见评论": 21,
+        "公开正文节选，全文付费": 3,
+        "JD 正文": 4,
+        "公开原页，完整正文": 41,
+        "公开正文节选": 1,
+        "公开备考文章": 1,
+        "公开题解正文": 1,
+        "公开改写帖": 1,
+        "仅页面框架": 1,
+        "原帖公开评论": 23,
+        "JD 正文及公开招聘索引": 1,
+        "回访线索": 1
+      },
+      "search_ids": [
+        "SEARCH-20261208-01",
+        "SEARCH-20261208-02",
+        "SEARCH-20261208-03",
+        "SEARCH-20261208-04",
+        "SEARCH-20261208-05",
+        "SEARCH-20261208-06",
+        "SEARCH-20261208-07",
+        "SEARCH-20261208-08",
+        "SEARCH-20261209-01",
+        "SEARCH-20261209-02",
+        "SEARCH-20261209-03",
+        "SEARCH-20261209-04",
+        "SEARCH-20261209-05",
+        "SEARCH-20261209-06",
+        "SEARCH-20261209-07",
+        "SEARCH-20261209-08",
+        "SEARCH-20261209-09",
+        "SEARCH-20261209-10",
+        "SEARCH-20261209-11",
+        "SEARCH-20261209-12",
+        "SEARCH-20261209-13",
+        "SEARCH-20261209-14",
+        "SEARCH-20261209-15",
+        "SEARCH-20261209-16",
+        "SEARCH-20261209-17",
+        "SEARCH-20261209-18",
+        "SEARCH-20261209-19"
+      ]
+    },
+    "猎聘": {
+      "observed_sources_by_access": {
+        "检索摘要": 1
+      },
+      "search_ids": [
+        "SEARCH-20261208-07"
+      ]
+    },
+    "百度贴吧": {
+      "observed_sources_by_access": {},
+      "search_ids": [
+        "SEARCH-20261208-05",
+        "SEARCH-20261208-07",
+        "SEARCH-20261209-15"
+      ]
+    },
+    "知乎": {
+      "observed_sources_by_access": {
+        "未读": 1
+      },
+      "search_ids": [
+        "SEARCH-20261208-02",
+        "SEARCH-20261208-04",
+        "SEARCH-20261209-06",
+        "SEARCH-20261209-07",
+        "SEARCH-20261209-15",
+        "SEARCH-20261209-19"
+      ]
+    },
+    "脉脉": {
+      "observed_sources_by_access": {
+        "检索摘要": 1,
+        "公开原页，完整正文": 1
+      },
+      "search_ids": [
+        "SEARCH-20261208-05",
+        "SEARCH-20261209-15",
+        "SEARCH-20261209-17",
+        "SEARCH-20261209-18",
+        "SEARCH-20261209-19"
+      ]
+    },
+    "锦鲤求职": {
+      "observed_sources_by_access": {
+        "候选来源索引": 1,
+        "回访线索": 1
+      },
+      "search_ids": [
+        "SEARCH-20261209-15"
+      ]
+    },
+    "面栈": {
+      "observed_sources_by_access": {
+        "转录正文": 1,
+        "转载索引": 3,
+        "公开转录节选": 3,
+        "转载索引与题单": 1,
+        "公开转录": 1
+      },
+      "search_ids": [
+        "SEARCH-20261208-04",
+        "SEARCH-20261208-07",
+        "SEARCH-20261208-08",
+        "SEARCH-20261209-01",
+        "SEARCH-20261209-02",
+        "SEARCH-20261209-04",
+        "SEARCH-20261209-06",
+        "SEARCH-20261209-07",
+        "SEARCH-20261209-08",
+        "SEARCH-20261209-10",
+        "SEARCH-20261209-11",
+        "SEARCH-20261209-13",
+        "SEARCH-20261209-15",
+        "SEARCH-20261209-16",
+        "SEARCH-20261209-19"
+      ]
+    },
+    "面灵AI": {
+      "observed_sources_by_access": {
+        "二手题单": 6,
+        "二手候选": 1
+      },
+      "search_ids": [
+        "SEARCH-20261208-01",
+        "SEARCH-20261208-04",
+        "SEARCH-20261209-01",
+        "SEARCH-20261209-04",
+        "SEARCH-20261209-08"
+      ]
+    }
+  },
+  "companies": {
+    "AMD": {
+      "interviews": [
+        "I-20261209-004"
+      ],
+      "jobs": [],
+      "role_names": [
+        "Software Engineer"
+      ]
+    },
+    "Anthropic": {
+      "interviews": [],
+      "jobs": [
+        "J-20261208-002"
+      ],
+      "role_names": [
+        "Performance Engineer, Inference Systems"
+      ]
+    },
+    "Baseten": {
+      "interviews": [
+        "I-20261208-014"
+      ],
+      "jobs": [],
+      "role_names": [
+        "AI Research Scientist • Senior-Level"
+      ]
+    },
+    "DRW": {
+      "interviews": [],
+      "jobs": [
+        "J-20261209-010"
+      ],
+      "role_names": [
+        "AI Inference Platform Engineer"
+      ]
+    },
+    "MiniMax": {
+      "interviews": [
+        "I-20261209-013",
+        "I-20261209-026",
+        "I-20261209-031",
+        "I-20261209-039",
+        "I-20261209-044"
+      ],
+      "jobs": [
+        "J-20261209-012",
+        "J-20261209-013"
+      ],
+      "role_names": [
+        "AI Infra 实习",
+        "AI Infra 平台研发",
+        "大模型工程师-RL框架&RL推理",
+        "大模型工程师-RL框架&RL推理-2027届",
+        "大模型算法"
+      ]
+    },
+    "NVIDIA": {
+      "interviews": [
+        "I-20261208-007",
+        "I-20261209-035",
+        "I-20261209-036"
+      ],
+      "jobs": [
+        "J-20261208-008"
+      ],
+      "role_names": [
+        "AI Computing Software Development Engineer, TensorRT-LLM",
+        "Deep Learning Software Engineer – Inference",
+        "Machine Learning Engineer • Senior-Level",
+        "工程岗位（原帖未给正式岗位名）"
+      ]
+    },
+    "NexGen Cloud": {
+      "interviews": [],
+      "jobs": [
+        "J-20261209-004"
+      ],
+      "role_names": [
+        "HPC Engineer"
+      ]
+    },
+    "OpenAI": {
+      "interviews": [],
+      "jobs": [
+        "J-20261209-003",
+        "J-20261209-009"
+      ],
+      "role_names": [
+        "Software Engineer, Compute Infrastructure",
+        "Software Engineer, Inference Services - Multicloud"
+      ]
+    },
+    "Path Robotics": {
+      "interviews": [],
+      "jobs": [
+        "J-20261209-008"
+      ],
+      "role_names": [
+        "Senior Software Engineer, ML Inference Runtime"
+      ]
+    },
+    "River AI": {
+      "interviews": [],
+      "jobs": [
+        "J-20261208-007"
+      ],
+      "role_names": [
+        "Compiler Engineer, Hardware"
+      ]
+    },
+    "Tenstorrent": {
+      "interviews": [],
+      "jobs": [
+        "J-20261208-006"
+      ],
+      "role_names": [
+        "AI Software Intern (USA)"
+      ]
+    },
+    "Thinking Machines Lab": {
+      "interviews": [],
+      "jobs": [
+        "J-20261209-002"
+      ],
+      "role_names": [
+        "Network Engineer, Supercomputing"
+      ]
+    },
+    "三星": {
+      "interviews": [
+        "I-20261209-051"
+      ],
+      "jobs": [],
+      "role_names": [
+        "AI Infra 实习"
+      ]
+    },
+    "上海人工智能实验室": {
+      "interviews": [],
+      "jobs": [
+        "J-20261208-001",
+        "J-20261208-009"
+      ],
+      "role_names": [
+        "〖校招〗推理服务研发工程师-系统平台中心",
+        "推理服务研发工程师（后端/开源引擎方向）"
+      ]
+    },
+    "中兴": {
+      "interviews": [
+        "I-20261208-012",
+        "I-20261209-029"
+      ],
+      "jobs": [],
+      "role_names": [
+        "GPU算子开发",
+        "大模型算法"
+      ]
+    },
+    "京东": {
+      "interviews": [
+        "I-20261209-032"
+      ],
+      "jobs": [],
+      "role_names": [
+        "AI Infra"
+      ]
+    },
+    "华为": {
+      "interviews": [
+        "I-20261209-003",
+        "I-20261209-012",
+        "I-20261209-020"
+      ],
+      "jobs": [
+        "J-20261209-005",
+        "J-20261209-011"
+      ],
+      "role_names": [
+        "AI Infra",
+        "AI Infra / 大模型部署优化岗",
+        "AI Infra工程师",
+        "AI 算子开发",
+        "大模型推理工程师"
+      ]
+    },
+    "后摩智能": {
+      "interviews": [
+        "I-20261209-006"
+      ],
+      "jobs": [],
+      "role_names": [
+        "大模型量化"
+      ]
+    },
+    "商汤科技": {
+      "interviews": [],
+      "jobs": [
+        "J-20261209-001"
+      ],
+      "role_names": [
+        "推理Infra工程师，引擎+调度"
+      ]
+    },
+    "地平线": {
+      "interviews": [
+        "I-20261209-008"
+      ],
+      "jobs": [
+        "J-20261208-004"
+      ],
+      "role_names": [
+        "模型推理平台实习生",
+        "编译器"
+      ]
+    },
+    "字节跳动": {
+      "interviews": [
+        "I-20261208-010",
+        "I-20261209-001",
+        "I-20261209-009",
+        "I-20261209-019",
+        "I-20261209-042",
+        "I-20261209-058"
+      ],
+      "jobs": [],
+      "role_names": [
+        "AI Agent 研发工程师",
+        "AI Infra / 大模型部署",
+        "后端工程师（AI Infra）",
+        "后端（AI 算力 Infra）",
+        "搜广推 Infra",
+        "机器学习系统研发实习生"
+      ]
+    },
+    "寒武纪": {
+      "interviews": [
+        "I-20261208-011",
+        "I-20261208-015",
+        "I-20261209-052",
+        "I-20261209-054"
+      ],
+      "jobs": [],
+      "role_names": [
+        "AI Infra 实习",
+        "AI infra 日常实习",
+        "AIGC推理框架研发工程师",
+        "AI应用开发"
+      ]
+    },
+    "小鹏汽车": {
+      "interviews": [
+        "I-20261209-055"
+      ],
+      "jobs": [],
+      "role_names": [
+        "深度学习平台研发工程师"
+      ]
+    },
+    "快手": {
+      "interviews": [
+        "I-20261209-018",
+        "I-20261209-028",
+        "I-20261209-050",
+        "I-20261209-053",
+        "I-20261209-062"
+      ],
+      "jobs": [],
+      "role_names": [
+        "AI Infra",
+        "AI Infra 实习",
+        "AI Infra（偏推理）",
+        "基础软件 + AI Infra 方向",
+        "容器云 AI infra 实习生"
+      ]
+    },
+    "思朗科技": {
+      "interviews": [
+        "I-20261208-001"
+      ],
+      "jobs": [
+        "J-20261209-006",
+        "J-20261209-015"
+      ],
+      "role_names": [
+        "2027校招-GPU驱动软件工程师(北京/上海/成都)",
+        "2027校招-算子开发工程师（上海/北京/成都）",
+        "算子开发工程师"
+      ]
+    },
+    "拼多多": {
+      "interviews": [
+        "I-20261209-002",
+        "I-20261209-040",
+        "I-20261209-047"
+      ],
+      "jobs": [],
+      "role_names": [
+        "AI Infra",
+        "Infra"
+      ]
+    },
+    "摩尔线程": {
+      "interviews": [
+        "I-20261209-011",
+        "I-20261209-021",
+        "I-20261209-048"
+      ],
+      "jobs": [],
+      "role_names": [
+        "AI Infra 实习",
+        "AI 算子库及高性能计算工程师",
+        "深度学习平台开发"
+      ]
+    },
+    "文远知行": {
+      "interviews": [
+        "I-20261209-061"
+      ],
+      "jobs": [],
+      "role_names": [
+        "AI Infra"
+      ]
+    },
+    "昆仑芯": {
+      "interviews": [
+        "I-20261209-034"
+      ],
+      "jobs": [],
+      "role_names": [
+        "AI推理框架岗位"
+      ]
+    },
+    "曦望": {
+      "interviews": [
+        "I-20261208-006",
+        "I-20261209-043"
+      ],
+      "jobs": [
+        "J-20261208-005",
+        "J-20261209-007"
+      ],
+      "role_names": [
+        "27届秋招-AI 编译器开发工程师",
+        "27届秋招-高性能异构计算研究员（算子&AI编译&体系结构大类）",
+        "AI 编译器开发工程师",
+        "算子开发工程师"
+      ]
+    },
+    "未明确": {
+      "interviews": [
+        "I-20261208-008",
+        "I-20261208-009",
+        "I-20261209-014",
+        "I-20261209-037",
+        "I-20261209-041",
+        "I-20261209-063"
+      ],
+      "jobs": [
+        "J-20261208-014"
+      ],
+      "role_names": [
+        "AI Infra",
+        "AI Infra 秋招复盘",
+        "LLM Inference / Serving / ML Systems",
+        "招聘 llvm / mlir / ai 编译器 相关岗位(不限年龄)",
+        "模型部署/推理优化/高性能计算",
+        "算子岗"
+      ]
+    },
+    "沐曦": {
+      "interviews": [
+        "I-20261209-005"
+      ],
+      "jobs": [],
+      "role_names": [
+        "AI 工程师"
+      ]
+    },
+    "海光信息": {
+      "interviews": [
+        "I-20261209-022"
+      ],
+      "jobs": [],
+      "role_names": [
+        "GPU 软件研发工程师"
+      ]
+    },
+    "滴滴": {
+      "interviews": [
+        "I-20261208-005",
+        "I-20261209-024"
+      ],
+      "jobs": [],
+      "role_names": [
+        "AI Infra 算法岗",
+        "大模型推理岗"
+      ]
+    },
+    "潞晨科技": {
+      "interviews": [],
+      "jobs": [
+        "J-20261208-012",
+        "J-20261208-013"
+      ],
+      "role_names": [
+        "大模型推理优化工程师（框架 / GPU Kernel）",
+        "大模型推理优化工程师（框架 / GPU Kernel）（实习）"
+      ]
+    },
+    "燧原科技": {
+      "interviews": [
+        "I-20261209-059"
+      ],
+      "jobs": [],
+      "role_names": [
+        "AI Infra 实习"
+      ]
+    },
+    "理想汽车": {
+      "interviews": [
+        "I-20261209-056"
+      ],
+      "jobs": [],
+      "role_names": [
+        "算子"
+      ]
+    },
+    "百川智能": {
+      "interviews": [],
+      "jobs": [
+        "J-20261208-003"
+      ],
+      "role_names": [
+        "〖源点顶尖人才计划〗AI Infra工程师-推理方向实习生(A16336)"
+      ]
+    },
+    "百度": {
+      "interviews": [
+        "I-20261209-045"
+      ],
+      "jobs": [
+        "J-20261208-011"
+      ],
+      "role_names": [
+        "AI Infra",
+        "GBU/TBU模型优化AI推理工程师"
+      ]
+    },
+    "百融云创": {
+      "interviews": [
+        "I-20261209-064"
+      ],
+      "jobs": [],
+      "role_names": [
+        "AI Infra"
+      ]
+    },
+    "科大讯飞": {
+      "interviews": [
+        "I-20261208-003",
+        "I-20261208-013"
+      ],
+      "jobs": [],
+      "role_names": [
+        "AI研究算法工程师 - 大模型推理 Infra 方向",
+        "算子（原帖标题用语）"
+      ]
+    },
+    "网易": {
+      "interviews": [
+        "I-20261209-033",
+        "I-20261209-049"
+      ],
+      "jobs": [],
+      "role_names": [
+        "AI Infra",
+        "大模型算法岗"
+      ]
+    },
+    "美团": {
+      "interviews": [
+        "I-20261209-015"
+      ],
+      "jobs": [
+        "J-20261208-010"
+      ],
+      "role_names": [
+        "大模型推理引擎研发工程师",
+        "大模型训练/部署/推理/算力调度全链路技术专家"
+      ]
+    },
+    "腾讯": {
+      "interviews": [
+        "I-20261208-004",
+        "I-20261209-007",
+        "I-20261209-023",
+        "I-20261209-046"
+      ],
+      "jobs": [],
+      "role_names": [
+        "AI Infra",
+        "推理"
+      ]
+    },
+    "苏州睿芯": {
+      "interviews": [
+        "I-20261209-065"
+      ],
+      "jobs": [],
+      "role_names": [
+        "算子开发工程师"
+      ]
+    },
+    "蔚来": {
+      "interviews": [],
+      "jobs": [
+        "J-20261209-014"
+      ],
+      "role_names": [
+        "校招-AI推理引擎开发工程师"
+      ]
+    },
+    "蚂蚁集团": {
+      "interviews": [
+        "I-20261208-002",
+        "I-20261209-016"
+      ],
+      "jobs": [],
+      "role_names": [
+        "AI Infra",
+        "大模型系统工程师"
+      ]
+    },
+    "阿里巴巴": {
+      "interviews": [
+        "I-20261209-010",
+        "I-20261209-017",
+        "I-20261209-025",
+        "I-20261209-027",
+        "I-20261209-030",
+        "I-20261209-038",
+        "I-20261209-057",
+        "I-20261209-060"
+      ],
+      "jobs": [],
+      "role_names": [
+        "AI Infra",
+        "AI Infra，政企业务，偏工程",
+        "AI 大模型推理性能优化与加速",
+        "AI-Infra",
+        "后端开发/agent开发",
+        "大模型平台研发工程师-AI Business",
+        "推理"
+      ]
+    }
+  },
+  "interview_dates_observed": [
+    "2025-02-10",
+    "2025-02-24",
+    "2025-03-14",
+    "2025-03-20",
+    "2025-04-08",
+    "2025-04-11",
+    "2026-03-23",
+    "2026-08-12",
+    "2026-08-23",
+    "2026-08-24",
+    "2026-09-02",
+    "2026-09-14",
+    "2026-09-25",
+    "2026-10-09",
+    "2026-10-14",
+    "2026-10-15",
+    "2026-10-26",
+    "2026-11-19",
+    "2026-11-24",
+    "2026-11-27",
+    "2026-12-02"
+  ],
+  "publication_dates_observed": [
+    "2024-03-18",
+    "2024-11-15",
+    "2025-01-25",
+    "2025-02-26",
+    "2025-04-17",
+    "2025-05-28",
+    "2025-06-04",
+    "2025-08-03",
+    "2025-09-10",
+    "2025-09-24",
+    "2025-12-23",
+    "2026-03-01",
+    "2026-03-04",
+    "2026-03-09",
+    "2026-03-15",
+    "2026-03-25",
+    "2026-04-11",
+    "2026-04-16",
+    "2026-05-01",
+    "2026-05-02",
+    "2026-05-06",
+    "2026-06-25",
+    "2026-08-13",
+    "2026-08-23",
+    "2026-09-02",
+    "2026-09-07",
+    "2026-09-08",
+    "2026-09-12",
+    "2026-09-14",
+    "2026-09-17",
+    "2026-09-18",
+    "2026-10-01",
+    "2026-10-09",
+    "2026-10-12",
+    "2026-10-13",
+    "2026-10-15",
+    "2026-10-16",
+    "2026-10-19",
+    "2026-10-24",
+    "2026-10-26",
+    "2026-10-28",
+    "2026-10-30",
+    "2026-11-05",
+    "2026-11-09",
+    "2026-11-11",
+    "2026-11-12",
+    "2026-11-18",
+    "2026-11-19",
+    "2026-11-22",
+    "2026-11-25",
+    "2026-11-27",
+    "2026-11-28"
+  ],
+  "access_limits": [
+    "S-20261208-002",
+    "S-20261208-009",
+    "S-20261208-012",
+    "S-20261208-024",
+    "S-20261208-027",
+    "S-20261208-028",
+    "S-20261208-029",
+    "S-20261208-030",
+    "S-20261208-040",
+    "S-20261208-041",
+    "S-20261208-042",
+    "S-20261208-043",
+    "S-20261208-044",
+    "S-20261208-045",
+    "S-20261208-046",
+    "S-20261208-047",
+    "S-20261208-048",
+    "S-20261208-050",
+    "S-20261208-054",
+    "S-20261208-057",
+    "S-20261208-058",
+    "S-20261208-068",
+    "S-20261208-072",
+    "S-20261208-073",
+    "S-20261208-074",
+    "S-20261209-007",
+    "S-20261209-008",
+    "S-20261209-009",
+    "S-20261209-012",
+    "S-20261209-013",
+    "S-20261209-019",
+    "S-20261209-026",
+    "S-20261209-027",
+    "S-20261209-028",
+    "S-20261209-029",
+    "S-20261209-035",
+    "S-20261209-036",
+    "S-20261209-039",
+    "S-20261209-040",
+    "S-20261209-084",
+    "S-20261209-085",
+    "S-20261209-086",
+    "S-20261209-087",
+    "S-20261209-088",
+    "S-20261209-089",
+    "S-20261209-090",
+    "S-20261209-091",
+    "S-20261209-092",
+    "S-20261209-093"
+  ],
+  "two_year_window": [
+    "2024-12-09",
+    "2026-12-09"
+  ]
+}

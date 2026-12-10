@@ -1,0 +1,31 @@
+# 从 JD 发现的岗位与搜索词
+
+- 商汤科技 · [推理Infra工程师，引擎+调度](job-descriptions.md#j-20261209-001) · 研发 - 后端开发（招聘归类） · 推理引擎、推理调度、GPU 集群资源管理、服务部署
+- Thinking Machines Lab · [Network Engineer, Supercomputing](job-descriptions.md#j-20261209-002) · Core Engineering · NCCL、RDMA、RoCEv2、NVLink、NVSwitch、IMEX、PFC/ECN、Kubernetes、Slurm
+- OpenAI · [Software Engineer, Compute Infrastructure](job-descriptions.md#j-20261209-003) · Compute Infrastructure · NCCL、RDMA、异构集群、性能基准、硬件健康、集群编排
+- NexGen Cloud · [HPC Engineer](job-descriptions.md#j-20261209-004) · Hyperstack（业务平台） · Slurm、InfiniBand、NCCL、HPL、GPUDirect RDMA、DCGM、拓扑感知调度
+- 华为 · [大模型推理工程师](job-descriptions.md#j-20261209-005) · 华为云算法创新Lab · XLA、GPU/NPU、KV Cache 跨节点传输、PD 分离、Chunked Prefill、Continuous Batching、vLLM、SGLang
+- 思朗科技 · [2027校招-GPU驱动软件工程师(北京/上海/成都)](job-descriptions.md#j-20261209-006) · 未明确 · UMD、KMD、固件、Linux、GPU 内存管理、任务调度、CUDA、HIP
+- 曦望 · [27届秋招-AI 编译器开发工程师](job-descriptions.md#j-20261209-007) · 未明确 · Triton、TileLang、MLIR、TVM、LLVM、Dialect、优化 Pass、指令流水线
+- Path Robotics · [Senior Software Engineer, ML Inference Runtime](job-descriptions.md#j-20261209-008) · 未明确 · ONNX Runtime、TensorRT、FP16、量化、端到端 Profiling、固定 GPU 显存预算
+- OpenAI · [Software Engineer, Inference Services - Multicloud](job-descriptions.md#j-20261209-009) · Inference / Inference Services · AWS、Google Cloud、GPU 容量、负载均衡、推理引擎可观测性
+- DRW · [AI Inference Platform Engineer](job-descriptions.md#j-20261209-010) · 未明确 · KV Cache、内存分层、PD 分离、投机解码、多租户调度、质量回归
+- 华为 · [AI Infra工程师](job-descriptions.md#j-20261209-011) · 未明确 · 昇腾 NPU、Ascend C、Triton、vLLM、SGLang、Text Generation Inference、MoE 路由、通信计算并发
+- MiniMax · [大模型工程师-RL框架&RL推理-2027届](job-descriptions.md#j-20261209-012) · 未明确 · Forge、RL Rollout、KV Cache、推理长尾延迟
+- MiniMax · [大模型工程师-RL框架&RL推理](job-descriptions.md#j-20261209-013) · 未明确 · Forge、RL Rollout、RLHF、RLVR、Agentic RL、PD 分离、KV Cache、MTP
+- 蔚来 · [校招-AI推理引擎开发工程师](job-descriptions.md#j-20261209-014) · 数字技术 - 算法 · KV Cache、跨机分布式推理、异构推理、Nsight、CUDA、Triton、vLLM、SGLang、TensorRT-LLM
+- 思朗科技 · [2027校招-算子开发工程师（上海/北京/成都）](job-descriptions.md#j-20261209-015) · 未明确 · CUDA、Triton、CUTLASS、Roofline、算子融合、性能回归
+- 上海人工智能实验室 · [推理服务研发工程师（后端/开源引擎方向）](job-descriptions.md#j-20261208-001) · 系统平台中心 · vLLM、SGLang、TensorRT-LLM、Dynamo、KV Cache、PD 分离、RDMA
+- Anthropic · [Performance Engineer, Inference Systems](job-descriptions.md#j-20261208-002) · Inference System Dynamics · Roofline、尾延迟、数值回归、跨层 Profiling、量化
+- 百川智能 · [〖源点顶尖人才计划〗AI Infra工程师-推理方向实习生(A16336)](job-descriptions.md#j-20261208-003) · 未明确 · CUDA、vLLM、SGLang、TensorRT-LLM、KV Cache、投机解码、量化
+- 地平线 · [模型推理平台实习生](job-descriptions.md#j-20261208-004) · 未明确 · 分布式 KV Cache、PD 分离、动态批处理、异构调度、TTFT
+- 曦望 · [27届秋招-高性能异构计算研究员（算子&AI编译&体系结构大类）](job-descriptions.md#j-20261208-005) · 未明确 · MLIR、LLVM、CuTe Layout Algebra、MegaKernel、自动调优、GPU/NPU
+- Tenstorrent · [AI Software Intern (USA)](job-descriptions.md#j-20261208-006) · 未明确 · Runtime、Scale Out、内存规划、量化、Kernel Fusion、PyTorch
+- River AI · [Compiler Engineer, Hardware](job-descriptions.md#j-20261208-007) · 未明确 · PyTorch、MLIR、LLVM、ISA、Tiling、Kernel Fusion
+- NVIDIA · [AI Computing Software Development Engineer, TensorRT-LLM](job-descriptions.md#j-20261208-008) · TensorRT-LLM · TensorRT-LLM、CUDA、OpenCL、GPU 性能分析
+- 上海人工智能实验室 · [〖校招〗推理服务研发工程师-系统平台中心](job-descriptions.md#j-20261208-009) · 系统平台中心 · 推理服务、vLLM、SGLang、Dynamo、KV Cache、Kubernetes
+- 美团 · [大模型训练/部署/推理/算力调度全链路技术专家](job-descriptions.md#j-20261208-010) · 未明确 · Agentic RL、Megatron、verl、slime、FSDP、SGLang、vLLM、算力调度
+- 百度 · [GBU/TBU模型优化AI推理工程师](job-descriptions.md#j-20261208-011) · GBU/TBU（岗位名称） · GPU/TPU、TensorRT、XLA、PyTorch/XLA、JAX、INT8/FP16/BF16
+- 潞晨科技 · [大模型推理优化工程师（框架 / GPU Kernel）](job-descriptions.md#j-20261208-012) · MaaS 平台（JD 所述） · SGLang、vLLM、CUDA、Triton、KV Cache、TTFT、TPOT、端到端性能回归
+- 潞晨科技 · [大模型推理优化工程师（框架 / GPU Kernel）（实习）](job-descriptions.md#j-20261208-013) · MaaS 平台（JD 所述） · SGLang、vLLM、CUDA、Triton、Nsight、TTFT、TPOT、性能回归
+- 未明确 · [招聘 llvm / mlir / ai 编译器 相关岗位(不限年龄)](job-descriptions.md#j-20261208-014) · 未明确 · LLVM builtin、自定义 Pass、MLIR、RISC-V 扩展、Python DSL

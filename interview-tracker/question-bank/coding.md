@@ -1,0 +1,21 @@
+# 现场编程
+
+- [实现并优化 CUDA Softmax 算子](all-questions.md#q-cuda-softmax) · 3 条问法
+- [已知 Q、K、V，手写 Attention 的剩余计算](all-questions.md#q-attention-from-qkv) · 1 条问法
+- [设计并优化 CUDA 直方图算子](all-questions.md#q-cuda-histogram) · 1 条问法
+- [用 CUDA 实现 RMSNorm 算子](all-questions.md#q-cuda-rmsnorm) · 1 条问法
+- [用 CUDA 实现 SwiGLU 算子](all-questions.md#q-cuda-swiglu) · 1 条问法
+- [手写 GEMM 矩阵乘](all-questions.md#q-gemm-implementation) · 1 条问法
+- [检查 Go channel 示例代码的并发问题](all-questions.md#q-go-channel-debug) · 1 条问法
+- [实现链表平移](all-questions.md#q-linked-list-shift) · 1 条问法
+- [实现 O(1) LRU Cache](all-questions.md#q-lru-cache) · 1 条问法
+- [怎样绕开禁点，用固定前进与后退步长到达目标？](all-questions.md#q-min-jumps-with-forbidden-positions) · 1 条问法
+- [找出字符串的所有回文分割方案](all-questions.md#q-palindrome-partitioning) · 1 条问法
+- [使用 Pandas 完成数据处理与连接](all-questions.md#q-pandas-joins) · 1 条问法
+- [按端点把重叠区间拆成可重组的片段](all-questions.md#q-split-intervals-by-endpoints) · 1 条问法
+- [交换单链表中的两个节点](all-questions.md#q-swap-singly-linked-nodes) · 1 条问法
+- [如何用划分法求最大的 K 个元素？](all-questions.md#q-top-k-partition) · 1 条问法
+- [输出上界以内所有孪生质数对](all-questions.md#q-twin-prime-pairs) · 1 条问法
+- [用 C++ 实现非极大值抑制（NMS）](all-questions.md#q-cpp-nms) · 1 条问法
+- [用 CUDA 实现归约（reduction）](all-questions.md#q-cuda-reduction) · 1 条问法
+- [用 CUDA 实现矩阵转置](all-questions.md#q-cuda-transpose) · 1 条问法

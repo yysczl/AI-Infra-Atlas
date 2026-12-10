@@ -1,0 +1,25 @@
+{
+  "comments": [],
+  "company": "中兴",
+  "content": "中兴  GPU算子开发 面经  线上技术面 9.25  \n\n面试问题：  \n1 自我介绍  \n2 项目拷打（使用了什么芯片，GPU加速怎么做的）  \n3 GPU架构，与CPU相比的优势  \n4 量化 （FP16）  \n5 C++虚函数  \n6 指针函数与函数指针  \n7 强化学习DQN讲解  \n8 参加竞赛？  \n9 反问环节",
+  "contentStatus": "full",
+  "grade": "A",
+  "id": "I-20261208-012",
+  "images": [],
+  "interviewDate": "2026-09-25",
+  "jobMatch": null,
+  "publishedAt": "2026-11-05",
+  "recruitmentGroup": "校招",
+  "recruitmentType": "秋季招聘",
+  "role": "GPU算子开发",
+  "rounds": [
+    "其他"
+  ],
+  "source": {
+    "attribution": "嵌入式牛",
+    "id": "S-20261208-065",
+    "platform": "牛客网",
+    "url": "https://www.nowcoder.com/feed/main/detail/634456784b3347c395dfac00bc24c0a5"
+  },
+  "title": "中兴GPU算子开发 面经"
+}

@@ -1,8 +1,23 @@
 {
-  "comments": [],
+  "comments": [
+    {
+      "content": "（不全面，但可行） 找多元函数的极值时，可以使用牛顿迭代法，搜索导函数（Jacobi向量）为0向量的点。 那么可以使用Jacobi向量乘Hessian矩阵的逆来预估每次的步长以及方向。",
+      "contentStatus": "full",
+      "id": "20909914",
+      "kind": "discussion",
+      "parentId": null,
+      "publishedAt": "2024-11-17T23:22:18+08:00",
+      "source": {
+        "attribution": "牛客577536115号",
+        "id": "S-20261209-041",
+        "platform": "牛客网",
+        "url": "https://www.nowcoder.com/discuss/comment/20909914"
+      }
+    }
+  ],
   "company": "摩尔线程",
-  "content": null,
-  "contentStatus": "link",
+  "content": "## 10月24日 35 分钟\n\n1\\. 自我介绍  \n2\\. 实习经历  \n1\\. 拷打细节  \n2\\. 遇到过什么 bug  \n3\\. 项目经历  \n4\\. 接触过 LLVM 吗-\\>写过 Pass吗-\\>大致怎么实现一个 Pass  \n5\\. CUDA  \n6\\. GPU 架构懂吗（不大懂）  \n7\\. pytorch 熟悉吗-\\>pytorch 和 tensorfow 有什么区别不-\\>自动微分怎么实现的（这个确实不知道）  \n8\\. 你觉得深度学习本质是什么（找局部\\\\全局最优解吧）-\\>怎么找的-\\>怎么保证不落入局部最优解  \n9\\. 描述下训练一个模型的过程  \n10\\. 矩阵学过吗-\\>海森矩阵有什么用（不会） -\\>矩阵的秩  \n11\\. c++和 python 哪个用的多（差不多）-\\>那来点 c++  \n1\\. static 的作用、原理  \n2\\. 模板的原理  \n3\\. 完美转发  \n12\\. 手撕-交换单链表的两个节点  \n13\\. 反问  \n1\\. 业务  \n1\\. pytorch 对接摩尔的 GPU的优化、落地之类的吧  \n2\\. 结果  \n1\\. 很快就出（我知道我过不了的）",
+  "contentStatus": "full",
   "grade": "A",
   "id": "I-20261209-011",
   "images": [],
@@ -16,6 +31,7 @@
     "技术一面"
   ],
   "source": {
+    "attribution": "Xiaooo_jian",
     "id": "S-20261209-024",
     "platform": "牛客网",
     "url": "https://www.nowcoder.com/discuss/686893630484742144"

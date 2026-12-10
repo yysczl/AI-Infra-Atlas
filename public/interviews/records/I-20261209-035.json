@@ -1,0 +1,25 @@
+{
+  "comments": [],
+  "company": "NVIDIA",
+  "content": "This led to a series of follow-ups around model serving and my work with inference engines like vLLM.",
+  "contentStatus": "partial",
+  "grade": "A",
+  "id": "I-20261209-035",
+  "images": [],
+  "interviewDate": null,
+  "jobMatch": null,
+  "publishedAt": "2025-06-04",
+  "recruitmentGroup": "未明确",
+  "recruitmentType": "未明确",
+  "role": "Deep Learning Software Engineer – Inference",
+  "rounds": [
+    "技术一面"
+  ],
+  "source": {
+    "attribution": "Sukanya Saha",
+    "id": "S-20261209-081",
+    "platform": "LeetCode",
+    "url": "https://leetcode.com/discuss/post/6809037/"
+  },
+  "title": "NVIDIA interview experience(rejection)"
+}

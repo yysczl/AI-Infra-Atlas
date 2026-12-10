@@ -1,8 +1,8 @@
 import { existsSync, lstatSync, mkdirSync, readdirSync, readFileSync, renameSync, rmSync, writeFileSync } from 'node:fs';
 import { dirname, join, resolve } from 'node:path';
 import { pathToFileURL, fileURLToPath } from 'node:url';
-import { approved, candidate, loadTracker, localReading, readJson } from './interviews/source.mjs';
-import { canonical, hash, ID, requireThat } from './interviews/format.mjs';
+import { loadTracker, readingData, readJson } from './interviews/source.mjs';
+import { ID, requireThat } from './interviews/format.mjs';
 import { buildSnapshot } from './interviews/snapshot.mjs';
 import { archiveMedia, archiveOriginals, archiveStatus } from './interviews/archive.mjs';
 
@@ -51,13 +51,13 @@ export function generate(rootDir = root, trackerDir = join(rootDir, 'interview-t
   try {
     mkdirSync(lock);
   } catch (error) {
-    if (error.code === 'EEXIST') throw new Error('已有公开生成任务运行，或上次运行意外中止。请检查 .interviews-build/lock。');
+    if (error.code === 'EEXIST') throw new Error('已有面经生成任务运行，或上次运行意外中止。请检查 .interviews-build/lock。');
     throw error;
   }
   try {
     // Recover the previous snapshot if an interrupted swap left the output absent.
     if (existsSync(previous) && !existsSync(output)) renameSync(previous, output);
-    const snapshot = buildSnapshot(approved(loadTracker(trackerDir)), join(trackerDir, 'data'));
+    const snapshot = buildSnapshot(readingData(loadTracker(trackerDir)), join(trackerDir, 'data'));
     if (existsSync(output)) {
       try {
         return { changed: false, manifest: verifySnapshot(output, snapshot) };
@@ -102,27 +102,15 @@ function main([command, arg, id]) {
     console.log(JSON.stringify(archiveStatus(trackerRoot, loadTracker(trackerRoot)), null, 2));
     return;
   }
-  if (command === 'review') {
-    requireThat(['interviews', 'jobs'].includes(arg) && id, '用法：review interviews|jobs ID');
-    const tracker = loadTracker(trackerRoot);
-    const { identity, ...view } = candidate(tracker, arg, id);
-    const reviewed = { ...view, reviewedOn: tracker.publication[arg][id].reviewedOn };
-    console.log(JSON.stringify({ digest: hash(reviewed), payload: canonical(reviewed) }, null, 2));
-    return;
-  }
   if (command === 'check') {
-    const trackerExists = existsSync(trackerRoot);
-    const tracker = arg === '--public' || !trackerExists ? null : loadTracker(trackerRoot);
-    const data = join(trackerRoot, 'data');
-    if (tracker) buildSnapshot(localReading(tracker), data, { isPublic: false });
-    const expected = tracker ? buildSnapshot(approved(tracker), data) : null;
+    const expected = buildSnapshot(readingData(loadTracker(trackerRoot)), join(trackerRoot, 'data'));
     const manifest = verifySnapshot(join(root, 'public/interviews'), expected);
-    console.log(`面试公开快照校验通过 ${manifest.version}${expected ? '，已与本地审核投影对照' : ''}`);
+    console.log(`面经快照与源数据一致 ${manifest.version}`);
     return;
   }
-  requireThat(command === 'generate', '用法：generate | check [--public] | status | archive post|job|media 文件 | review interviews|jobs ID');
+  requireThat(command === 'generate', '用法：generate | check | status | archive post|job|media 文件');
   const { changed, manifest } = generate();
-  console.log(`${changed ? '已更新' : '无变更'} ${manifest.version} · ${manifest.counts.records} 条独立面经`);
+  console.log(`${changed ? '已更新' : '无变更'} ${manifest.version} · ${manifest.counts.records} 条可读面经`);
 }
 
 if (process.argv[1] && import.meta.url === pathToFileURL(resolve(process.argv[1])).href) {

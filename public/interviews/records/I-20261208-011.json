@@ -1,0 +1,25 @@
+{
+  "comments": [],
+  "company": "寒武纪",
+  "content": "继续来分享下最近的面经~  \n算子优化  \n1\\. GEMM 中为什么通常让单个线程处理 8x8 的计算块？  \n2\\. 使用 CUDA 实现算子时的主要难点有哪些？  \n3\\. 是否使用 CUDA 实现过前缀和（prefix sum）？  \n4\\. 什么是 bank conflict？有哪些减少 bank conflict 的方法？  \n5\\. Little’s Law 中访存延迟与计算延迟的关系是什么？  \n\n项目经历  \n6\\. 介绍参与的开源项目。",
+  "contentStatus": "full",
+  "grade": "A",
+  "id": "I-20261208-011",
+  "images": [],
+  "interviewDate": null,
+  "jobMatch": null,
+  "publishedAt": "2026-05-02",
+  "recruitmentGroup": "实习",
+  "recruitmentType": "日常实习",
+  "role": "AI infra 日常实习",
+  "rounds": [
+    "未明确"
+  ],
+  "source": {
+    "attribution": "offer快快来吧啦",
+    "id": "S-20261208-017",
+    "platform": "牛客网",
+    "url": "https://www.nowcoder.com/feed/main/detail/7dfe46da13ad4ae8a3dd94c3ca7f5d05?sourceSSR=post"
+  },
+  "title": "寒武纪AI infra 日常实习面经分享"
+}

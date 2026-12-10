@@ -1,0 +1,25 @@
+{
+  "comments": [],
+  "company": "未明确",
+  "content": "面的汗流浃背了  \n简历上都是ai agent 的项目，不知道是怎么把我放进去的  \n1.自我介绍，问想做什么方向，我理解的是训练还是微调二选一。  \n2.token成本分析，并发压测怎么做到的，并发压测通过的标准是什么  \n3.知识库的构建是自己构建的还是已有的然后引用的  \n4.tensorrt的部署是在什么卡，数量有多少，缺乏集群部署经验  \n5.问论文的算法（应该是不知道问什么好了）  \n6.功能都是基于fastapi实现的吗？  \n7.问kv cache的卸载方法，问我对kv cache的了解程度  \n8.没有手撕，应该是没必要手撕了  \n面了几轮感觉老师更喜欢问和实习项目的部署、验收、测试方面的内容，而不是一些理论的东西。  \n反问：ai agent转ai infra路线",
+  "contentStatus": "full",
+  "grade": "A",
+  "id": "I-20261209-041",
+  "images": [],
+  "interviewDate": null,
+  "jobMatch": null,
+  "publishedAt": "2026-10-28",
+  "recruitmentGroup": "未明确",
+  "recruitmentType": "未明确",
+  "role": "AI Infra",
+  "rounds": [
+    "技术一面"
+  ],
+  "source": {
+    "attribution": "白鱼赤乌1229",
+    "id": "S-20261209-098",
+    "platform": "牛客网",
+    "url": "https://www.nowcoder.com/feed/main/detail/e30ca62858b840ba8d825877611a9bba?sourceSSR=search"
+  },
+  "title": "ai infra一面"
+}

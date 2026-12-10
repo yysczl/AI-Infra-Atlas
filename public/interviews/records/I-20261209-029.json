@@ -1,0 +1,25 @@
+{
+  "comments": [],
+  "company": "中兴",
+  "content": "1、自我介绍\n\n2、介绍了部门的方向，（我本来投的是软开，但是调剂到了大模型算法，部门做cuda编程)\n\n3、问了求职意向和实习转正情况\n\n(八股）\n\n4、c和c++最大的区别，怎么理解面向对象\n\n5、c可以实现c++中的对象吗\n\n6、如何理解this指针，底层反汇编实现细节(没答上来)\n\n7、c++中的多态，动态多态如何实现的，虚函数的底层原理\n\n(手撕)\n\n8、(共享屏幕)本地实现矩阵相乘\n\n9、你这里只能实现int类型的相乘，那如果用其他数据类型呢(用模板)\n\n10、你为什么选择用容器，而不是用数组。容器有什么优点，有什么缺点。\n\n11、你觉得代码还有什么不太完美的地方(被指出没有考虑int相乘越界的情况)\n\n(大模型)\n\n12、了解过transformer吗，介绍科研里用的transformer(因为我做的ViT，和大模型原本的transformer还不太一样，感觉面试官也没太搞懂)\n\n13、有没有深入研究过GPU算子(无)\n\n14、推理和训练的区别，推理需要反向传播吗，训练需要正向传播吗，训练和推理哪个消耗资源更大\n\n[#发面经攒人品#](<https://www.nowcoder.com/creation/subject/c121d108a0d94e04b8821f14c3acadd5>)",
+  "contentStatus": "full",
+  "grade": "A",
+  "id": "I-20261209-029",
+  "images": [],
+  "interviewDate": null,
+  "jobMatch": null,
+  "publishedAt": "2025-09-24",
+  "recruitmentGroup": "校招",
+  "recruitmentType": "秋季招聘",
+  "role": "大模型算法",
+  "rounds": [
+    "技术一面"
+  ],
+  "source": {
+    "attribution": "懒洋洋笑哈哈",
+    "id": "S-20261209-075",
+    "platform": "牛客网",
+    "url": "https://www.nowcoder.com/discuss/800397388442521600"
+  },
+  "title": "中兴领军一面"
+}

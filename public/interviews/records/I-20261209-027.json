@@ -1,0 +1,25 @@
+{
+  "comments": [],
+  "company": "阿里巴巴",
+  "content": "[#秋招面试记录#](<https://www.nowcoder.com/creation/subject/14710425d5b74593b2ef7103d293606f>)[#发面经攒人品#](<https://www.nowcoder.com/creation/subject/c121d108a0d94e04b8821f14c3acadd5>)  \n岗位方向：AI 大模型推理性能优化与加速  \n形式：单面 1 位面试官，约 30 分钟，线上  \n环节顺序：自我介绍 → 项目深挖 → AI Coding 经验 → 代码题 → 反问\n\n1. 算子通用问题  \n你觉得算子在 AI 推理的技术栈和优化栈中处于什么位置？\n\n2. 硬件平台 / 生态  \n\\- 你操作比较多的硬件平台是哪些？  \n\\- 海光的软件生态是 HIP 是吗？全称是什么？  \n\\- 海光和 CUDA 生态有什么异同？  \n\\- 海光的 DCU 和 GPU 有什么差别？（到底多爱问）  \n\\- 这两个差别会怎么影响你算子的开发？  \n\\- CUDA 生态的算子库 / 算子实现能否直接用在海光生态？  \n\\- 为什么不能直接用？按理说接口差不多，只做 API 调整就可以了？\n\n3. 大模型推理算子  \n\\- 你有实际优化过一些大模型推理使用的算子吗？  \n\\- 你觉得大模型推理过程中哪些算子比较关键？  \n\\- 那你知道它大概的原理吗？  \n\\- FlashAttention 的实现你了解吗？\n\n4. 论文与项目  \n\\- 你参与的论文主要是做什么的？  \n\\- 这个过程中最主要的挑战点在哪里？  \n\\- 重点写的比较深入的算子是哪些？\n\n5. AI Coding  \n\\- 你用 AI 来做 coding、做效率提升时，怎么高效利用？  \n\\- 有什么能让 AI 更好执行你意愿/目的的经验或技巧？\n\n6. 手撕（口述题目，代码只让写了函数）  \n一列数字，所有数字都是两两相邻成对出现的（形如 \\`112233\\`），但有一个数落单了，没遵循规律。写一个方法找到这个落单值的位置。\n\n7. 反问 & 收尾[#牛客AI配图神器#](<https://www.nowcoder.com/creation/subject/eb05ef0c3aad4981af85e1f84c8d3db3>)",
+  "contentStatus": "full",
+  "grade": "A",
+  "id": "I-20261209-027",
+  "images": [],
+  "interviewDate": "2026-09-14",
+  "jobMatch": null,
+  "publishedAt": "2026-09-14",
+  "recruitmentGroup": "校招",
+  "recruitmentType": "秋季招聘",
+  "role": "AI 大模型推理性能优化与加速",
+  "rounds": [
+    "技术一面"
+  ],
+  "source": {
+    "attribution": "镜子Miracoln",
+    "id": "S-20261209-073",
+    "platform": "牛客网",
+    "url": "https://www.nowcoder.com/feed/main/detail/40f786c658f44730876703db3b1504ac"
+  },
+  "title": "0914 阿里云一面（AI Infra）"
+}

@@ -1,0 +1,10 @@
+{
+  "id": "J-20261209-015",
+  "sourceId": "S-20261209-042",
+  "scope": "partial",
+  "title": "2027校招-算子开发工程师（上海/北京/成都）",
+  "responsibilities": "- 负责公司自研 AI 加速芯片上的 算子库设计与实现，覆盖训练与推理核心算子（如 GEMM/Conv/Attention/LayerNorm/Softmax/Reduce/Scatter-Gather 等）。",
+  "requirements": "- 计算机/电子/自动化/数学等相关专业；",
+  "collectedAt": "2026-12-09",
+  "updatedAt": "2026-12-09"
+}

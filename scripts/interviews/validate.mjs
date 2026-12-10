@@ -18,17 +18,18 @@ export function timestamp(value) {
 export const isBody = value => typeof value === 'string' && Boolean(value.trim()) && !value.includes('\0');
 export const isOriginalBody = value => isBody(value) && !/^(?:请(?:前往|到|查看)原帖(?:阅读|查看)?(?:完整)?(?:正文|原文)?|待补充(?:正文|原文)|暂无(?:正文|原文|岗位描述)|原文待补|仅保存链接)[。.!！\s]*$/u.test(value.trim());
 
-export function publicSourceOk(source) {
+function sourceOk(source) {
   try {
-    return keysAre(source, ['id', 'platform', 'url']) && ID.sources.test(source.id)
+    return keysAre(source, ['id', 'platform', 'url', ...(source?.attribution === undefined ? [] : ['attribution'])])
+      && (source.attribution === undefined || isBody(source.attribution)) && ID.sources.test(source.id)
       && safeText(source.platform, 100) && source.url === publicUrl(source.url);
   } catch {
     return false;
   }
 }
 
-export function inspectMarkdown(value, media, isPublic) {
-  requireThat(isOriginalBody(value) && (!isPublic || !contact.test(value)), '正文为空、含有占位文字或不得公开的信息');
+export function inspectMarkdown(value, media) {
+  requireThat(isOriginalBody(value) && !contact.test(value), '正文为空、含有占位文字或联系方式');
   const inline = new Set();
   function visit(node) {
     if (node.type === 'image') {
@@ -38,14 +39,10 @@ export function inspectMarkdown(value, media, isPublic) {
     if (node.type === 'imageReference') {
       requireThat(false, '图片请使用正文内的 media/… 链接');
     }
-    if (isPublic) {
-      requireThat(node.type !== 'html', '公开 Markdown 不支持 HTML');
-      if (['link', 'definition'].includes(node.type)) {
-        const target = node.url;
-        const allowed = target.startsWith('#') && !target.startsWith('#/')
-          || /^https?:\/\//.test(target) && target === publicUrl(target);
-        requireThat(allowed, '公开 Markdown 链接存在私有路径或未核验参数');
-      }
+    requireThat(node.type !== 'html', '面经 Markdown 不支持 HTML');
+    if (['link', 'definition'].includes(node.type)) {
+      const target = node.url;
+      if (!target.startsWith('#')) publicUrl(target);
     }
     node.children?.forEach(visit);
   }
@@ -69,8 +66,7 @@ const fields = [
   'title', 'content', 'contentStatus', 'images', 'comments', 'jobMatch', 'source',
 ];
 
-export function validateDetails({ records, jobs }, isPublic) {
-  const sourceOk = source => isPublic ? publicSourceOk(source) : source && ID.sources.test(source.id);
+export function validateDetails({ records, jobs }) {
   const jobIds = new Map();
   for (const job of jobs) {
     requireThat(keysAre(job, ['id', 'company', 'title', 'responsibilities', 'requirements', 'publishedAt', 'contentStatus', 'source',
@@ -78,10 +74,9 @@ export function validateDetails({ records, jobs }, isPublic) {
       && ID.jobs.test(job.id) && !jobIds.has(job.id) && sourceOk(job.source)
       && [job.title, job.company].every(value => safeText(value, 240))
       && optionalDate(job.publishedAt) && ['full', 'excerpt', 'partial'].includes(job.contentStatus)
-      && (!isPublic || job.contentStatus !== 'partial')
       && (job.content || job.responsibilities !== null || job.requirements !== null), '岗位阅读数据无效');
     for (const value of [job.content ?? null, job.responsibilities, job.requirements]) {
-      if (value !== null) inspectMarkdown(value, new Set(), isPublic);
+      if (value !== null) inspectMarkdown(value, new Set());
     }
     jobIds.set(job.id, job);
   }
@@ -92,25 +87,24 @@ export function validateDetails({ records, jobs }, isPublic) {
       && [row.company, row.role, row.recruitmentType, row.recruitmentGroup].every(value => safeText(value, 240))
       && isList(row.rounds, value => safeText(value, 120))
       && optionalDate(row.interviewDate) && optionalDate(row.publishedAt)
-      && (row.title === null || (isPublic ? safeText(row.title, 300) : isBody(row.title))) && sourceOk(row.source)
+      && (row.title === null || safeText(row.title, 300)) && sourceOk(row.source)
       && ['link', 'missing', 'full', 'excerpt', 'partial'].includes(row.contentStatus)
-      && (!isPublic || !['missing', 'partial'].includes(row.contentStatus))
       && isList(row.images, image => keysAre(image, ['file', 'alt', 'ocr', 'inline'])
         && typeof image.file === 'string' && mediaPath.test(image.file) && typeof image.alt === 'string'
-        && (!isPublic || !contact.test(image.alt))
+        && !contact.test(image.alt)
         && (image.ocr === null || isBody(image.ocr)) && typeof image.inline === 'boolean')
       && (!['link', 'missing'].includes(row.contentStatus) || (row.content === null && !row.images.length))
       && (!['full', 'excerpt', 'partial'].includes(row.contentStatus) || (isBody(row.content) || row.images.length > 0)),
     `${row.id} 面经阅读数据无效`);
     ids.add(row.id);
     const media = new Set(row.images.map(image => image.file));
-    const embedded = row.content === null ? new Set() : inspectMarkdown(row.content, media, isPublic);
+    const embedded = row.content === null ? new Set() : inspectMarkdown(row.content, media);
     requireThat(row.images.every(image => image.inline === embedded.has(image.file)
-      && (image.ocr === null || !isPublic || !contact.test(image.ocr))), `${row.id} 图片或识别文本无效`);
+      && (image.ocr === null || !contact.test(image.ocr))), `${row.id} 图片或识别文本无效`);
     validateThread(row.comments, comment =>
       keysAre(comment, ['id', 'parentId', 'kind', 'publishedAt', 'content', 'contentStatus', 'source'])
       && ['full', 'excerpt'].includes(comment.contentStatus) && sourceOk(comment.source)
-      && Boolean(inspectMarkdown(comment.content, new Set(), isPublic)));
+      && Boolean(inspectMarkdown(comment.content, new Set())));
     if (row.jobMatch !== null) {
       const match = row.jobMatch;
       const job = jobIds.get(match.id);

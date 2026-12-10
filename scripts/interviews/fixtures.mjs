@@ -1,8 +1,6 @@
 import { createHash } from 'node:crypto';
 import { mkdirSync, writeFileSync } from 'node:fs';
 import { join } from 'node:path';
-import { candidate, loadTracker } from './source.mjs';
-import { hash } from './format.mjs';
 
 export const recordId = 'I-20260102-001';
 export const nextRecordId = 'I-20260103-002';
@@ -54,37 +52,9 @@ export function makeTracker(directory) {
     comments: [
       { ...commentMeta, id: 'abc', parentId: null, kind: 'discussion', content: '测试提问。' },
       { ...commentMeta, id: 'def', parentId: 'abc', kind: 'author', content: '测试作者回复。' },
-      { ...commentMeta, id: 'private', parentId: null, kind: 'author', content: privateMarker },
     ],
   }]);
   writeJsonl(join(data, 'job-originals.jsonl'), [{ id: fixtureJob, sourceId: jobSourceId, title: '测试岗位',
-    scope: 'full', responsibilities: '- 测试职责。\n- 私有要求 ' + privateMarker, requirements: '1. 测试要求。' }]);
+    scope: 'full', responsibilities: '- 测试职责。\n- 测试工作安排。', requirements: '1. 测试要求。' }]);
   writeJson(join(directory, 'config/taxonomy.json'), { recruitment_groups: { 校园招聘: '校招', 日常实习: '实习', 社会招聘: '社招' } });
-  const entry = { status: 'approved', reviewedOn: '2026-01-04', digest: '' };
-  const reviews = {
-    schemaVersion: 2,
-    interviews: {
-      [recordId]: {
-        ...entry, title: '测试原帖标题', post: { mode: 'full', basis: '合成测试数据', images: [imageFile] },
-        comments: [{ id: 'abc', mode: 'full', basis: '合成测试' }, { id: 'def', mode: 'full', basis: '合成测试' }],
-        jobId: fixtureJob,
-      },
-      [nextRecordId]: { ...entry, status: 'pending', title: '测试原帖标题', post: { mode: 'link' }, comments: [], jobId: null },
-    },
-    jobs: { [fixtureJob]: { ...entry, mode: 'excerpt', basis: '合成测试', responsibilities: '- 测试职责。', requirements: null } },
-  };
-  writeJson(join(data, 'publication-reading.json'), reviews);
-  return rehashReviews(directory, reviews);
-}
-
-export function rehashReviews(directory, reviews) {
-  const tracker = { ...loadTracker(directory), publication: reviews };
-  for (const type of ['interviews', 'jobs']) {
-    for (const [id, item] of Object.entries(reviews[type])) {
-      const { identity, ...view } = candidate(tracker, type, id);
-      item.digest = hash({ ...view, reviewedOn: item.reviewedOn });
-    }
-  }
-  writeJson(join(directory, 'data/publication-reading.json'), reviews);
-  return reviews;
 }

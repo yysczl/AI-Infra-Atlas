@@ -1,0 +1,25 @@
+{
+  "comments": [],
+  "company": "快手",
+  "content": "1.拷打项目  \n推理框架算子如何优化的  \n如何构建Memory pool的  \n如何对框架进行测试的？数据量有多少  \n2.八股  \nVllm的page attention了解吗？chunk prefill是如何实现的？continous batching了解吗？  \n3.leetcode  \n二维数组每行有序，求第K小的元素（prioirty\\_queue，只写出来暴力[#牛客AI配图神器#](<https://www.nowcoder.com/creation/subject/eb05ef0c3aad4981af85e1f84c8d3db3>)）",
+  "contentStatus": "full",
+  "grade": "A",
+  "id": "I-20261209-050",
+  "images": [],
+  "interviewDate": null,
+  "jobMatch": null,
+  "publishedAt": "2026-03-25",
+  "recruitmentGroup": "实习",
+  "recruitmentType": "暑期实习",
+  "role": "AI Infra（偏推理）",
+  "rounds": [
+    "技术一面"
+  ],
+  "source": {
+    "attribution": "战神坠",
+    "id": "S-20261209-106",
+    "platform": "牛客网",
+    "url": "https://www.nowcoder.com/feed/main/detail/05208146a15c4fdba2fc50bd7e9d8fe7?sourceSSR=search"
+  },
+  "title": "快手AI infra(偏推理)暑期留用实习，一面"
+}

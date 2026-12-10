@@ -1,35 +1,56 @@
-import { defineConfig } from 'vite';
+import { defineConfig, normalizePath } from 'vite';
 import react from '@vitejs/plugin-react';
-import { existsSync } from 'node:fs';
-import { join } from 'node:path';
-import { fileURLToPath } from 'node:url';
-import { privateInterviewServer } from './scripts/interviews/local-server.mjs';
+import { relative } from 'node:path';
+import { generate } from './scripts/interviews.mjs';
 
-const root = fileURLToPath(new URL('.', import.meta.url));
-
-export default defineConfig(({ mode, command, isPreview }) => {
-  const requireLocal = mode === 'interviews-local';
-  const devServer = command === 'serve' && !isPreview;
-  if (requireLocal && !devServer) throw new Error('私有面经模式只支持本机开发服务');
-  const local = requireLocal || (devServer && mode === 'development'
-    && existsSync(join(root, 'interview-tracker/data/post-originals.jsonl')));
+function interviewSnapshot() {
+  let root;
   return {
-    plugins: [react(), ...(local ? [privateInterviewServer(root, { requireLocal })] : [])],
-    server: {
-      host: local ? '127.0.0.1' : '0.0.0.0',
-      fs: {
-        deny: ['.env', '.env.*', '*.{crt,pem}', '**/.git/**', '**/interview-tracker/**', '**/.interviews-build/**', '**/artifacts/**'],
-      },
+    name: 'atlas-interview-snapshot',
+    configResolved(config) {
+      root = config.root;
     },
-    build: {
-      rollupOptions: {
-        output: {
-          manualChunks: {
-            'react-vendor': ['react', 'react-dom'],
-            'markdown': ['react-markdown', 'remark-gfm'],
-          },
+    buildStart() {
+      generate(root);
+    },
+    configureServer(server) {
+      const input = /^interview-tracker\/(?:config\/taxonomy\.json|data\/(?:(?:interviews|jobs|sources|post-originals|job-originals)\.jsonl|media\/[a-f0-9]{64}\.\w+))$/;
+      let timer;
+      server.watcher.on('all', (_event, file) => {
+        if (!input.test(normalizePath(relative(root, file)))) return;
+        clearTimeout(timer);
+        timer = setTimeout(() => {
+          try {
+            if (generate(root).changed) server.ws.send({ type: 'full-reload' });
+          } catch (error) {
+            server.config.logger.error(`面经更新失败：${error.message}`);
+          }
+        }, 150);
+      });
+      server.httpServer?.once('close', () => clearTimeout(timer));
+    },
+  };
+}
+
+export default defineConfig({
+  plugins: [react(), interviewSnapshot()],
+  server: {
+    host: '127.0.0.1',
+    fs: {
+      deny: ['.env', '.env.*', '*.{crt,pem}', '**/.git/**', '**/interview-tracker/**', '**/.interviews-build/**', '**/artifacts/**'],
+    },
+    watch: {
+      ignored: ['**/.interviews-build/**', '**/artifacts/**'],
+    },
+  },
+  build: {
+    rollupOptions: {
+      output: {
+        manualChunks: {
+          'react-vendor': ['react', 'react-dom'],
+          markdown: ['react-markdown', 'remark-gfm'],
         },
       },
     },
-  };
+  },
 });

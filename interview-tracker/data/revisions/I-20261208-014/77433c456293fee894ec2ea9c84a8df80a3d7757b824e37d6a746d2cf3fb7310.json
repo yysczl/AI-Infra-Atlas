@@ -1,0 +1,12 @@
+{
+  "id": "I-20261208-014",
+  "sourceId": "S-20261208-068",
+  "title": "AI Research Scientist • Senior-Level",
+  "scope": "partial",
+  "content": "### Interview Summary\n\nThe interview focused on designing an LLM routing system that balances model accuracy and inference cost. The problem started with a simple probability calculation involving two language models, then progressed into assumptions about model performance, ML-based routing, threshold optimization, and multi-turn conversation support.",
+  "images": [],
+  "comments": [],
+  "collectedAt": "2026-12-09T14:03:12.636Z",
+  "updatedAt": "2026-12-09T14:03:12.636Z",
+  "archiveBasis": "页面公开展示平台面试报告的概览段，详述区要求注册解锁。"
+}

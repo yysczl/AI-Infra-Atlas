@@ -1,8 +1,37 @@
 {
-  "comments": [],
+  "comments": [
+    {
+      "content": "兄弟你接到hr面了吗，多久出的结果啊",
+      "contentStatus": "full",
+      "id": "22634819",
+      "kind": "discussion",
+      "parentId": null,
+      "publishedAt": "2026-04-23T01:36:27+08:00",
+      "source": {
+        "attribution": "李平秋",
+        "id": "S-20261209-052",
+        "platform": "牛客网",
+        "url": "https://www.nowcoder.com/discuss/comment/22634819"
+      }
+    },
+    {
+      "content": "谁说没有3D并行！！",
+      "contentStatus": "full",
+      "id": "22622113",
+      "kind": "discussion",
+      "parentId": null,
+      "publishedAt": "2026-04-19T00:49:56+08:00",
+      "source": {
+        "attribution": "一lip",
+        "id": "S-20261209-053",
+        "platform": "牛客网",
+        "url": "https://www.nowcoder.com/discuss/comment/22622113"
+      }
+    }
+  ],
   "company": "寒武纪",
-  "content": null,
-  "contentStatus": "link",
+  "content": "2025.4.16，感谢信\n\n2025.4.13，二面，20min\n\n1. C++函数模板、规避内存泄露的方法\n2. torch compiler、cuda graph\n3. 是否了解 ptx\n\n2026.3.25，一面，1h\n\n1. 推理框架研发工程师岗位的理解\n2. 降低大模型推理成本手段\n3. 为什么要做算子融合\n4. cuda graph 原理、作用、使用场景\n5. 3D 并行 & EP & CP & SP 原理、作用\n6. 模型量化类型、原理、作用\n7. 介绍MTP\n8. vllm的整体架构，请求在内部是如何流转的\n9. kvcache的空间如何计算\n10. prefix cache介绍\n11. vllm V0/V1 比较\n12. TP下，不同的模块如何汇总结果\n13. 口述multi head attention\n14. 一些git、pytorch相关的问题",
+  "contentStatus": "full",
   "grade": "A",
   "id": "I-20261208-015",
   "images": [],
@@ -17,6 +46,7 @@
     "技术二面"
   ],
   "source": {
+    "attribution": "牛客456813022号",
     "id": "S-20261208-070",
     "platform": "牛客网",
     "url": "https://www.nowcoder.com/discuss/874315356406304768"

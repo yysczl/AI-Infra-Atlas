@@ -1,0 +1,25 @@
+{
+  "comments": [],
+  "company": "摩尔线程",
+  "content": "继续来分享下之前的面经~欢迎友好讨论，信息共享  \n1.项目拷打  \n2\\. 量化专项考察（Quantization）  \n• 基础流程： 要求讲述INT8、W4A16的具体流程和应用场景。  \n• 场景题（没答好）： 如果数据分布极不均匀，最小值为-10000，其余数值集中在\\[-1, 1\\]之间，应该使用什么量化方式？  \n3\\. 手撕代码（Coding）  \n• 题目： 手写一个算子。  \n• 环境： 记事本（Notepad）手写，无高亮无补全",
+  "contentStatus": "full",
+  "grade": "A",
+  "id": "I-20261209-048",
+  "images": [],
+  "interviewDate": null,
+  "jobMatch": null,
+  "publishedAt": "2026-03-09",
+  "recruitmentGroup": "实习",
+  "recruitmentType": "实习（批次未明确）",
+  "role": "AI Infra 实习",
+  "rounds": [
+    "技术二面"
+  ],
+  "source": {
+    "attribution": "熬夜冠军但怕黑眼圈",
+    "id": "S-20261209-104",
+    "platform": "牛客网",
+    "url": "https://www.nowcoder.com/feed/main/detail/e1ac5e7fccf243c5898394d80911b3c0?sourceSSR=search"
+  },
+  "title": "摩尔线程AI infra二面实习面经"
+}

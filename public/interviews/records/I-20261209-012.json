@@ -1,0 +1,55 @@
+{
+  "comments": [
+    {
+      "content": "完全不懂ai infra也能过，校招看的是思路不是存量。",
+      "contentStatus": "full",
+      "id": "22973616",
+      "kind": "discussion",
+      "parentId": null,
+      "publishedAt": "2026-10-20T13:54:02+08:00",
+      "source": {
+        "attribution": "牛客181300717号",
+        "id": "S-20261209-061",
+        "platform": "牛客网",
+        "url": "https://www.nowcoder.com/discuss/comment/22973616"
+      }
+    },
+    {
+      "content": "佬 你面得那个部门",
+      "contentStatus": "full",
+      "id": "22974188",
+      "kind": "discussion",
+      "parentId": null,
+      "publishedAt": "2026-10-20T16:51:27+08:00",
+      "source": {
+        "attribution": "偷摸0",
+        "id": "S-20261209-062",
+        "platform": "牛客网",
+        "url": "https://www.nowcoder.com/discuss/comment/22974188"
+      }
+    }
+  ],
+  "company": "华为",
+  "content": "二面：\n\n1. 讲之前的工作，聊有关模型训练的一些认知\n2. 做题：蚂蚁从0触发需要走到x，每次可以向右走a或者向左走b，不能走到负数、不能走到ban掉的位置，问最小步数\n3. 反问：进去之后做什么\n\n主管面：\n\n1. 自我介绍\n2. 聊之前的工作\n3. 聊对不同算力硬件的了解\n4. 反问：校招生参与哪些方向\n\n完全不懂ai infra也是面上ai infra了\n\n------------------\n\n过了，泡池子",
+  "contentStatus": "full",
+  "grade": "A",
+  "id": "I-20261209-012",
+  "images": [],
+  "interviewDate": null,
+  "jobMatch": null,
+  "publishedAt": "2026-10-19",
+  "recruitmentGroup": "校招",
+  "recruitmentType": "秋季招聘",
+  "role": "AI Infra",
+  "rounds": [
+    "技术二面",
+    "主管面"
+  ],
+  "source": {
+    "attribution": "Zechariah",
+    "id": "S-20261209-025",
+    "platform": "牛客网",
+    "url": "https://www.nowcoder.com/discuss/941801097880952832"
+  },
+  "title": "华为 线下二面+主管面"
+}

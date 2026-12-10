@@ -1,0 +1,25 @@
+{
+  "comments": [],
+  "company": "NVIDIA",
+  "content": "### Interview Summary\n\nThe process consisted of an initial hiring manager screen followed by five onsite interviews, including technical coding, ML system design, project deep dives, behavioral questions, and discussions about AI-assisted development.\n\n### Interview Details\n\n#### Round 1 — Hiring Manager: CPU-to-GPU Speedup Prediction\n\nThe first interview started with questions about my background, previous experience, and why I was interested in the position. We then moved into an ML modeling design problem closely related to the team's work. The interviewer asked me to design a model that could predict the performance improvement achieved by migrating an application from CPU execution to GPU execution. The core problem was estimating how much faster an application might run on GPU compared with its existing CPU implementation.\n\nThis was a practical ML design question rather than a traditional recommendation or classification problem. Because I had reviewed the team's RAPIDS-related materials and open-source projects beforehand, I felt better prepared to understand the context of the question.\n\nThe interviewer also asked about my previous experience with data ETL pipelines. This seemed particularly relevant to the team's work, and we discussed my background in data processing and related engineering tasks.\n\n#### (Onsite) Round 2 — Technical Coding: Pandas, Data Processing, and Joins\n\nThe first onsite round was a technical coding interview conducted by an MLE from the team. Surprisingly, there were no LeetCode-style algorithm problems or conventional ML coding exercises. Instead, the interviewer asked questions involving data processing, Pandas data manipulation, and join operations. We also discussed some of my previous engineering projects during the same session.\n\nOne unusual aspect of this round was its duration. Although the interview was originally scheduled for 45 minutes, it continued for approximately",
+  "contentStatus": "partial",
+  "grade": "A",
+  "id": "I-20261208-007",
+  "images": [],
+  "interviewDate": "2026-11-24",
+  "jobMatch": null,
+  "publishedAt": null,
+  "recruitmentGroup": "社招",
+  "recruitmentType": "社会招聘",
+  "role": "Machine Learning Engineer • Senior-Level",
+  "rounds": [
+    "主管面",
+    "其他"
+  ],
+  "source": {
+    "id": "S-20261208-007",
+    "platform": "Chill Interview",
+    "url": "https://www.chillinterview.com/experiences/66547d90-9142-4352-8cb6-1542c7c5cf9e"
+  },
+  "title": "Machine Learning Engineer • Senior-Level"
+}

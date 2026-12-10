@@ -1,0 +1,20 @@
+{
+  "id": "I-20261209-011",
+  "sourceId": "S-20261209-024",
+  "title": "摩尔线程 深度学习平台开发 一面",
+  "scope": "partial",
+  "content": "12. 矩阵学过吗->海森矩阵有什么用（不会） ->矩阵的秩",
+  "images": [],
+  "comments": [
+    {
+      "id": "20909914",
+      "parentId": null,
+      "kind": "discussion",
+      "publishedAt": "2024-11-17T23:22+08:00",
+      "content": "（不全面，但可行） 找多元函数的极值时，可以使用牛顿迭代法，搜索导函数（Jacobi向量）为0向量的点。 那么可以使用Jacobi向量乘Hessian矩阵的逆来预估每次的步长以及方向。",
+      "sourceId": "S-20261209-041"
+    }
+  ],
+  "collectedAt": "2026-12-09",
+  "updatedAt": "2026-12-09"
+}

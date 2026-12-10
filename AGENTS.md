@@ -12,6 +12,6 @@
 
 - 先读 `interview-tracker/` 的 AGENTS.md、WORKFLOW.md、DATA.md、PUBLISHING.md 与 DAILY_TASK.md。从 `npm run interviews:status` 的待补队列开始，优先回访缺失和不完整的历史原帖，再采集新帖。按既有 ID 保存原始内容、有效评论、原图和对应 JD。保留段落、编号、回复次序及作者补充。
 - 用 `npm run interviews:archive -- post|job|media <文件>` 导入已核验并允许本地保存的内容。记录正文、评论和 JD 各自的访问范围。缺正文的历史记录留在待补队列。
-- `interview-tracker/` 和 `.interviews-build/` 仅供本机使用。公开内容由独立审核表生成，限已核验的原文、摘录和原链接。私有文件及基于真实资料的测试样本按同一发布规则处理。
-- 修改数据后运行 `npm run interviews:update` 和 `npm run test:interviews`。私有阅读用 `npm run interviews:local`。界面变化后运行 `npm run test:ui` 和 `npm run test:ui:interviews-local`。
+- `interview-tracker/` 与网站代码一起纳入 Git。开发服务和部署都从这里生成 `public/interviews/`。完整与部分正文直接进入阅读列表，构建临时文件写入 `.interviews-build/`。
+- 修改面经后运行 `npm run interviews:update` 和 `npm run test:interviews`。界面变化后运行 `npm run test:ui` 和 `npm run test:ui:interviews-local`，分别验证构建产物和开发服务。
 - 获得当次授权后才执行 Atlas 远程推送、生产部署或更改定时任务。
