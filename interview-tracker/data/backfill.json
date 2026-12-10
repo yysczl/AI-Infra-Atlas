@@ -42,7 +42,8 @@
     },
     "job": {
       "status": "missing",
-      "reason": "已用现有公司、岗位与招聘类型核对，未找到可确认对应的原始 JD。"
+      "reason": "企业官网职位 J13367 同属校招与大模型推理方向，也包括训练系统。原帖未给出该编号，尚无法确认同一岗位。",
+      "referenceJobId": "J-20261210-001"
     }
   },
   "I-20261208-004": {
@@ -1274,6 +1275,36 @@
     "job": {
       "status": "missing",
       "reason": "待核验岗位关联。"
+    }
+  },
+  "I-20261210-006": {
+    "checkedAt": "2026-12-10",
+    "body": {
+      "status": "partial",
+      "reason": "已核对公开原帖，仅归档与推理相关的短引。"
+    },
+    "comments": {
+      "status": "none",
+      "reason": "原页当前显示暂无评论。"
+    },
+    "job": {
+      "status": "missing",
+      "reason": "原帖未提供正式部门或招聘编号，未确认对应 JD。"
+    }
+  },
+  "I-20261210-007": {
+    "checkedAt": "2026-12-10",
+    "body": {
+      "status": "partial",
+      "reason": "已核对公开原帖，仅归档与推理相关的短引。"
+    },
+    "comments": {
+      "status": "none",
+      "reason": "原页当前显示暂无评论。"
+    },
+    "job": {
+      "status": "missing",
+      "reason": "原帖未提供正式部门或招聘编号，未确认对应 JD。"
     }
   }
 }

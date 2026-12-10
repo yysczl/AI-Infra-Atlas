@@ -1,0 +1,25 @@
+{
+  "comments": [],
+  "company": "蔚来",
+  "content": "9\\. 是否有大模型推理与部署经验？说明你掌握的推理加速、工程部署方案（如 vLLM）",
+  "contentStatus": "partial",
+  "grade": "C",
+  "id": "I-20261210-006",
+  "images": [],
+  "interviewDate": null,
+  "jobMatch": null,
+  "publishedAt": "2026-12-08",
+  "recruitmentGroup": "未明确",
+  "recruitmentType": "未明确",
+  "role": "大模型（原帖未注明正式岗位名）",
+  "rounds": [
+    "技术二面"
+  ],
+  "source": {
+    "attribution": "算法打工人小旺",
+    "id": "S-20261210-071",
+    "platform": "牛客网",
+    "url": "https://www.nowcoder.com/feed/main/detail/e08d9b1e29184f309b90bca25192cfa0"
+  },
+  "title": "蔚来大模型二面面经"
+}

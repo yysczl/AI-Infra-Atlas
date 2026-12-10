@@ -1,0 +1,26 @@
+{
+  "comments": [],
+  "company": "腾讯",
+  "content": "9\\. vLLM 推理加速的核心思路，常用的优化手段有哪些？",
+  "contentStatus": "partial",
+  "grade": "C",
+  "id": "I-20261210-007",
+  "images": [],
+  "interviewDate": null,
+  "jobMatch": null,
+  "publishedAt": "2026-11-29",
+  "recruitmentGroup": "未明确",
+  "recruitmentType": "未明确",
+  "role": "大模型算法岗",
+  "rounds": [
+    "技术一面",
+    "技术二面"
+  ],
+  "source": {
+    "attribution": "算法打工人小旺",
+    "id": "S-20261210-072",
+    "platform": "牛客网",
+    "url": "https://www.nowcoder.com/feed/main/detail/ec4efb3494bc4178bad2475b9533d665"
+  },
+  "title": "腾讯大模型算法岗一二面面经"
+}

@@ -1,5 +1,19 @@
 [
   {
+    "company": "蔚来",
+    "contentStatus": "partial",
+    "id": "I-20261210-006",
+    "interviewDate": null,
+    "publishedAt": "2026-12-08",
+    "recruitmentGroup": "未明确",
+    "recruitmentType": "未明确",
+    "role": "大模型（原帖未注明正式岗位名）",
+    "rounds": [
+      "技术二面"
+    ],
+    "title": "蔚来大模型二面面经"
+  },
+  {
     "company": "太初元碁",
     "contentStatus": "full",
     "id": "I-20261210-004",
@@ -68,6 +82,21 @@
       "技术三面"
     ],
     "title": "Minimax大模型算法三面11.30"
+  },
+  {
+    "company": "腾讯",
+    "contentStatus": "partial",
+    "id": "I-20261210-007",
+    "interviewDate": null,
+    "publishedAt": "2026-11-29",
+    "recruitmentGroup": "未明确",
+    "recruitmentType": "未明确",
+    "role": "大模型算法岗",
+    "rounds": [
+      "技术一面",
+      "技术二面"
+    ],
+    "title": "腾讯大模型算法岗一二面面经"
   },
   {
     "company": "字节跳动",

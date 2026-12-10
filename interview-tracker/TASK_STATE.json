@@ -2,11 +2,11 @@
   "schema_version": 1,
   "last_run_date": "2026-12-10",
   "timezone": "Asia/Shanghai",
-  "last_run": "2026-12-10T10:19:35+08:00",
+  "last_run": "2026-12-10T17:06:02+08:00",
   "latest_run_id": "2026-12-10",
   "search_window": [
-    "2026-11-26",
-    "2026-12-09"
+    "2026-11-27",
+    "2026-12-10"
   ],
   "priority_window": [
     "2025-12-09",
@@ -16,8 +16,9 @@
     "2023-12-09",
     "2026-11-25"
   ],
-  "backfill_status": "共 85 条面经记录，其中 79 条完整正文、5 条部分正文、1 条待补正文。已保存 85 条不同评论或回复。",
+  "backfill_status": "共 87 条面经记录，其中 79 条完整正文、7 条部分正文、1 条待补正文。已保存 85 条不同评论或回复。",
   "next_actions": [
+    "按搜索记录 SEARCH-20261210-03 回访字节大模型评测、蔚来 AI Infra 一面和阶跃星辰小红书原帖；区分蔚来一面线索与已归档的二面。",
     "继续查看度小满和一亩三分地推理总结的折叠回复，并核对牛客历史原帖未加载的讨论。",
     "核对一亩三分地 AMD 候选人帖与 PracHub 摘要是否同一场。AMD 和 NVIDIA 论坛条目要求积分高于 200。",
     "牛客的字节、华为和理想汽车帖仍需购买或订阅。Chill Interview 的 NVIDIA 页需 5 点 Karma 或高级版，Baseten 页显示高级版。",
@@ -378,5 +379,27 @@
       "jobsArchived": 4
     },
     "snapshot": "a684b5797efb019cc482"
+  },
+  "manual_collection": {
+    "search_id": "SEARCH-20261210-03",
+    "checked_at": "2026-12-10T17:06:02+08:00",
+    "search_window": [
+      "2026-11-27",
+      "2026-12-10"
+    ],
+    "new_post_ids": [
+      "I-20261210-006",
+      "I-20261210-007"
+    ],
+    "reference_job_id": "J-20261210-001",
+    "comments_added": 0,
+    "images_added": 0,
+    "snapshot": "6d408eec34ad773c7036",
+    "public_records": 86,
+    "checks": {
+      "update": "passed",
+      "dataRegression": "passed",
+      "localUI": "passed"
+    }
   }
 }
