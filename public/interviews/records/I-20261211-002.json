@@ -1,0 +1,26 @@
+{
+  "comments": [],
+  "company": "蔚来",
+  "content": "一面\n\n3\\.手撕  \n比较不复用cache和用cache的时间\n\n二面\n\n2\\.实习  \nvllm本身接受率高 但加速比不是很好 为什么",
+  "contentStatus": "partial",
+  "grade": "A",
+  "id": "I-20261211-002",
+  "images": [],
+  "interviewDate": null,
+  "jobMatch": null,
+  "publishedAt": "2026-12-06",
+  "recruitmentGroup": "未明确",
+  "recruitmentType": "未明确",
+  "role": "AI Infra",
+  "rounds": [
+    "技术一面",
+    "技术二面"
+  ],
+  "source": {
+    "attribution": "十月海",
+    "id": "S-20261211-002",
+    "platform": "小红书",
+    "url": "https://www.xiaohongshu.com/explore/6b155bfa0000000014020061"
+  },
+  "title": "蔚来 ai infra"
+}

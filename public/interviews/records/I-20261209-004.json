@@ -1,0 +1,26 @@
+{
+  "comments": [],
+  "company": "AMD",
+  "content": "### Hiring Manager Screen\n\n主要还是过往经历，然后重点聊了对 inference engine 的理解。",
+  "contentStatus": "partial",
+  "grade": "A",
+  "id": "I-20261209-004",
+  "images": [],
+  "interviewDate": null,
+  "jobMatch": null,
+  "publishedAt": "2026-09-18",
+  "recruitmentGroup": "社招",
+  "recruitmentType": "社会招聘",
+  "role": "GPU Software Engineer",
+  "rounds": [
+    "主管面",
+    "其他"
+  ],
+  "source": {
+    "attribution": "Kelvinbupt",
+    "id": "S-20261210-070",
+    "platform": "一亩三分地",
+    "url": "https://www.1point3acres.com/bbs/thread-1189930-1-1.html"
+  },
+  "title": "多伦多AMD GPU Software Engineer面经"
+}

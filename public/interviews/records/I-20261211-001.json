@@ -1,0 +1,82 @@
+{
+  "comments": [
+    {
+      "content": "uo两段实习都是啥方向呀 有一段看起来是算法实习？",
+      "contentStatus": "full",
+      "id": "comment-1",
+      "kind": "discussion",
+      "parentId": null,
+      "publishedAt": null,
+      "source": {
+        "attribution": "少刷小红书",
+        "id": "S-20261211-005",
+        "platform": "小红书",
+        "url": "https://www.xiaohongshu.com/explore/6b1a97d8000000001300b72c"
+      }
+    },
+    {
+      "content": "一段后训练 一段infra呀",
+      "contentStatus": "full",
+      "id": "comment-2",
+      "kind": "author",
+      "parentId": "comment-1",
+      "publishedAt": null,
+      "source": {
+        "attribution": "十月海",
+        "id": "S-20261211-006",
+        "platform": "小红书",
+        "url": "https://www.xiaohongshu.com/explore/6b1a97d8000000001300b72c"
+      }
+    },
+    {
+      "content": "這地方有卡嗎",
+      "contentStatus": "full",
+      "id": "comment-3",
+      "kind": "discussion",
+      "parentId": null,
+      "publishedAt": "2026-12-10",
+      "source": {
+        "attribution": "五道口盖茨比_Gatsby",
+        "id": "S-20261211-007",
+        "platform": "小红书",
+        "url": "https://www.xiaohongshu.com/explore/6b1a97d8000000001300b72c"
+      }
+    },
+    {
+      "content": "这个是端侧 用的卡比较少",
+      "contentStatus": "full",
+      "id": "comment-4",
+      "kind": "author",
+      "parentId": "comment-3",
+      "publishedAt": "2026-12-10",
+      "source": {
+        "attribution": "十月海",
+        "id": "S-20261211-008",
+        "platform": "小红书",
+        "url": "https://www.xiaohongshu.com/explore/6b1a97d8000000001300b72c"
+      }
+    }
+  ],
+  "company": "OPPO",
+  "content": "二面8.27\n\n2\\.实习  \n怎么定义bubble的耗时  \n解释异构mask  \n结合pd分离做了吗",
+  "contentStatus": "partial",
+  "grade": "A",
+  "id": "I-20261211-001",
+  "images": [],
+  "interviewDate": null,
+  "jobMatch": null,
+  "publishedAt": "2026-12-10",
+  "recruitmentGroup": "未明确",
+  "recruitmentType": "未明确",
+  "role": "AI Infra（推理方向）",
+  "rounds": [
+    "技术二面"
+  ],
+  "source": {
+    "attribution": "十月海",
+    "id": "S-20261211-001",
+    "platform": "小红书",
+    "url": "https://www.xiaohongshu.com/explore/6b1a97d8000000001300b72c"
+  },
+  "title": "oppo ai infra 二面"
+}

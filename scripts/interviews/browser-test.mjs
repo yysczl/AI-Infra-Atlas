@@ -2,7 +2,7 @@ import assert from 'node:assert/strict';
 import { mkdtempSync, rmSync } from 'node:fs';
 import { tmpdir } from 'node:os';
 import { join } from 'node:path';
-import { makeTracker, recordId } from './fixtures.mjs';
+import { makeTracker, nextRecordId, recordId } from './fixtures.mjs';
 import { readingData, loadTracker } from './source.mjs';
 import { buildSnapshot } from './snapshot.mjs';
 
@@ -18,7 +18,8 @@ async function testOriginalFormatting(page, base) {
       return body ? route.fulfill({ contentType: path.endsWith('.png') ? 'image/png' : 'application/json', body })
         : route.fulfill({ status: 404 });
     });
-    await page.goto(`${base}/#/interviews/records/${recordId}`, { waitUntil: 'domcontentloaded' });
+    const fixturePage = `${base}/?interview-fixture=1`;
+    await page.goto(`${fixturePage}#/interviews/records/${recordId}`, { waitUntil: 'domcontentloaded' });
     await page.getByRole('heading', { name: '原编号', exact: true }).waitFor();
     assert.equal(await page.locator('.interview-markdown ol').first().getAttribute('start'), '3');
     await page.locator('.interview-markdown pre code').filter({ hasText: 'auto n = 3;' }).waitFor();
@@ -31,6 +32,13 @@ async function testOriginalFormatting(page, base) {
     await page.locator('#comment-abc #comment-def').getByText('原帖作者', { exact: true }).waitFor();
     await page.getByText('测试作者回复。', { exact: true }).waitFor();
     assert.equal(await page.locator('#comment-def time').getAttribute('datetime'), '2026-01-03T14:30+08:00');
+
+    await page.goto(`${fixturePage}#/interviews`);
+    const list = page.getByRole('list', { name: '面经列表', exact: true });
+    await list.getByRole('link').waitFor();
+    assert.equal(await list.locator(`a[href="#/interviews/records/${nextRecordId}"]`).count(), 0);
+    await page.goto(`${fixturePage}#/interviews/records/${nextRecordId}`);
+    await page.getByRole('heading', { name: '没有找到这条面经', exact: true }).waitFor();
   } finally {
     rmSync(tracker, { recursive: true, force: true });
   }
@@ -126,10 +134,6 @@ export async function testInterviewPages({ browser, base, artifacts }) {
     const commentLinks = await page.getByRole('link', { name: '评论来源 · 牛客网' })
       .evaluateAll(links => links.map(link => link.getAttribute('href')));
     assert(commentLinks.includes(comment.source.url));
-    assert(!index.some(row => row.id === 'I-20261209-004'));
-    await page.goto(`${base}/#/interviews/records/I-20261209-004`);
-    await heading('没有找到这条面经').waitFor();
-
     await page.getByRole('button', { name: '切换明暗主题' }).click();
     await page.waitForFunction(() => document.documentElement.dataset.theme === 'dark');
     await page.setViewportSize({ width: 390, height: 844 });
