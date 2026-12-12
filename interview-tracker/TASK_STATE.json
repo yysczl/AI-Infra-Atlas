@@ -1,12 +1,12 @@
 {
   "schema_version": 1,
-  "last_run_date": "2026-12-11",
+  "last_run_date": "2026-12-12",
   "timezone": "Asia/Shanghai",
-  "last_run": "2026-12-11T09:16:43+08:00",
-  "latest_run_id": "2026-12-11",
+  "last_run": "2026-12-12T12:30:13+08:00",
+  "latest_run_id": "2026-12-12",
   "search_window": [
-    "2026-11-28",
-    "2026-12-11"
+    "2026-11-29",
+    "2026-12-12"
   ],
   "priority_window": [
     "2025-12-09",
@@ -16,9 +16,10 @@
     "2023-12-09",
     "2026-11-25"
   ],
-  "backfill_status": "共 90 条面经记录，其中 79 条完整正文、11 条部分正文。已保存 89 条不同评论或回复。",
+  "backfill_status": "共 90 条面经记录，其中 79 条完整正文、11 条部分正文。已保存 90 条不同评论或回复。",
   "next_actions": [
-    "回访多公司实习合辑的折叠评论和阶段更新，核对 OPPO、蔚来以及合辑中蚂蚁和快手的同岗位 JD。",
+    "回访腾讯推理算子和小鹏平台研发的小红书线索，核对原作者、题目和场次，确认与既有记录的关系。",
+    "继续回访小红书实习合辑的折叠评论。核对 OPPO 端侧推理、蔚来智能座舱、小鹏平台研发及合辑中蚂蚁、快手的同岗位 JD。",
     "继续查看度小满和一亩三分地推理总结的折叠回复，并核对牛客历史原帖未加载的讨论。",
     "AMD 已核实一亩三分地原帖并补录公开试读，回访其积分区和 NVIDIA 论坛原帖的可访问范围。",
     "牛客的字节、华为和理想汽车帖仍需购买或订阅。Chill Interview 的 NVIDIA 页需 5 点 Karma 或高级版，Baseten 页显示高级版。",
@@ -404,44 +405,39 @@
   },
   "daily_collection": {
     "search_ids": [
-      "SEARCH-20261211-01",
-      "SEARCH-20261211-02",
-      "SEARCH-20261211-03"
+      "SEARCH-20261212-01",
+      "SEARCH-20261212-02",
+      "SEARCH-20261212-03"
     ],
-    "checked_at": "2026-12-11T09:16:43+08:00",
+    "checked_at": "2026-12-12T12:30:13+08:00",
     "search_window": [
-      "2026-11-28",
-      "2026-12-11"
+      "2026-11-29",
+      "2026-12-12"
     ],
-    "new_post_ids": [
-      "I-20261211-001",
-      "I-20261211-002",
-      "I-20261211-003"
-    ],
+    "new_post_ids": [],
     "backfilled_post_ids": [
-      "I-20261209-004"
+      "I-20261209-039"
     ],
-    "comments_added": 4,
+    "comments_added": 1,
     "images_added": 0,
     "reference_job_ids": [
-      "J-20261211-001",
-      "J-20261211-002"
+      "J-20261212-001",
+      "J-20261212-002"
     ],
     "matched_jobs_added": 0,
-    "snapshot": "1770668aa9cf0c1fb2e1",
+    "snapshot": "5000e7fbfe5194abce81",
     "public_records": 90,
     "totals": {
       "total": 90,
       "full": 79,
       "partial": 11,
       "missing": 0,
-      "commentsSaved": 89,
+      "commentsSaved": 90,
       "jobsArchived": 4
     },
     "checks": {
       "update": "passed",
       "dataRegression": "passed",
-      "builtUI": "passed",
       "localUI": "passed"
     }
   }
